@@ -1,0 +1,4389 @@
+{
+  "title": "CLANNAD",
+  "vndb_id": "v4",
+  "guide_target": {
+    "label": "CLANNAD パッケージ版（Nintendo Switch・2019年日本語版）",
+    "platform": "Nintendo Switch",
+    "url": "https://vndb.org/r121674"
+  },
+  "verification_tier": "dual_verified",
+  "routes": [
+    {
+      "id": "fuuko",
+      "title": "伊吹 風子（トゥルーエンド）",
+      "portrait": "https://t.vndb.org/ch/29/27929.jpg",
+      "prerequisites": [],
+      "is_true_ending": false,
+      "notes": "Start a new game. Guide A (にしなど) recommends Fuuko first: she must be cleared before Nagisa and Koumura for the light-use event. This route follows Nagisa until Apr 24, where 「そのままでいる」 branches to Fuuko. Save 1 is made before 「鼻を揉む」 on Apr 30 (A documents this save point). On the very first playthrough the Apr 14 follow-up menu does not appear, so it is left out here. Ending: 風子エピローグ (no light orb).",
+      "portrait_source": {
+        "url": "https://vndb.org/c501",
+        "api": "https://api.vndb.org/kana/character",
+        "character_id": "c501",
+        "verification": "Matched 伊吹 風子 by Japanese name in VNDB characters of v4; image.url returned directly by the Kana API (250x300)."
+      }
+    },
+    {
+      "id": "fuuko_good",
+      "title": "伊吹 風子（グッドエンド）",
+      "portrait": "https://t.vndb.org/ch/29/27929.jpg",
+      "prerequisites": [
+        "fuuko"
+      ],
+      "is_true_ending": false,
+      "notes": "Optional alternate ending (needed for 100% CG). Loads save 1 from the Fuuko section and chooses 「このままでいてもいいか？」 at the end. An ordinary cross-section load, not a structural bad-end return.",
+      "portrait_source": {
+        "url": "https://vndb.org/c501",
+        "api": "https://api.vndb.org/kana/character",
+        "character_id": "c501",
+        "verification": "Matched 伊吹 風子 by Japanese name in VNDB characters of v4; image.url returned directly by the Kana API (250x300)."
+      }
+    },
+    {
+      "id": "koumura",
+      "title": "幸村 俊夫",
+      "portrait": "https://t.vndb.org/ch/43/27943.jpg",
+      "prerequisites": [],
+      "is_true_ending": false,
+      "notes": "New game. Branches from the Nagisa line: Koumura joins as the third 3on3 member. Light orb 「幸村の光」.",
+      "portrait_source": {
+        "url": "https://vndb.org/c22633",
+        "api": "https://api.vndb.org/kana/character",
+        "character_id": "c22633",
+        "verification": "Matched 幸村 俊夫 by Japanese name in VNDB characters of v4; image.url returned directly by the Kana API (250x300)."
+      }
+    },
+    {
+      "id": "misae",
+      "title": "相楽 美佐枝",
+      "portrait": "https://t.vndb.org/ch/37/27937.jpg",
+      "prerequisites": [],
+      "is_true_ending": false,
+      "notes": "New game. Do not help Yoshino on Apr 20. Ending 美佐枝 (no orb itself; enables Misae's orb in the Tomoyo route).",
+      "portrait_source": {
+        "url": "https://vndb.org/c15851",
+        "api": "https://api.vndb.org/kana/character",
+        "character_id": "c15851",
+        "verification": "Matched 相楽 美佐枝 by Japanese name in VNDB characters of v4; image.url returned directly by the Kana API (250x300)."
+      }
+    },
+    {
+      "id": "tomoyo",
+      "title": "坂上 智代",
+      "portrait": "https://t.vndb.org/ch/31/27931.jpg",
+      "prerequisites": [
+        "misae"
+      ],
+      "is_true_ending": false,
+      "notes": "New game. Clear Misae first so that 「美佐枝の光」 is obtained on May 11 here (documented by A and the PS2/PS4 guides). Light orbs 「美佐枝の光」 and 「智代の光」.",
+      "portrait_source": {
+        "url": "https://vndb.org/c488",
+        "api": "https://api.vndb.org/kana/character",
+        "character_id": "c488",
+        "verification": "Matched 坂上 智代 by Japanese name in VNDB characters of v4; image.url returned directly by the Kana API (250x300)."
+      }
+    },
+    {
+      "id": "kyou",
+      "title": "藤林 杏",
+      "portrait": "https://t.vndb.org/ch/27/27927.jpg",
+      "prerequisites": [],
+      "is_true_ending": false,
+      "notes": "New game. Save 2 before the Apr 28 hair question (documented by A); the Ryou section loads it. Light orb 「杏の光」.",
+      "portrait_source": {
+        "url": "https://vndb.org/c537",
+        "api": "https://api.vndb.org/kana/character",
+        "character_id": "c537",
+        "verification": "Matched 藤林 杏 by Japanese name in VNDB characters of v4; image.url returned directly by the Kana API (250x300)."
+      }
+    },
+    {
+      "id": "ryou",
+      "title": "藤林 椋（椋エピローグ）",
+      "portrait": "https://t.vndb.org/ch/33/27933.jpg",
+      "prerequisites": [
+        "kyou"
+      ],
+      "is_true_ending": false,
+      "notes": "Loads save 2 from the Kyou section and takes the Ryou conditions (short hair, tanzanite, kiss). A prints no Ryou-specific option on May 3; both B guides print 「黙って杏を見ている」, used here with the A-omission placeholder. Ending 椋エピローグ (no orb; needed for 100% CG on console versions).",
+      "portrait_source": {
+        "url": "https://vndb.org/c6089",
+        "api": "https://api.vndb.org/kana/character",
+        "character_id": "c6089",
+        "verification": "Matched 藤林 椋 by Japanese name in VNDB characters of v4; image.url returned directly by the Kana API (250x300)."
+      }
+    },
+    {
+      "id": "baseball",
+      "title": "【任意】草野球",
+      "portrait": "https://t.vndb.org/ch/42/27942.jpg",
+      "prerequisites": [],
+      "is_true_ending": false,
+      "notes": "Optional scenario, no light orb; A says it need not be cleared. New game.",
+      "portrait_source": {
+        "url": "https://vndb.org/c15864",
+        "api": "https://api.vndb.org/kana/character",
+        "character_id": "c15864",
+        "verification": "Matched 古河 秋生 by Japanese name in VNDB characters of v4; image.url returned directly by the Kana API (250x300). Akio portrait used for the optional baseball scenario, whose team he organises."
+      }
+    },
+    {
+      "id": "kotomi",
+      "title": "一ノ瀬 ことみ",
+      "portrait": "https://t.vndb.org/ch/30/27930.jpg",
+      "prerequisites": [],
+      "is_true_ending": false,
+      "notes": "New game. Do not apologize to Ryou on Apr 15. Seven ♥ choices are taken, so no extra menu appears on May 5. Light orb 「ことみの光」.",
+      "portrait_source": {
+        "url": "https://vndb.org/c190",
+        "api": "https://api.vndb.org/kana/character",
+        "character_id": "c190",
+        "verification": "Matched 一ノ瀬 ことみ by Japanese name in VNDB characters of v4; image.url returned directly by the Kana API (250x300)."
+      }
+    },
+    {
+      "id": "kappei",
+      "title": "柊 勝平",
+      "portrait": "https://t.vndb.org/ch/40/27940.jpg",
+      "prerequisites": [],
+      "is_true_ending": false,
+      "notes": "New game. Help Yoshino on Apr 20 or the route ends badly. Light orb 「椋と勝平の光」.",
+      "portrait_source": {
+        "url": "https://vndb.org/c15854",
+        "api": "https://api.vndb.org/kana/character",
+        "character_id": "c15854",
+        "verification": "Matched 柊 勝平 by Japanese name in VNDB characters of v4; image.url returned directly by the Kana API (250x300)."
+      }
+    },
+    {
+      "id": "yukine",
+      "title": "宮沢 有紀寧",
+      "portrait": "https://t.vndb.org/ch/32/27932.jpg",
+      "prerequisites": [],
+      "is_true_ending": false,
+      "notes": "New game. Light orb 「有紀寧の光」.",
+      "portrait_source": {
+        "url": "https://vndb.org/c15850",
+        "api": "https://api.vndb.org/kana/character",
+        "character_id": "c15850",
+        "verification": "Matched 宮沢 有紀寧 by Japanese name in VNDB characters of v4; image.url returned directly by the Kana API (250x300)."
+      }
+    },
+    {
+      "id": "sunohara",
+      "title": "春原兄妹（陽平・芽衣）",
+      "portrait": "https://t.vndb.org/ch/36/27936.jpg",
+      "prerequisites": [],
+      "is_true_ending": false,
+      "notes": "New game. No bad end. Light orb 「春原兄妹の光」.",
+      "portrait_source": {
+        "url": "https://vndb.org/c15865",
+        "api": "https://api.vndb.org/kana/character",
+        "character_id": "c15865",
+        "verification": "Matched 春原 芽衣 by Japanese name in VNDB characters of v4; image.url returned directly by the Kana API (250x300)."
+      }
+    },
+    {
+      "id": "sunohara_bad",
+      "title": "【任意】春原陽平バッドエンド",
+      "portrait": "https://t.vndb.org/ch/34/27934.jpg",
+      "prerequisites": [],
+      "is_true_ending": false,
+      "notes": "Optional: A's dedicated chart for the special Sunohara Youhei bad ending (the section terminal is that bad ending; no light orb). Placed before Nagisa so that Nagisa stays the last School Life clear before After Story.",
+      "portrait_source": {
+        "url": "https://vndb.org/c4941",
+        "api": "https://api.vndb.org/kana/character",
+        "character_id": "c4941",
+        "verification": "Matched 春原 陽平 by Japanese name in VNDB characters of v4; image.url returned directly by the Kana API (250x300)."
+      }
+    },
+    {
+      "id": "nagisa",
+      "title": "古河 渚",
+      "portrait": "https://t.vndb.org/ch/28/27928.jpg",
+      "prerequisites": [
+        "fuuko"
+      ],
+      "is_true_ending": false,
+      "notes": "New game; clear it last among School Life routes. With Fuuko cleared and at least one orb held, the Apr 29 light-use event uses one orb (needed for the Kouko/Fuuko orbs in After Story). Apr 20 「手伝う」 and May 2 「好き」 are needed for Yoshino's and Sanae's orbs. Ending 渚 (no orb; unlocks After Story once all ten scenarios are cleared).",
+      "portrait_source": {
+        "url": "https://vndb.org/c478",
+        "api": "https://api.vndb.org/kana/character",
+        "character_id": "c478",
+        "verification": "Matched 古河 渚 by Japanese name in VNDB characters of v4; image.url returned directly by the Kana API (250x300)."
+      }
+    },
+    {
+      "id": "after_story",
+      "title": "AFTER STORY",
+      "portrait": "https://t.vndb.org/ch/92/40092.jpg",
+      "prerequisites": [
+        "fuuko",
+        "koumura",
+        "misae",
+        "tomoyo",
+        "kyou",
+        "kotomi",
+        "kappei",
+        "yukine",
+        "sunohara",
+        "nagisa"
+      ],
+      "is_true_ending": false,
+      "notes": "Start AFTER STORY from the title menu (needs all ten scenarios cleared and 8 orbs collected, or 7 after the light-use event). Early choices follow A's True End chart (the same flavour choices the PS4/PS3/Vita guide uses on its first run); the scenario chapters follow A's main chart. Save 3 before 「ダメじゃなくて無理」 (A and B), save 4 before 「協力する」 (B's セーブB; A documents a slightly later save in the birth arc). Orbs: 早苗, 芳野, 直幸, 公子, 風子. Ends in the illusionary world and returns to the title (not a bad end).",
+      "portrait_source": {
+        "url": "https://vndb.org/c15867",
+        "api": "https://api.vndb.org/kana/character",
+        "character_id": "c15867",
+        "verification": "Matched 岡崎 汐 by Japanese name in VNDB characters of v4; image.url returned directly by the Kana API (250x300)."
+      }
+    },
+    {
+      "id": "akio",
+      "title": "AFTER STORY（古河 秋生）",
+      "portrait": "https://t.vndb.org/ch/42/27942.jpg",
+      "prerequisites": [
+        "after_story"
+      ],
+      "is_true_ending": false,
+      "notes": "Load save 3 with 11+ orbs and choose 「仕方がない…」. Light orb 「秋生の光」 (13 in total). Ordinary cross-section load.",
+      "portrait_source": {
+        "url": "https://vndb.org/c15864",
+        "api": "https://api.vndb.org/kana/character",
+        "character_id": "c15864",
+        "verification": "Matched 古河 秋生 by Japanese name in VNDB characters of v4; image.url returned directly by the Kana API (250x300)."
+      }
+    },
+    {
+      "id": "true_end",
+      "title": "トゥルーエンド",
+      "portrait": "https://t.vndb.org/ch/28/27928.jpg",
+      "prerequisites": [
+        "akio"
+      ],
+      "is_true_ending": true,
+      "notes": "Load save 4 with all 13 orbs and choose 「協力する」: the birth arc leads straight to 渚エピローグ and the epilogue on the first pass (the 「呼ぶ」 menu only appears on later replays, so it is not listed).",
+      "portrait_source": {
+        "url": "https://vndb.org/c478",
+        "api": "https://api.vndb.org/kana/character",
+        "character_id": "c478",
+        "verification": "Matched 古河 渚 by Japanese name in VNDB characters of v4; image.url returned directly by the Kana API (250x300)."
+      }
+    }
+  ],
+  "recommended_order": [
+    "fuuko",
+    "fuuko_good",
+    "koumura",
+    "misae",
+    "tomoyo",
+    "kyou",
+    "ryou",
+    "baseball",
+    "kotomi",
+    "kappei",
+    "yukine",
+    "sunohara",
+    "sunohara_bad",
+    "nagisa",
+    "after_story",
+    "akio",
+    "true_end"
+  ],
+  "sources": [
+    {
+      "set": "A",
+      "url": "https://clannad247.cloudfree.jp/guide.html",
+      "title": "にしなど — CLANNAD 攻略（index, 攻略のポイント, 光の入手, プラットフォーム別の相違点）",
+      "language": "ja",
+      "notes": "Directly inspected (fetched 2026-12-13). Complete Japanese walkthrough of every scenario by the fan site にしなど (opened 2007). States it covers all platforms; the author verified PC初回限定版, PC Full Voice, PC Memorial Edition, PS2 and PSP personally and records clear reports from PS3, Xbox360 and Nintendo Switch players who used it. Supplies the recommended order (風子→幸村→美佐枝→智代→藤林姉妹→（草野球）→ことみ→勝平→有紀寧→春原兄妹→渚→AFTER STORY), the 15 orb acquisition/use points and the platform differences. Source of every jpGuide1 quotation."
+    },
+    {
+      "set": "A",
+      "url": "https://clannad247.cloudfree.jp/guide/fuuko.html",
+      "title": "にしなど — fuuko",
+      "language": "ja",
+      "notes": "Directly inspected component of Set A: Fuuko chart incl. Good End condition and the Apr 30 save note."
+    },
+    {
+      "set": "A",
+      "url": "https://clannad247.cloudfree.jp/guide/koumura.html",
+      "title": "にしなど — koumura",
+      "language": "ja",
+      "notes": "Directly inspected component of Set A: Koumura chart."
+    },
+    {
+      "set": "A",
+      "url": "https://clannad247.cloudfree.jp/guide/misae.html",
+      "title": "にしなど — misae",
+      "language": "ja",
+      "notes": "Directly inspected component of Set A: Misae chart."
+    },
+    {
+      "set": "A",
+      "url": "https://clannad247.cloudfree.jp/guide/tomoyo.html",
+      "title": "にしなど — tomoyo",
+      "language": "ja",
+      "notes": "Directly inspected component of Set A: Tomoyo chart incl. Misae orb."
+    },
+    {
+      "set": "A",
+      "url": "https://clannad247.cloudfree.jp/guide/fujibayashi.html",
+      "title": "にしなど — fujibayashi",
+      "language": "ja",
+      "notes": "Directly inspected component of Set A: Kyou/Ryou chart incl. the Apr 28 save for the Kyou/Ryou split and the Ryou epilogue conditions."
+    },
+    {
+      "set": "A",
+      "url": "https://clannad247.cloudfree.jp/guide/baseball.html",
+      "title": "にしなど — baseball",
+      "language": "ja",
+      "notes": "Directly inspected component of Set A: Baseball chart."
+    },
+    {
+      "set": "A",
+      "url": "https://clannad247.cloudfree.jp/guide/kotomi.html",
+      "title": "にしなど — kotomi",
+      "language": "ja",
+      "notes": "Directly inspected component of Set A: Kotomi chart."
+    },
+    {
+      "set": "A",
+      "url": "https://clannad247.cloudfree.jp/guide/kappei.html",
+      "title": "にしなど — kappei",
+      "language": "ja",
+      "notes": "Directly inspected component of Set A: Kappei chart."
+    },
+    {
+      "set": "A",
+      "url": "https://clannad247.cloudfree.jp/guide/yukine.html",
+      "title": "にしなど — yukine",
+      "language": "ja",
+      "notes": "Directly inspected component of Set A: Yukine chart."
+    },
+    {
+      "set": "A",
+      "url": "https://clannad247.cloudfree.jp/guide/sunohara.html",
+      "title": "にしなど — sunohara",
+      "language": "ja",
+      "notes": "Directly inspected component of Set A: Sunohara siblings chart."
+    },
+    {
+      "set": "A",
+      "url": "https://clannad247.cloudfree.jp/guide/nagisa.html",
+      "title": "にしなど — nagisa",
+      "language": "ja",
+      "notes": "Directly inspected component of Set A: Nagisa chart incl. the Apr 29 light-use event."
+    },
+    {
+      "set": "A",
+      "url": "https://clannad247.cloudfree.jp/guide/afterstory.html",
+      "title": "にしなど — afterstory",
+      "language": "ja",
+      "notes": "Directly inspected component of Set A: After Story main chart, Akio chart and True End chart incl. the save at 同棲編(1) and in the birth arc."
+    },
+    {
+      "set": "A",
+      "url": "https://clannad247.cloudfree.jp/guide/badend.html",
+      "title": "にしなど — badend",
+      "language": "ja",
+      "notes": "Directly inspected component of Set A: Sunohara Youhei bad-end chart and the list of every other bad ending with its trigger choice."
+    },
+    {
+      "set": "B",
+      "url": "https://www.onajiananomujina.com/entry/2020/04/02/055848",
+      "title": "同じ穴の貉（たゆすと）— PS4/PS3/PSVita版『CLANNAD』攻略その１ 攻略の手引きと推奨攻略順",
+      "language": "ja",
+      "notes": "Directly inspected independent Japanese firsthand walkthrough of the PS4 release (Prototype console port, the same port family as the Switch target). Its own play order and choices differ from A in flavour choices, so it is an independent second guide, not a copy. Order and orb dependencies; states the guide also applies to the Switch version (same game content)."
+    },
+    {
+      "set": "B",
+      "url": "https://www.onajiananomujina.com/entry/2020/04/03/100000",
+      "title": "同じ穴の貉（たゆすと）— PS4/PS3/PSVita版『CLANNAD』風子ルート",
+      "language": "ja",
+      "notes": "Directly inspected independent Japanese firsthand walkthrough of the PS4 release (Prototype console port, the same port family as the Switch target). Its own play order and choices differ from A in flavour choices, so it is an independent second guide, not a copy. Fuuko True/Good choice list."
+    },
+    {
+      "set": "B",
+      "url": "https://www.onajiananomujina.com/entry/2020/04/04/010853",
+      "title": "同じ穴の貉（たゆすと）— PS4/PS3/PSVita版『CLANNAD』幸村ルート",
+      "language": "ja",
+      "notes": "Directly inspected independent Japanese firsthand walkthrough of the PS4 release (Prototype console port, the same port family as the Switch target). Its own play order and choices differ from A in flavour choices, so it is an independent second guide, not a copy. Koumura choice list."
+    },
+    {
+      "set": "B",
+      "url": "https://www.onajiananomujina.com/entry/2020/04/08/170201",
+      "title": "同じ穴の貉（たゆすと）— PS4/PS3/PSVita版『CLANNAD』美佐江ルート",
+      "language": "ja",
+      "notes": "Directly inspected independent Japanese firsthand walkthrough of the PS4 release (Prototype console port, the same port family as the Switch target). Its own play order and choices differ from A in flavour choices, so it is an independent second guide, not a copy. Misae choice list."
+    },
+    {
+      "set": "B",
+      "url": "https://www.onajiananomujina.com/entry/2020/04/12/175124",
+      "title": "同じ穴の貉（たゆすと）— PS4/PS3/PSVita版『CLANNAD』智代ルート",
+      "language": "ja",
+      "notes": "Directly inspected independent Japanese firsthand walkthrough of the PS4 release (Prototype console port, the same port family as the Switch target). Its own play order and choices differ from A in flavour choices, so it is an independent second guide, not a copy. Tomoyo choice list incl. Misae orb."
+    },
+    {
+      "set": "B",
+      "url": "https://www.onajiananomujina.com/entry/2020/04/23/154323",
+      "title": "同じ穴の貉（たゆすと）— PS4/PS3/PSVita版『CLANNAD』ことみルート",
+      "language": "ja",
+      "notes": "Directly inspected independent Japanese firsthand walkthrough of the PS4 release (Prototype console port, the same port family as the Switch target). Its own play order and choices differ from A in flavour choices, so it is an independent second guide, not a copy. Kotomi choice list."
+    },
+    {
+      "set": "B",
+      "url": "https://www.onajiananomujina.com/entry/2020/05/08/224545",
+      "title": "同じ穴の貉（たゆすと）— PS4/PS3/PSVita版『CLANNAD』勝平ルート",
+      "language": "ja",
+      "notes": "Directly inspected independent Japanese firsthand walkthrough of the PS4 release (Prototype console port, the same port family as the Switch target). Its own play order and choices differ from A in flavour choices, so it is an independent second guide, not a copy. Kappei choice list."
+    },
+    {
+      "set": "B",
+      "url": "https://www.onajiananomujina.com/entry/2020/05/14/041304",
+      "title": "同じ穴の貉（たゆすと）— PS4/PS3/PSVita版『CLANNAD』藤林杏ルート",
+      "language": "ja",
+      "notes": "Directly inspected independent Japanese firsthand walkthrough of the PS4 release (Prototype console port, the same port family as the Switch target). Its own play order and choices differ from A in flavour choices, so it is an independent second guide, not a copy. Kyou choice list."
+    },
+    {
+      "set": "B",
+      "url": "https://www.onajiananomujina.com/entry/2020/05/18/100000",
+      "title": "同じ穴の貉（たゆすと）— PS4/PS3/PSVita版『CLANNAD』藤林涼ルート",
+      "language": "ja",
+      "notes": "Directly inspected independent Japanese firsthand walkthrough of the PS4 release (Prototype console port, the same port family as the Switch target). Its own play order and choices differ from A in flavour choices, so it is an independent second guide, not a copy. Ryou choice list (May 3 「黙って杏を見ている」)."
+    },
+    {
+      "set": "B",
+      "url": "https://www.onajiananomujina.com/entry/2020/05/19/163429",
+      "title": "同じ穴の貉（たゆすと）— PS4/PS3/PSVita版『CLANNAD』草野球ルート",
+      "language": "ja",
+      "notes": "Directly inspected independent Japanese firsthand walkthrough of the PS4 release (Prototype console port, the same port family as the Switch target). Its own play order and choices differ from A in flavour choices, so it is an independent second guide, not a copy. Baseball choice list."
+    },
+    {
+      "set": "B",
+      "url": "https://www.onajiananomujina.com/entry/2020/06/05/023556",
+      "title": "同じ穴の貉（たゆすと）— PS4/PS3/PSVita版『CLANNAD』有紀寧ルート",
+      "language": "ja",
+      "notes": "Directly inspected independent Japanese firsthand walkthrough of the PS4 release (Prototype console port, the same port family as the Switch target). Its own play order and choices differ from A in flavour choices, so it is an independent second guide, not a copy. Yukine choice list."
+    },
+    {
+      "set": "B",
+      "url": "https://www.onajiananomujina.com/entry/2020/06/07/030734",
+      "title": "同じ穴の貉（たゆすと）— PS4/PS3/PSVita版『CLANNAD』春原陽平ルート",
+      "language": "ja",
+      "notes": "Directly inspected independent Japanese firsthand walkthrough of the PS4 release (Prototype console port, the same port family as the Switch target). Its own play order and choices differ from A in flavour choices, so it is an independent second guide, not a copy. Sunohara Youhei bad-end choice list."
+    },
+    {
+      "set": "B",
+      "url": "https://www.onajiananomujina.com/entry/2020/06/15/215529",
+      "title": "同じ穴の貉（たゆすと）— PS4/PS3/PSVita版『CLANNAD』春原芽衣ルート",
+      "language": "ja",
+      "notes": "Directly inspected independent Japanese firsthand walkthrough of the PS4 release (Prototype console port, the same port family as the Switch target). Its own play order and choices differ from A in flavour choices, so it is an independent second guide, not a copy. Sunohara siblings choice list."
+    },
+    {
+      "set": "B",
+      "url": "https://www.onajiananomujina.com/entry/2020/07/02/024754",
+      "title": "同じ穴の貉（たゆすと）— PS4/PS3/PSVita版『CLANNAD』古河渚ルート",
+      "language": "ja",
+      "notes": "Directly inspected independent Japanese firsthand walkthrough of the PS4 release (Prototype console port, the same port family as the Switch target). Its own play order and choices differ from A in flavour choices, so it is an independent second guide, not a copy. Nagisa choice list incl. light-use note."
+    },
+    {
+      "set": "B",
+      "url": "https://www.onajiananomujina.com/entry/2020/08/23/clannad",
+      "title": "同じ穴の貉（たゆすと）— PS4/PS3/PSVita版『CLANNAD』AFTER STORY",
+      "language": "ja",
+      "notes": "Directly inspected independent Japanese firsthand walkthrough of the PS4 release (Prototype console port, the same port family as the Switch target). Its own play order and choices differ from A in flavour choices, so it is an independent second guide, not a copy. After Story choice list with (セーブA) before 「ダメじゃなくて無理」, (セーブB) before 「協力する」, the Akio load and the True End load."
+    },
+    {
+      "set": "B",
+      "url": "https://120en.net/kuranadokouryaku.html",
+      "title": "缶ジュース1本120円 — CLANNAD（PS2版）攻略",
+      "language": "ja",
+      "notes": "Directly inspected independent Japanese route-by-route chart for the PS2 version by すきまネコ (pages nagisa, kyou, kotomi, huuko, tomoyo, yukine, ryou, misae, mei, koumura, kaltupei, after, kusayakyuu). Different valid prefixes from A; prints bad-end triggers for most routes. Used as additional B corroboration where the PS4 guide does not print a step; its 「・・・」 spelling of ellipses is the author's typing."
+    }
+  ],
+  "source_search": {
+    "checked_at": "2026-12-13T09:00:00+00:00",
+    "secondary_japanese": {
+      "status": "found",
+      "queries": [
+        "誠也の部屋 CLANNAD 攻略 選択肢",
+        "seiya-saiga.com clannad",
+        "CLANNAD 攻略 選択肢 古河渚 藤林杏 一ノ瀬ことみ 坂上智代 伊吹風子 フローチャート",
+        "\"上書きで何か吹き込む\" CLANNAD 攻略",
+        "CLANNAD 攻略チャート 選択肢 \"窓の外を見る\" \"抱きしめる\""
+      ],
+      "sites_checked": [
+        "誠也の部屋 (seiya-saiga.com)",
+        "にしなど (clannad247.cloudfree.jp)",
+        "同じ穴の貉 (onajiananomujina.com)",
+        "缶ジュース1本120円 (120en.net)",
+        "CLANNAD 攻略LAB (clannad-lab.seesaa.net)",
+        "ゲーム攻略メモ (www5d.biglobe.ne.jp/~rodemass)"
+      ],
+      "candidates": [
+        {
+          "url": "https://seiya-saiga.com/game/key/clannad.html",
+          "assessment": "Inaccessible from this environment (connection reset on every attempt, including through a fetch proxy and the Wayback Machine). Not counted."
+        },
+        {
+          "url": "https://clannad247.cloudfree.jp/guide.html",
+          "assessment": "Accepted as Set A: complete, all-platform, flags and conditions for every scenario."
+        },
+        {
+          "url": "https://www.onajiananomujina.com/entry/2020/04/02/055848",
+          "assessment": "Accepted as Set B: complete independent PS4/PS3/Vita choice lists for every route and After Story, with documented saves for After Story; explicitly says the content also applies to the Switch version."
+        },
+        {
+          "url": "https://120en.net/kuranadokouryaku.html",
+          "assessment": "Accepted as additional independent B corroboration (PS2 version)."
+        },
+        {
+          "url": "https://clannad-lab.seesaa.net/article/66674272.html",
+          "assessment": "Found by search; not inspected further because two independent complete Japanese guides were already in hand. Not counted."
+        },
+        {
+          "url": "https://www5d.biglobe.ne.jp/~rodemass/game_k/gk_clannad.html",
+          "assessment": "Found by search; not inspected further for the same reason. Not counted."
+        }
+      ]
+    },
+    "english_walkthrough": {
+      "status": "not_found_after_search",
+      "queries": [
+        "CLANNAD walkthrough all routes choices Nagisa Fuko Kotomi After Story light orbs guide steam",
+        "steamcommunity sharedfiles CLANNAD complete walkthrough guide all endings light orbs"
+      ],
+      "sites_checked": [
+        "StrategyWiki",
+        "GitHub (bibanon wiki)",
+        "Scribd",
+        "Steam Community discussions",
+        "fuwanovel forums"
+      ],
+      "candidates": [
+        {
+          "url": "https://strategywiki.org/wiki/CLANNAD/Nagisa_Furukawa",
+          "assessment": "Route walkthrough pages exist, but every request was refused (HTTP 403 / browser check), so they could not be inspected. Not counted."
+        },
+        {
+          "url": "https://www.github.com/malkovich/bibanon/wiki/Clannad-Guide",
+          "assessment": "HTTP 404 when fetched. Not counted."
+        },
+        {
+          "url": "https://www.scribd.com/document/188326984/CLANNAD-Walkthrough",
+          "assessment": "Login-walled document of unknown provenance; not inspectable. Not counted."
+        },
+        {
+          "url": "https://steamcommunity.com/app/324160/discussions/0/2262438048237481886",
+          "assessment": "Discussion thread about orbs, not a walkthrough."
+        }
+      ]
+    }
+  },
+  "guide_target_resolution": "No edition was named by the caller. Automatic target: the Japanese Nintendo Switch package release (VNDB r121674, 2019-07-04, Japanese/English text), the newest official Japanese release, chosen because the owner plays CLANNAD's Switch version and because both guides support it: A records Switch clear reports from players using its charts and B (PS4, same Prototype port family) states its walkthrough applies to the Switch. A notes all ports are straight ports without added scenarios.",
+  "cover_selection": {
+    "source": "VNDB Kana exact-release image",
+    "release_url": "https://vndb.org/r121674",
+    "image_type": "pkgfront",
+    "dimensions": [
+      400,
+      651
+    ],
+    "rationale": "Portrait package front of the exact Switch package release, returned directly by the VNDB release API."
+  },
+  "disagreements": "Tier dual_verified: every section's executable sequence is guide A (にしなど); guide B (同じ穴の貉, PS4/PS3/Vita) independently lists each route's locking choices, endings and orb conditions, with 120en (PS2) as further corroboration. B often takes other flavour options at the same menus, so where B prints a different option jpGuide2 holds the B literal only when B prints the same option (same route and date, or the same date in another route's chart: see step_source_alignment), and otherwise the exact placeholder （第二ガイドに記載なし）. A few required (！) steps are printed by A only (for example Nagisa Apr 28 「考え直す」/「頼まない」/「別に無理はしなくていいぞ」, Kappei and Yukine Apr 24 「逃げる」, Kotomi May 4 「…もうこのままでいい」): B reaches the same route through a different valid prefix (Kotomi: both B guides take 「このままでもいいか…」 at what is apparently an earlier menu of the same day) and agrees on the route's locking choice and ending. No English walkthrough could be inspected (StrategyWiki refused every request), so English is absent after search.\n\nLiteral reconciliation for simpleJp (A's quotations stay verbatim in jpGuide1): A writes a quote inside a choice with 『』 because it wraps every choice in 「」; simpleJp uses 「」 as both B guides print it (「あきらめるな」と言う, 常に語尾に「それと便座カバー」と付けろ). A's Sunohara bad-end chart alone spells 「走って買いに行く」; every other A chart and B print 「走って買いにいく」, used in simpleJp. A prints 「LV1」/「LV2」 where B prints 「 Lv1」; A's spelling is kept. A prints 「マジ？　いいのか？」 with a full-width space, as 120en does; the PS4 guide omits the space. Fuuko's final choice is 「キスしてもいいか？」 in A and 120en and 「キスしていいか？」 in the PS4 guide; A and 120en are followed. The Apr 23 option from Sunohara's phone gag is drawn at random each playthrough (120en: 「この選択肢は毎回変わります」), so its wording can differ on screen.\n\nPlatform text: A marks some After Story options as having effects only on PC and one option (「見たいと言う」) as appearing only on PC. To stay safe on the Switch target, After Story's May 5–May 16 choices and 同棲編(3)/(4) follow A's True End chart (「自分を落ち着かせる」 … 「協力する」), which matches the PS4 guide's first run, while the scenario chapters (早苗 「好き」, 同棲編(2), 芳野(1), 汐 「見に行く」) follow A's main chart; all of these menus are flavour except those marked ！/●, so the mix is executable. A notes PS2/PSP show 「エプロンだけの日」 for PC 「裸エプロンの日」; that menu is not used here.\n\nSaves: save 1 (Fuuko, before 「鼻を揉む」) and save 2 (Kyou, before the Apr 28 hair question) are A-only documented save points; save 3 (before 「ダメじゃなくて無理」) is documented by both (A: ここでセーブ; B: セーブA); save 4 is B's セーブB before 「協力する」, earlier than A's suggested save when the birth-arc CG appears (earlier documented position used). The four later sections that start from these saves (Fuuko Good End, Ryou, Akio, True End) begin with ordinary cross-section loads, not isLoad returns.\n\nNon-main endings: the Fuuko Good End, the Ryou epilogue and the Sunohara Youhei bad end are full sections because A documents them with charts or save points. A's bad-end page and 120en list many other bad endings, each reached by taking the wrong option at a step of the main path (for example Nagisa May 11 「あんたは父親としては失格だ」 → 夢の終幕, Kyou Apr 25 「どこかで時間をつぶす」 → タイムオーバー, Kotomi Apr 30 「様子を見る」, Tomoyo May 5 「このままでいいと思った」, Yukine 「起こす」, Misae Apr 21 missing answers → 届かぬ願い, Kappei 「まぁ…しょうがないな…」, After Story 同棲編(3) 「違う」/「殴りつける」 → 還らざる時の終わりに, the baseball losses). Neither guide documents a save before these branches, and the standards forbid inventing saves; a replay-from-the-start detour for each would repeat 30–80 choices. They are therefore named in the enGuide text of the step where the wrong option appears instead of being emitted as badEndPath detours. This is a known scope limit for the reviewers to rule on; the gamebook GAME OVERs and the generic 終わる世界 ending are likewise not detoured.\n\nConditional menus: on the very first playthrough the Apr 14 follow-up 「適当に思いついた言葉を発する」 does not appear (A: 初回通過時は選択肢が出現しない), so the first section omits it and every later section includes it. On the first 13-orb pass the birth arc goes straight to 渚エピローグ without the 「呼ぶ」 menu (A, 120en), so the True End section ends at 「協力する」. Koumura with Koumura as the 3on3 member has no Apr 30 choice (A). Kotomi's chart takes seven ♥ choices, so the extra 「今は黙っておく」 menu does not appear. In the optional Sunohara bad-end chart, A lists 「資料室へ」 on Apr 19, which A says the PS2 version lacks; the PS4 guide lists it.\n\nOrb plan (A 光の入手): Fuuko first with no orb, then Koumura (no light-use because no orb is held yet), Misae before Tomoyo (Misae's orb is taken in Tomoyo), Kyou, Kotomi, Kappei, Yukine, Sunohara (8 orbs with Koumura and Tomoyo/Misae), Nagisa last (the Apr 29 light-use event spends one: 7), After Story +5 (早苗, 芳野, 直幸, 公子, 風子 = 12), Akio needs 11 and gives the 13th, the True End needs 13.",
+  "generated_at": "2026-12-13T09:00:00+00:00",
+  "step_source_alignment": {
+    "fuuko": [
+      {
+        "step": 0,
+        "source": "en120",
+        "page": "huuko",
+        "coverage": "same route"
+      },
+      {
+        "step": 1,
+        "source": "mujina",
+        "page": "fuuko",
+        "coverage": "same route"
+      },
+      {
+        "step": 2,
+        "source": "mujina",
+        "page": "kappei",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 3,
+        "source": "mujina",
+        "page": "fuuko",
+        "coverage": "same route"
+      },
+      {
+        "step": 4,
+        "source": "mujina",
+        "page": "fuuko",
+        "coverage": "same route"
+      },
+      {
+        "step": 5,
+        "source": "mujina",
+        "page": "fuuko",
+        "coverage": "same route"
+      },
+      {
+        "step": 6,
+        "source": "mujina",
+        "page": "fuuko",
+        "coverage": "same route"
+      },
+      {
+        "step": 7,
+        "source": "mujina",
+        "page": "fuuko",
+        "coverage": "same route"
+      },
+      {
+        "step": 8,
+        "source": "mujina",
+        "page": "kappei",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 9,
+        "source": "mujina",
+        "page": "fuuko",
+        "coverage": "same route"
+      },
+      {
+        "step": 10,
+        "source": "mujina",
+        "page": "kappei",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 11,
+        "source": "mujina",
+        "page": "fuuko",
+        "coverage": "same route"
+      },
+      {
+        "step": 12,
+        "source": "mujina",
+        "page": "fuuko",
+        "coverage": "same route"
+      },
+      {
+        "step": 13,
+        "source": "mujina",
+        "page": "fuuko",
+        "coverage": "same route"
+      },
+      {
+        "step": 15,
+        "source": "mujina",
+        "page": "kappei",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 16,
+        "source": "mujina",
+        "page": "fuuko",
+        "coverage": "same route"
+      },
+      {
+        "step": 17,
+        "source": "mujina",
+        "page": "fuuko",
+        "coverage": "same route"
+      },
+      {
+        "step": 18,
+        "source": "mujina",
+        "page": "fuuko",
+        "coverage": "same route"
+      },
+      {
+        "step": 19,
+        "source": "mujina",
+        "page": "fuuko",
+        "coverage": "same route"
+      },
+      {
+        "step": 20,
+        "source": "mujina",
+        "page": "fuuko",
+        "coverage": "same route"
+      },
+      {
+        "step": 21,
+        "source": "en120",
+        "page": "kusayakyuu",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 22,
+        "source": "mujina",
+        "page": "fuuko",
+        "coverage": "same route"
+      },
+      {
+        "step": 24,
+        "source": "mujina",
+        "page": "fuuko",
+        "coverage": "same route"
+      },
+      {
+        "step": 25,
+        "source": "mujina",
+        "page": "fuuko",
+        "coverage": "same route"
+      },
+      {
+        "step": 26,
+        "source": "mujina",
+        "page": "fuuko",
+        "coverage": "same route"
+      },
+      {
+        "step": 27,
+        "source": "mujina",
+        "page": "fuuko",
+        "coverage": "same route"
+      },
+      {
+        "step": 28,
+        "source": "mujina",
+        "page": "fuuko",
+        "coverage": "same route"
+      },
+      {
+        "step": 30,
+        "source": "mujina",
+        "page": "fuuko",
+        "coverage": "same route"
+      },
+      {
+        "step": 31,
+        "source": "mujina",
+        "page": "fuuko",
+        "coverage": "same route"
+      },
+      {
+        "step": 32,
+        "source": "en120",
+        "page": "huuko",
+        "coverage": "same route"
+      },
+      {
+        "step": 33,
+        "source": "mujina",
+        "page": "fuuko",
+        "coverage": "same route"
+      },
+      {
+        "step": 34,
+        "source": "mujina",
+        "page": "fuuko",
+        "coverage": "same route"
+      },
+      {
+        "step": 35,
+        "source": "mujina",
+        "page": "fuuko",
+        "coverage": "same route"
+      },
+      {
+        "step": 36,
+        "source": "mujina",
+        "page": "fuuko",
+        "coverage": "same route"
+      },
+      {
+        "step": 37,
+        "source": "mujina",
+        "page": "fuuko",
+        "coverage": "same route"
+      },
+      {
+        "step": 38,
+        "source": "en120",
+        "page": "huuko",
+        "coverage": "same route"
+      },
+      {
+        "step": 39,
+        "source": "mujina",
+        "page": "fuuko",
+        "coverage": "same route"
+      },
+      {
+        "step": 41,
+        "source": "mujina",
+        "page": "fuuko",
+        "coverage": "same route"
+      },
+      {
+        "step": 42,
+        "source": "mujina",
+        "page": "fuuko",
+        "coverage": "same route"
+      },
+      {
+        "step": 43,
+        "source": "mujina",
+        "page": "fuuko",
+        "coverage": "same route"
+      },
+      {
+        "step": 44,
+        "source": "mujina",
+        "page": "baseball",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 45,
+        "source": "mujina",
+        "page": "fuuko",
+        "coverage": "same route"
+      },
+      {
+        "step": 46,
+        "source": "mujina",
+        "page": "fuuko",
+        "coverage": "same route"
+      },
+      {
+        "step": 47,
+        "source": "mujina",
+        "page": "fuuko",
+        "coverage": "same route"
+      },
+      {
+        "step": 48,
+        "source": "en120",
+        "page": "huuko",
+        "coverage": "same route"
+      },
+      {
+        "step": 49,
+        "source": "mujina",
+        "page": "fuuko",
+        "coverage": "same route"
+      },
+      {
+        "step": 50,
+        "source": "mujina",
+        "page": "fuuko",
+        "coverage": "same route"
+      },
+      {
+        "step": 51,
+        "source": "mujina",
+        "page": "fuuko",
+        "coverage": "same route"
+      },
+      {
+        "step": 52,
+        "source": "mujina",
+        "page": "fuuko",
+        "coverage": "same route"
+      },
+      {
+        "step": 53,
+        "source": "mujina",
+        "page": "fuuko",
+        "coverage": "same route"
+      },
+      {
+        "step": 54,
+        "source": "mujina",
+        "page": "fuuko",
+        "coverage": "same route"
+      },
+      {
+        "step": 55,
+        "source": "mujina",
+        "page": "fuuko",
+        "coverage": "same route"
+      },
+      {
+        "step": 56,
+        "source": "mujina",
+        "page": "fuuko",
+        "coverage": "same route"
+      },
+      {
+        "step": 57,
+        "source": "mujina",
+        "page": "baseball",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 58,
+        "source": "mujina",
+        "page": "fuuko",
+        "coverage": "same route"
+      },
+      {
+        "step": 59,
+        "source": "mujina",
+        "page": "fuuko",
+        "coverage": "same route"
+      },
+      {
+        "step": 61,
+        "source": "mujina",
+        "page": "fuuko",
+        "coverage": "same route"
+      },
+      {
+        "step": 62,
+        "source": "mujina",
+        "page": "fuuko",
+        "coverage": "same route"
+      },
+      {
+        "step": 63,
+        "source": "en120",
+        "page": "huuko",
+        "coverage": "same route"
+      },
+      {
+        "step": 65,
+        "source": "mujina",
+        "page": "fuuko",
+        "coverage": "same route"
+      },
+      {
+        "step": 66,
+        "source": "mujina",
+        "page": "fuuko",
+        "coverage": "same route"
+      },
+      {
+        "step": 67,
+        "source": "mujina",
+        "page": "fuuko",
+        "coverage": "same route"
+      },
+      {
+        "step": 69,
+        "source": "mujina",
+        "page": "fuuko",
+        "coverage": "same route"
+      },
+      {
+        "step": 70,
+        "source": "mujina",
+        "page": "fuuko",
+        "coverage": "same route"
+      },
+      {
+        "step": 73,
+        "source": "mujina",
+        "page": "fuuko",
+        "coverage": "same route"
+      },
+      {
+        "step": 74,
+        "source": "mujina",
+        "page": "fuuko",
+        "coverage": "same route"
+      },
+      {
+        "step": 78,
+        "source": "mujina",
+        "page": "fuuko",
+        "coverage": "same route"
+      },
+      {
+        "step": 80,
+        "source": "mujina",
+        "page": "fuuko",
+        "coverage": "same route"
+      },
+      {
+        "step": 81,
+        "source": "en120",
+        "page": "huuko",
+        "coverage": "same route"
+      }
+    ],
+    "fuuko_good": [
+      {
+        "step": 1,
+        "source": "mujina",
+        "page": "fuuko",
+        "coverage": "same route"
+      },
+      {
+        "step": 3,
+        "source": "mujina",
+        "page": "fuuko",
+        "coverage": "same route"
+      }
+    ],
+    "koumura": [
+      {
+        "step": 0,
+        "source": "en120",
+        "page": "koumura",
+        "coverage": "same route"
+      },
+      {
+        "step": 1,
+        "source": "en120",
+        "page": "koumura",
+        "coverage": "same route"
+      },
+      {
+        "step": 2,
+        "source": "mujina",
+        "page": "kyou",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 3,
+        "source": "mujina",
+        "page": "kappei",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 4,
+        "source": "mujina",
+        "page": "koumura",
+        "coverage": "same route"
+      },
+      {
+        "step": 5,
+        "source": "mujina",
+        "page": "koumura",
+        "coverage": "same route"
+      },
+      {
+        "step": 6,
+        "source": "mujina",
+        "page": "koumura",
+        "coverage": "same route"
+      },
+      {
+        "step": 7,
+        "source": "mujina",
+        "page": "koumura",
+        "coverage": "same route"
+      },
+      {
+        "step": 8,
+        "source": "mujina",
+        "page": "koumura",
+        "coverage": "same route"
+      },
+      {
+        "step": 9,
+        "source": "mujina",
+        "page": "koumura",
+        "coverage": "same route"
+      },
+      {
+        "step": 10,
+        "source": "mujina",
+        "page": "kyou",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 12,
+        "source": "mujina",
+        "page": "baseball",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 13,
+        "source": "mujina",
+        "page": "koumura",
+        "coverage": "same route"
+      },
+      {
+        "step": 14,
+        "source": "mujina",
+        "page": "kappei",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 15,
+        "source": "mujina",
+        "page": "koumura",
+        "coverage": "same route"
+      },
+      {
+        "step": 16,
+        "source": "mujina",
+        "page": "koumura",
+        "coverage": "same route"
+      },
+      {
+        "step": 18,
+        "source": "mujina",
+        "page": "koumura",
+        "coverage": "same route"
+      },
+      {
+        "step": 19,
+        "source": "mujina",
+        "page": "kappei",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 21,
+        "source": "mujina",
+        "page": "koumura",
+        "coverage": "same route"
+      },
+      {
+        "step": 22,
+        "source": "mujina",
+        "page": "koumura",
+        "coverage": "same route"
+      },
+      {
+        "step": 23,
+        "source": "mujina",
+        "page": "koumura",
+        "coverage": "same route"
+      },
+      {
+        "step": 24,
+        "source": "mujina",
+        "page": "baseball",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 25,
+        "source": "mujina",
+        "page": "koumura",
+        "coverage": "same route"
+      },
+      {
+        "step": 26,
+        "source": "mujina",
+        "page": "koumura",
+        "coverage": "same route"
+      },
+      {
+        "step": 27,
+        "source": "mujina",
+        "page": "koumura",
+        "coverage": "same route"
+      },
+      {
+        "step": 28,
+        "source": "en120",
+        "page": "koumura",
+        "coverage": "same route"
+      },
+      {
+        "step": 29,
+        "source": "mujina",
+        "page": "koumura",
+        "coverage": "same route"
+      },
+      {
+        "step": 30,
+        "source": "en120",
+        "page": "koumura",
+        "coverage": "same route"
+      },
+      {
+        "step": 31,
+        "source": "mujina",
+        "page": "koumura",
+        "coverage": "same route"
+      },
+      {
+        "step": 32,
+        "source": "mujina",
+        "page": "koumura",
+        "coverage": "same route"
+      },
+      {
+        "step": 33,
+        "source": "mujina",
+        "page": "misae",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 34,
+        "source": "mujina",
+        "page": "koumura",
+        "coverage": "same route"
+      },
+      {
+        "step": 35,
+        "source": "mujina",
+        "page": "misae",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 36,
+        "source": "en120",
+        "page": "koumura",
+        "coverage": "same route"
+      },
+      {
+        "step": 37,
+        "source": "mujina",
+        "page": "koumura",
+        "coverage": "same route"
+      },
+      {
+        "step": 39,
+        "source": "en120",
+        "page": "koumura",
+        "coverage": "same route"
+      },
+      {
+        "step": 40,
+        "source": "mujina",
+        "page": "kyou",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 41,
+        "source": "mujina",
+        "page": "koumura",
+        "coverage": "same route"
+      },
+      {
+        "step": 42,
+        "source": "mujina",
+        "page": "koumura",
+        "coverage": "same route"
+      },
+      {
+        "step": 43,
+        "source": "mujina",
+        "page": "koumura",
+        "coverage": "same route"
+      },
+      {
+        "step": 44,
+        "source": "mujina",
+        "page": "koumura",
+        "coverage": "same route"
+      },
+      {
+        "step": 45,
+        "source": "mujina",
+        "page": "koumura",
+        "coverage": "same route"
+      },
+      {
+        "step": 46,
+        "source": "mujina",
+        "page": "kyou",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 47,
+        "source": "en120",
+        "page": "koumura",
+        "coverage": "same route"
+      },
+      {
+        "step": 48,
+        "source": "mujina",
+        "page": "koumura",
+        "coverage": "same route"
+      },
+      {
+        "step": 49,
+        "source": "mujina",
+        "page": "koumura",
+        "coverage": "same route"
+      },
+      {
+        "step": 50,
+        "source": "mujina",
+        "page": "koumura",
+        "coverage": "same route"
+      },
+      {
+        "step": 51,
+        "source": "en120",
+        "page": "koumura",
+        "coverage": "same route"
+      },
+      {
+        "step": 52,
+        "source": "en120",
+        "page": "koumura",
+        "coverage": "same route"
+      },
+      {
+        "step": 53,
+        "source": "en120",
+        "page": "koumura",
+        "coverage": "same route"
+      },
+      {
+        "step": 54,
+        "source": "en120",
+        "page": "koumura",
+        "coverage": "same route"
+      },
+      {
+        "step": 55,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 56,
+        "source": "mujina",
+        "page": "koumura",
+        "coverage": "same route"
+      },
+      {
+        "step": 57,
+        "source": "mujina",
+        "page": "koumura",
+        "coverage": "same route"
+      },
+      {
+        "step": 58,
+        "source": "mujina",
+        "page": "koumura",
+        "coverage": "same route"
+      },
+      {
+        "step": 59,
+        "source": "en120",
+        "page": "koumura",
+        "coverage": "same route"
+      }
+    ],
+    "misae": [
+      {
+        "step": 0,
+        "source": "en120",
+        "page": "misae",
+        "coverage": "same route"
+      },
+      {
+        "step": 1,
+        "source": "en120",
+        "page": "misae",
+        "coverage": "same route"
+      },
+      {
+        "step": 2,
+        "source": "mujina",
+        "page": "kyou",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 3,
+        "source": "mujina",
+        "page": "kappei",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 4,
+        "source": "mujina",
+        "page": "misae",
+        "coverage": "same route"
+      },
+      {
+        "step": 5,
+        "source": "mujina",
+        "page": "misae",
+        "coverage": "same route"
+      },
+      {
+        "step": 6,
+        "source": "mujina",
+        "page": "misae",
+        "coverage": "same route"
+      },
+      {
+        "step": 7,
+        "source": "mujina",
+        "page": "misae",
+        "coverage": "same route"
+      },
+      {
+        "step": 8,
+        "source": "mujina",
+        "page": "misae",
+        "coverage": "same route"
+      },
+      {
+        "step": 9,
+        "source": "mujina",
+        "page": "misae",
+        "coverage": "same route"
+      },
+      {
+        "step": 10,
+        "source": "en120",
+        "page": "kyou",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 12,
+        "source": "mujina",
+        "page": "kyou",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 13,
+        "source": "mujina",
+        "page": "misae",
+        "coverage": "same route"
+      },
+      {
+        "step": 14,
+        "source": "mujina",
+        "page": "kappei",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 15,
+        "source": "mujina",
+        "page": "misae",
+        "coverage": "same route"
+      },
+      {
+        "step": 17,
+        "source": "mujina",
+        "page": "misae",
+        "coverage": "same route"
+      },
+      {
+        "step": 18,
+        "source": "mujina",
+        "page": "misae",
+        "coverage": "same route"
+      },
+      {
+        "step": 19,
+        "source": "en120",
+        "page": "misae",
+        "coverage": "same route"
+      },
+      {
+        "step": 20,
+        "source": "mujina",
+        "page": "misae",
+        "coverage": "same route"
+      },
+      {
+        "step": 21,
+        "source": "mujina",
+        "page": "misae",
+        "coverage": "same route"
+      },
+      {
+        "step": 22,
+        "source": "mujina",
+        "page": "fuuko",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 23,
+        "source": "mujina",
+        "page": "kyou",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 24,
+        "source": "en120",
+        "page": "misae",
+        "coverage": "same route"
+      },
+      {
+        "step": 25,
+        "source": "mujina",
+        "page": "misae",
+        "coverage": "same route"
+      },
+      {
+        "step": 26,
+        "source": "mujina",
+        "page": "misae",
+        "coverage": "same route"
+      },
+      {
+        "step": 27,
+        "source": "mujina",
+        "page": "misae",
+        "coverage": "same route"
+      },
+      {
+        "step": 28,
+        "source": "mujina",
+        "page": "misae",
+        "coverage": "same route"
+      },
+      {
+        "step": 29,
+        "source": "mujina",
+        "page": "baseball",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 30,
+        "source": "mujina",
+        "page": "fuuko",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 31,
+        "source": "mujina",
+        "page": "fuuko",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 32,
+        "source": "mujina",
+        "page": "tomoyo",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 33,
+        "source": "mujina",
+        "page": "misae",
+        "coverage": "same route"
+      },
+      {
+        "step": 34,
+        "source": "mujina",
+        "page": "misae",
+        "coverage": "same route"
+      },
+      {
+        "step": 35,
+        "source": "mujina",
+        "page": "tomoyo",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 36,
+        "source": "mujina",
+        "page": "tomoyo",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 37,
+        "source": "en120",
+        "page": "tomoyo",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 38,
+        "source": "mujina",
+        "page": "misae",
+        "coverage": "same route"
+      },
+      {
+        "step": 39,
+        "source": "mujina",
+        "page": "misae",
+        "coverage": "same route"
+      },
+      {
+        "step": 40,
+        "source": "mujina",
+        "page": "misae",
+        "coverage": "same route"
+      },
+      {
+        "step": 41,
+        "source": "mujina",
+        "page": "misae",
+        "coverage": "same route"
+      }
+    ],
+    "tomoyo": [
+      {
+        "step": 0,
+        "source": "en120",
+        "page": "tomoyo",
+        "coverage": "same route"
+      },
+      {
+        "step": 1,
+        "source": "en120",
+        "page": "tomoyo",
+        "coverage": "same route"
+      },
+      {
+        "step": 2,
+        "source": "mujina",
+        "page": "tomoyo",
+        "coverage": "same route"
+      },
+      {
+        "step": 3,
+        "source": "en120",
+        "page": "tomoyo",
+        "coverage": "same route"
+      },
+      {
+        "step": 4,
+        "source": "mujina",
+        "page": "tomoyo",
+        "coverage": "same route"
+      },
+      {
+        "step": 5,
+        "source": "mujina",
+        "page": "tomoyo",
+        "coverage": "same route"
+      },
+      {
+        "step": 6,
+        "source": "mujina",
+        "page": "tomoyo",
+        "coverage": "same route"
+      },
+      {
+        "step": 7,
+        "source": "mujina",
+        "page": "tomoyo",
+        "coverage": "same route"
+      },
+      {
+        "step": 8,
+        "source": "mujina",
+        "page": "tomoyo",
+        "coverage": "same route"
+      },
+      {
+        "step": 9,
+        "source": "mujina",
+        "page": "tomoyo",
+        "coverage": "same route"
+      },
+      {
+        "step": 10,
+        "source": "mujina",
+        "page": "tomoyo",
+        "coverage": "same route"
+      },
+      {
+        "step": 11,
+        "source": "en120",
+        "page": "tomoyo",
+        "coverage": "same route"
+      },
+      {
+        "step": 13,
+        "source": "mujina",
+        "page": "tomoyo",
+        "coverage": "same route"
+      },
+      {
+        "step": 14,
+        "source": "mujina",
+        "page": "tomoyo",
+        "coverage": "same route"
+      },
+      {
+        "step": 15,
+        "source": "mujina",
+        "page": "tomoyo",
+        "coverage": "same route"
+      },
+      {
+        "step": 16,
+        "source": "mujina",
+        "page": "tomoyo",
+        "coverage": "same route"
+      },
+      {
+        "step": 17,
+        "source": "mujina",
+        "page": "tomoyo",
+        "coverage": "same route"
+      },
+      {
+        "step": 18,
+        "source": "mujina",
+        "page": "tomoyo",
+        "coverage": "same route"
+      },
+      {
+        "step": 19,
+        "source": "mujina",
+        "page": "tomoyo",
+        "coverage": "same route"
+      },
+      {
+        "step": 20,
+        "source": "mujina",
+        "page": "tomoyo",
+        "coverage": "same route"
+      },
+      {
+        "step": 21,
+        "source": "mujina",
+        "page": "tomoyo",
+        "coverage": "same route"
+      },
+      {
+        "step": 22,
+        "source": "en120",
+        "page": "tomoyo",
+        "coverage": "same route"
+      },
+      {
+        "step": 24,
+        "source": "mujina",
+        "page": "tomoyo",
+        "coverage": "same route"
+      },
+      {
+        "step": 25,
+        "source": "mujina",
+        "page": "tomoyo",
+        "coverage": "same route"
+      },
+      {
+        "step": 26,
+        "source": "mujina",
+        "page": "tomoyo",
+        "coverage": "same route"
+      },
+      {
+        "step": 27,
+        "source": "mujina",
+        "page": "tomoyo",
+        "coverage": "same route"
+      },
+      {
+        "step": 28,
+        "source": "mujina",
+        "page": "kappei",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 29,
+        "source": "mujina",
+        "page": "tomoyo",
+        "coverage": "same route"
+      },
+      {
+        "step": 30,
+        "source": "mujina",
+        "page": "tomoyo",
+        "coverage": "same route"
+      },
+      {
+        "step": 31,
+        "source": "mujina",
+        "page": "tomoyo",
+        "coverage": "same route"
+      },
+      {
+        "step": 32,
+        "source": "mujina",
+        "page": "tomoyo",
+        "coverage": "same route"
+      },
+      {
+        "step": 33,
+        "source": "mujina",
+        "page": "baseball",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 34,
+        "source": "en120",
+        "page": "tomoyo",
+        "coverage": "same route"
+      },
+      {
+        "step": 35,
+        "source": "mujina",
+        "page": "tomoyo",
+        "coverage": "same route"
+      },
+      {
+        "step": 36,
+        "source": "mujina",
+        "page": "tomoyo",
+        "coverage": "same route"
+      },
+      {
+        "step": 37,
+        "source": "mujina",
+        "page": "tomoyo",
+        "coverage": "same route"
+      },
+      {
+        "step": 38,
+        "source": "en120",
+        "page": "tomoyo",
+        "coverage": "same route"
+      },
+      {
+        "step": 39,
+        "source": "mujina",
+        "page": "tomoyo",
+        "coverage": "same route"
+      },
+      {
+        "step": 40,
+        "source": "mujina",
+        "page": "tomoyo",
+        "coverage": "same route"
+      },
+      {
+        "step": 41,
+        "source": "mujina",
+        "page": "tomoyo",
+        "coverage": "same route"
+      },
+      {
+        "step": 42,
+        "source": "mujina",
+        "page": "tomoyo",
+        "coverage": "same route"
+      },
+      {
+        "step": 43,
+        "source": "mujina",
+        "page": "tomoyo",
+        "coverage": "same route"
+      },
+      {
+        "step": 44,
+        "source": "mujina",
+        "page": "tomoyo",
+        "coverage": "same route"
+      },
+      {
+        "step": 45,
+        "source": "mujina",
+        "page": "tomoyo",
+        "coverage": "same route"
+      },
+      {
+        "step": 47,
+        "source": "en120",
+        "page": "tomoyo",
+        "coverage": "same route"
+      },
+      {
+        "step": 48,
+        "source": "mujina",
+        "page": "tomoyo",
+        "coverage": "same route"
+      },
+      {
+        "step": 49,
+        "source": "mujina",
+        "page": "tomoyo",
+        "coverage": "same route"
+      },
+      {
+        "step": 50,
+        "source": "en120",
+        "page": "tomoyo",
+        "coverage": "same route"
+      },
+      {
+        "step": 51,
+        "source": "mujina",
+        "page": "tomoyo",
+        "coverage": "same route"
+      },
+      {
+        "step": 52,
+        "source": "mujina",
+        "page": "tomoyo",
+        "coverage": "same route"
+      },
+      {
+        "step": 53,
+        "source": "mujina",
+        "page": "tomoyo",
+        "coverage": "same route"
+      },
+      {
+        "step": 54,
+        "source": "mujina",
+        "page": "tomoyo",
+        "coverage": "same route"
+      },
+      {
+        "step": 55,
+        "source": "mujina",
+        "page": "tomoyo",
+        "coverage": "same route"
+      },
+      {
+        "step": 56,
+        "source": "mujina",
+        "page": "tomoyo",
+        "coverage": "same route"
+      },
+      {
+        "step": 57,
+        "source": "mujina",
+        "page": "tomoyo",
+        "coverage": "same route"
+      },
+      {
+        "step": 58,
+        "source": "mujina",
+        "page": "tomoyo",
+        "coverage": "same route"
+      },
+      {
+        "step": 59,
+        "source": "mujina",
+        "page": "tomoyo",
+        "coverage": "same route"
+      },
+      {
+        "step": 60,
+        "source": "mujina",
+        "page": "tomoyo",
+        "coverage": "same route"
+      },
+      {
+        "step": 61,
+        "source": "mujina",
+        "page": "tomoyo",
+        "coverage": "same route"
+      },
+      {
+        "step": 62,
+        "source": "mujina",
+        "page": "tomoyo",
+        "coverage": "same route"
+      }
+    ],
+    "kyou": [
+      {
+        "step": 0,
+        "source": "en120",
+        "page": "kyou",
+        "coverage": "same route"
+      },
+      {
+        "step": 1,
+        "source": "en120",
+        "page": "kyou",
+        "coverage": "same route"
+      },
+      {
+        "step": 2,
+        "source": "mujina",
+        "page": "kyou",
+        "coverage": "same route"
+      },
+      {
+        "step": 3,
+        "source": "mujina",
+        "page": "fuuko",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 4,
+        "source": "en120",
+        "page": "nagisa",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 5,
+        "source": "en120",
+        "page": "kyou",
+        "coverage": "same route"
+      },
+      {
+        "step": 6,
+        "source": "mujina",
+        "page": "kyou",
+        "coverage": "same route"
+      },
+      {
+        "step": 7,
+        "source": "mujina",
+        "page": "fuuko",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 8,
+        "source": "en120",
+        "page": "kyou",
+        "coverage": "same route"
+      },
+      {
+        "step": 9,
+        "source": "mujina",
+        "page": "kyou",
+        "coverage": "same route"
+      },
+      {
+        "step": 10,
+        "source": "mujina",
+        "page": "kyou",
+        "coverage": "same route"
+      },
+      {
+        "step": 11,
+        "source": "mujina",
+        "page": "fuuko",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 12,
+        "source": "mujina",
+        "page": "fuuko",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 13,
+        "source": "mujina",
+        "page": "fuuko",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 14,
+        "source": "mujina",
+        "page": "fuuko",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 15,
+        "source": "mujina",
+        "page": "fuuko",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 16,
+        "source": "en120",
+        "page": "kyou",
+        "coverage": "same route"
+      },
+      {
+        "step": 17,
+        "source": "mujina",
+        "page": "kyou",
+        "coverage": "same route"
+      },
+      {
+        "step": 18,
+        "source": "en120",
+        "page": "kusayakyuu",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 19,
+        "source": "en120",
+        "page": "kyou",
+        "coverage": "same route"
+      },
+      {
+        "step": 20,
+        "source": "mujina",
+        "page": "fuuko",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 21,
+        "source": "mujina",
+        "page": "fuuko",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 22,
+        "source": "mujina",
+        "page": "kappei",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 23,
+        "source": "mujina",
+        "page": "kyou",
+        "coverage": "same route"
+      },
+      {
+        "step": 24,
+        "source": "mujina",
+        "page": "misae",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 25,
+        "source": "mujina",
+        "page": "kyou",
+        "coverage": "same route"
+      },
+      {
+        "step": 26,
+        "source": "mujina",
+        "page": "baseball",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 27,
+        "source": "mujina",
+        "page": "kyou",
+        "coverage": "same route"
+      },
+      {
+        "step": 28,
+        "source": "mujina",
+        "page": "yukine",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 29,
+        "source": "mujina",
+        "page": "yukine",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 30,
+        "source": "mujina",
+        "page": "kyou",
+        "coverage": "same route"
+      },
+      {
+        "step": 31,
+        "source": "mujina",
+        "page": "kyou",
+        "coverage": "same route"
+      },
+      {
+        "step": 32,
+        "source": "mujina",
+        "page": "kyou",
+        "coverage": "same route"
+      },
+      {
+        "step": 33,
+        "source": "mujina",
+        "page": "yukine",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 34,
+        "source": "mujina",
+        "page": "fuuko",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 35,
+        "source": "mujina",
+        "page": "kyou",
+        "coverage": "same route"
+      },
+      {
+        "step": 36,
+        "source": "en120",
+        "page": "kyou",
+        "coverage": "same route"
+      },
+      {
+        "step": 38,
+        "source": "mujina",
+        "page": "kyou",
+        "coverage": "same route"
+      },
+      {
+        "step": 39,
+        "source": "en120",
+        "page": "ryou",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 41,
+        "source": "mujina",
+        "page": "kyou",
+        "coverage": "same route"
+      },
+      {
+        "step": 42,
+        "source": "mujina",
+        "page": "kyou",
+        "coverage": "same route"
+      },
+      {
+        "step": 43,
+        "source": "mujina",
+        "page": "kyou",
+        "coverage": "same route"
+      },
+      {
+        "step": 44,
+        "source": "mujina",
+        "page": "kyou",
+        "coverage": "same route"
+      },
+      {
+        "step": 45,
+        "source": "mujina",
+        "page": "ryou",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 46,
+        "source": "mujina",
+        "page": "kyou",
+        "coverage": "same route"
+      },
+      {
+        "step": 47,
+        "source": "mujina",
+        "page": "kyou",
+        "coverage": "same route"
+      }
+    ],
+    "ryou": [
+      {
+        "step": 1,
+        "source": "mujina",
+        "page": "ryou",
+        "coverage": "same route"
+      },
+      {
+        "step": 2,
+        "source": "mujina",
+        "page": "kyou",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 3,
+        "source": "mujina",
+        "page": "ryou",
+        "coverage": "same route"
+      },
+      {
+        "step": 4,
+        "source": "mujina",
+        "page": "ryou",
+        "coverage": "same route"
+      },
+      {
+        "step": 5,
+        "source": "mujina",
+        "page": "ryou",
+        "coverage": "same route"
+      },
+      {
+        "step": 6,
+        "source": "mujina",
+        "page": "ryou",
+        "coverage": "same route"
+      }
+    ],
+    "baseball": [
+      {
+        "step": 0,
+        "source": "mujina",
+        "page": "baseball",
+        "coverage": "same route"
+      },
+      {
+        "step": 1,
+        "source": "mujina",
+        "page": "baseball",
+        "coverage": "same route"
+      },
+      {
+        "step": 2,
+        "source": "mujina",
+        "page": "baseball",
+        "coverage": "same route"
+      },
+      {
+        "step": 3,
+        "source": "en120",
+        "page": "kusayakyuu",
+        "coverage": "same route"
+      },
+      {
+        "step": 4,
+        "source": "mujina",
+        "page": "baseball",
+        "coverage": "same route"
+      },
+      {
+        "step": 5,
+        "source": "mujina",
+        "page": "baseball",
+        "coverage": "same route"
+      },
+      {
+        "step": 6,
+        "source": "mujina",
+        "page": "baseball",
+        "coverage": "same route"
+      },
+      {
+        "step": 7,
+        "source": "mujina",
+        "page": "baseball",
+        "coverage": "same route"
+      },
+      {
+        "step": 8,
+        "source": "mujina",
+        "page": "baseball",
+        "coverage": "same route"
+      },
+      {
+        "step": 9,
+        "source": "mujina",
+        "page": "baseball",
+        "coverage": "same route"
+      },
+      {
+        "step": 10,
+        "source": "en120",
+        "page": "kyou",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 12,
+        "source": "mujina",
+        "page": "baseball",
+        "coverage": "same route"
+      },
+      {
+        "step": 13,
+        "source": "mujina",
+        "page": "baseball",
+        "coverage": "same route"
+      },
+      {
+        "step": 14,
+        "source": "en120",
+        "page": "kusayakyuu",
+        "coverage": "same route"
+      },
+      {
+        "step": 15,
+        "source": "mujina",
+        "page": "baseball",
+        "coverage": "same route"
+      },
+      {
+        "step": 17,
+        "source": "mujina",
+        "page": "kappei",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 18,
+        "source": "mujina",
+        "page": "baseball",
+        "coverage": "same route"
+      },
+      {
+        "step": 19,
+        "source": "mujina",
+        "page": "baseball",
+        "coverage": "same route"
+      },
+      {
+        "step": 20,
+        "source": "mujina",
+        "page": "baseball",
+        "coverage": "same route"
+      },
+      {
+        "step": 21,
+        "source": "mujina",
+        "page": "baseball",
+        "coverage": "same route"
+      },
+      {
+        "step": 22,
+        "source": "mujina",
+        "page": "baseball",
+        "coverage": "same route"
+      },
+      {
+        "step": 23,
+        "source": "en120",
+        "page": "kusayakyuu",
+        "coverage": "same route"
+      },
+      {
+        "step": 24,
+        "source": "mujina",
+        "page": "baseball",
+        "coverage": "same route"
+      },
+      {
+        "step": 26,
+        "source": "mujina",
+        "page": "baseball",
+        "coverage": "same route"
+      },
+      {
+        "step": 27,
+        "source": "mujina",
+        "page": "baseball",
+        "coverage": "same route"
+      },
+      {
+        "step": 28,
+        "source": "en120",
+        "page": "kusayakyuu",
+        "coverage": "same route"
+      },
+      {
+        "step": 29,
+        "source": "mujina",
+        "page": "baseball",
+        "coverage": "same route"
+      },
+      {
+        "step": 30,
+        "source": "mujina",
+        "page": "baseball",
+        "coverage": "same route"
+      },
+      {
+        "step": 31,
+        "source": "mujina",
+        "page": "baseball",
+        "coverage": "same route"
+      },
+      {
+        "step": 32,
+        "source": "mujina",
+        "page": "baseball",
+        "coverage": "same route"
+      },
+      {
+        "step": 33,
+        "source": "mujina",
+        "page": "baseball",
+        "coverage": "same route"
+      },
+      {
+        "step": 34,
+        "source": "mujina",
+        "page": "baseball",
+        "coverage": "same route"
+      },
+      {
+        "step": 35,
+        "source": "en120",
+        "page": "kusayakyuu",
+        "coverage": "same route"
+      },
+      {
+        "step": 36,
+        "source": "en120",
+        "page": "kusayakyuu",
+        "coverage": "same route"
+      },
+      {
+        "step": 37,
+        "source": "mujina",
+        "page": "yukine",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 38,
+        "source": "en120",
+        "page": "kusayakyuu",
+        "coverage": "same route"
+      },
+      {
+        "step": 39,
+        "source": "mujina",
+        "page": "baseball",
+        "coverage": "same route"
+      },
+      {
+        "step": 40,
+        "source": "en120",
+        "page": "kusayakyuu",
+        "coverage": "same route"
+      },
+      {
+        "step": 41,
+        "source": "mujina",
+        "page": "yukine",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 42,
+        "source": "en120",
+        "page": "kusayakyuu",
+        "coverage": "same route"
+      },
+      {
+        "step": 43,
+        "source": "mujina",
+        "page": "baseball",
+        "coverage": "same route"
+      },
+      {
+        "step": 44,
+        "source": "mujina",
+        "page": "baseball",
+        "coverage": "same route"
+      },
+      {
+        "step": 45,
+        "source": "mujina",
+        "page": "baseball",
+        "coverage": "same route"
+      },
+      {
+        "step": 46,
+        "source": "mujina",
+        "page": "baseball",
+        "coverage": "same route"
+      },
+      {
+        "step": 47,
+        "source": "mujina",
+        "page": "baseball",
+        "coverage": "same route"
+      },
+      {
+        "step": 48,
+        "source": "mujina",
+        "page": "baseball",
+        "coverage": "same route"
+      },
+      {
+        "step": 49,
+        "source": "mujina",
+        "page": "baseball",
+        "coverage": "same route"
+      },
+      {
+        "step": 50,
+        "source": "mujina",
+        "page": "baseball",
+        "coverage": "same route"
+      },
+      {
+        "step": 51,
+        "source": "mujina",
+        "page": "baseball",
+        "coverage": "same route"
+      },
+      {
+        "step": 52,
+        "source": "mujina",
+        "page": "baseball",
+        "coverage": "same route"
+      }
+    ],
+    "kotomi": [
+      {
+        "step": 0,
+        "source": "en120",
+        "page": "kotomi",
+        "coverage": "same route"
+      },
+      {
+        "step": 1,
+        "source": "en120",
+        "page": "kotomi",
+        "coverage": "same route"
+      },
+      {
+        "step": 2,
+        "source": "mujina",
+        "page": "kotomi",
+        "coverage": "same route"
+      },
+      {
+        "step": 3,
+        "source": "mujina",
+        "page": "kotomi",
+        "coverage": "same route"
+      },
+      {
+        "step": 4,
+        "source": "mujina",
+        "page": "kotomi",
+        "coverage": "same route"
+      },
+      {
+        "step": 5,
+        "source": "mujina",
+        "page": "kotomi",
+        "coverage": "same route"
+      },
+      {
+        "step": 6,
+        "source": "mujina",
+        "page": "kotomi",
+        "coverage": "same route"
+      },
+      {
+        "step": 7,
+        "source": "mujina",
+        "page": "kotomi",
+        "coverage": "same route"
+      },
+      {
+        "step": 8,
+        "source": "mujina",
+        "page": "kyou",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 9,
+        "source": "mujina",
+        "page": "kotomi",
+        "coverage": "same route"
+      },
+      {
+        "step": 10,
+        "source": "en120",
+        "page": "kotomi",
+        "coverage": "same route"
+      },
+      {
+        "step": 12,
+        "source": "mujina",
+        "page": "kotomi",
+        "coverage": "same route"
+      },
+      {
+        "step": 13,
+        "source": "mujina",
+        "page": "kotomi",
+        "coverage": "same route"
+      },
+      {
+        "step": 14,
+        "source": "mujina",
+        "page": "kotomi",
+        "coverage": "same route"
+      },
+      {
+        "step": 15,
+        "source": "mujina",
+        "page": "kotomi",
+        "coverage": "same route"
+      },
+      {
+        "step": 16,
+        "source": "mujina",
+        "page": "kappei",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 17,
+        "source": "en120",
+        "page": "kotomi",
+        "coverage": "same route"
+      },
+      {
+        "step": 18,
+        "source": "mujina",
+        "page": "kotomi",
+        "coverage": "same route"
+      },
+      {
+        "step": 19,
+        "source": "en120",
+        "page": "kotomi",
+        "coverage": "same route"
+      },
+      {
+        "step": 20,
+        "source": "mujina",
+        "page": "kotomi",
+        "coverage": "same route"
+      },
+      {
+        "step": 21,
+        "source": "mujina",
+        "page": "kotomi",
+        "coverage": "same route"
+      },
+      {
+        "step": 22,
+        "source": "mujina",
+        "page": "kotomi",
+        "coverage": "same route"
+      },
+      {
+        "step": 23,
+        "source": "mujina",
+        "page": "kotomi",
+        "coverage": "same route"
+      },
+      {
+        "step": 24,
+        "source": "mujina",
+        "page": "kotomi",
+        "coverage": "same route"
+      },
+      {
+        "step": 25,
+        "source": "mujina",
+        "page": "kotomi",
+        "coverage": "same route"
+      },
+      {
+        "step": 26,
+        "source": "mujina",
+        "page": "kotomi",
+        "coverage": "same route"
+      },
+      {
+        "step": 27,
+        "source": "mujina",
+        "page": "kotomi",
+        "coverage": "same route"
+      },
+      {
+        "step": 28,
+        "source": "mujina",
+        "page": "kotomi",
+        "coverage": "same route"
+      },
+      {
+        "step": 29,
+        "source": "mujina",
+        "page": "kotomi",
+        "coverage": "same route"
+      },
+      {
+        "step": 30,
+        "source": "mujina",
+        "page": "kappei",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 32,
+        "source": "mujina",
+        "page": "kotomi",
+        "coverage": "same route"
+      },
+      {
+        "step": 33,
+        "source": "mujina",
+        "page": "kotomi",
+        "coverage": "same route"
+      },
+      {
+        "step": 35,
+        "source": "mujina",
+        "page": "kotomi",
+        "coverage": "same route"
+      },
+      {
+        "step": 36,
+        "source": "mujina",
+        "page": "kotomi",
+        "coverage": "same route"
+      },
+      {
+        "step": 37,
+        "source": "mujina",
+        "page": "kotomi",
+        "coverage": "same route"
+      },
+      {
+        "step": 40,
+        "source": "mujina",
+        "page": "kotomi",
+        "coverage": "same route"
+      },
+      {
+        "step": 41,
+        "source": "mujina",
+        "page": "kotomi",
+        "coverage": "same route"
+      },
+      {
+        "step": 42,
+        "source": "mujina",
+        "page": "kotomi",
+        "coverage": "same route"
+      },
+      {
+        "step": 43,
+        "source": "en120",
+        "page": "kotomi",
+        "coverage": "same route"
+      },
+      {
+        "step": 44,
+        "source": "en120",
+        "page": "kotomi",
+        "coverage": "same route"
+      }
+    ],
+    "kappei": [
+      {
+        "step": 0,
+        "source": "en120",
+        "page": "kaltupei",
+        "coverage": "same route"
+      },
+      {
+        "step": 1,
+        "source": "en120",
+        "page": "kaltupei",
+        "coverage": "same route"
+      },
+      {
+        "step": 2,
+        "source": "mujina",
+        "page": "kyou",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 3,
+        "source": "mujina",
+        "page": "kappei",
+        "coverage": "same route"
+      },
+      {
+        "step": 4,
+        "source": "mujina",
+        "page": "kappei",
+        "coverage": "same route"
+      },
+      {
+        "step": 5,
+        "source": "en120",
+        "page": "kaltupei",
+        "coverage": "same route"
+      },
+      {
+        "step": 6,
+        "source": "mujina",
+        "page": "kappei",
+        "coverage": "same route"
+      },
+      {
+        "step": 7,
+        "source": "en120",
+        "page": "kyou",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 8,
+        "source": "mujina",
+        "page": "kyou",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 9,
+        "source": "mujina",
+        "page": "kappei",
+        "coverage": "same route"
+      },
+      {
+        "step": 10,
+        "source": "mujina",
+        "page": "kappei",
+        "coverage": "same route"
+      },
+      {
+        "step": 11,
+        "source": "mujina",
+        "page": "kappei",
+        "coverage": "same route"
+      },
+      {
+        "step": 12,
+        "source": "mujina",
+        "page": "kyou",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 13,
+        "source": "en120",
+        "page": "kaltupei",
+        "coverage": "same route"
+      },
+      {
+        "step": 14,
+        "source": "mujina",
+        "page": "misae",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 15,
+        "source": "mujina",
+        "page": "baseball",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 16,
+        "source": "mujina",
+        "page": "kappei",
+        "coverage": "same route"
+      },
+      {
+        "step": 17,
+        "source": "mujina",
+        "page": "kappei",
+        "coverage": "same route"
+      },
+      {
+        "step": 18,
+        "source": "mujina",
+        "page": "kappei",
+        "coverage": "same route"
+      },
+      {
+        "step": 19,
+        "source": "mujina",
+        "page": "kappei",
+        "coverage": "same route"
+      },
+      {
+        "step": 20,
+        "source": "mujina",
+        "page": "kappei",
+        "coverage": "same route"
+      },
+      {
+        "step": 21,
+        "source": "en120",
+        "page": "kaltupei",
+        "coverage": "same route"
+      },
+      {
+        "step": 22,
+        "source": "mujina",
+        "page": "kappei",
+        "coverage": "same route"
+      },
+      {
+        "step": 23,
+        "source": "mujina",
+        "page": "baseball",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 24,
+        "source": "mujina",
+        "page": "baseball",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 25,
+        "source": "mujina",
+        "page": "kappei",
+        "coverage": "same route"
+      },
+      {
+        "step": 27,
+        "source": "mujina",
+        "page": "fuuko",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 29,
+        "source": "mujina",
+        "page": "kappei",
+        "coverage": "same route"
+      },
+      {
+        "step": 30,
+        "source": "mujina",
+        "page": "kappei",
+        "coverage": "same route"
+      }
+    ],
+    "yukine": [
+      {
+        "step": 0,
+        "source": "en120",
+        "page": "yukine",
+        "coverage": "same route"
+      },
+      {
+        "step": 1,
+        "source": "en120",
+        "page": "yukine",
+        "coverage": "same route"
+      },
+      {
+        "step": 2,
+        "source": "mujina",
+        "page": "yukine",
+        "coverage": "same route"
+      },
+      {
+        "step": 3,
+        "source": "en120",
+        "page": "yukine",
+        "coverage": "same route"
+      },
+      {
+        "step": 4,
+        "source": "mujina",
+        "page": "yukine",
+        "coverage": "same route"
+      },
+      {
+        "step": 5,
+        "source": "mujina",
+        "page": "yukine",
+        "coverage": "same route"
+      },
+      {
+        "step": 6,
+        "source": "mujina",
+        "page": "yukine",
+        "coverage": "same route"
+      },
+      {
+        "step": 7,
+        "source": "mujina",
+        "page": "yukine",
+        "coverage": "same route"
+      },
+      {
+        "step": 8,
+        "source": "mujina",
+        "page": "yukine",
+        "coverage": "same route"
+      },
+      {
+        "step": 9,
+        "source": "en120",
+        "page": "yukine",
+        "coverage": "same route"
+      },
+      {
+        "step": 10,
+        "source": "mujina",
+        "page": "yukine",
+        "coverage": "same route"
+      },
+      {
+        "step": 11,
+        "source": "en120",
+        "page": "yukine",
+        "coverage": "same route"
+      },
+      {
+        "step": 13,
+        "source": "mujina",
+        "page": "yukine",
+        "coverage": "same route"
+      },
+      {
+        "step": 14,
+        "source": "mujina",
+        "page": "kappei",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 15,
+        "source": "mujina",
+        "page": "kappei",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 16,
+        "source": "mujina",
+        "page": "yukine",
+        "coverage": "same route"
+      },
+      {
+        "step": 17,
+        "source": "mujina",
+        "page": "yukine",
+        "coverage": "same route"
+      },
+      {
+        "step": 18,
+        "source": "mujina",
+        "page": "yukine",
+        "coverage": "same route"
+      },
+      {
+        "step": 19,
+        "source": "en120",
+        "page": "yukine",
+        "coverage": "same route"
+      },
+      {
+        "step": 20,
+        "source": "en120",
+        "page": "yukine",
+        "coverage": "same route"
+      },
+      {
+        "step": 22,
+        "source": "mujina",
+        "page": "yukine",
+        "coverage": "same route"
+      },
+      {
+        "step": 23,
+        "source": "mujina",
+        "page": "yukine",
+        "coverage": "same route"
+      },
+      {
+        "step": 24,
+        "source": "mujina",
+        "page": "yukine",
+        "coverage": "same route"
+      },
+      {
+        "step": 25,
+        "source": "mujina",
+        "page": "yukine",
+        "coverage": "same route"
+      },
+      {
+        "step": 26,
+        "source": "mujina",
+        "page": "yukine",
+        "coverage": "same route"
+      },
+      {
+        "step": 27,
+        "source": "mujina",
+        "page": "yukine",
+        "coverage": "same route"
+      },
+      {
+        "step": 28,
+        "source": "mujina",
+        "page": "yukine",
+        "coverage": "same route"
+      },
+      {
+        "step": 29,
+        "source": "mujina",
+        "page": "yukine",
+        "coverage": "same route"
+      },
+      {
+        "step": 30,
+        "source": "mujina",
+        "page": "yukine",
+        "coverage": "same route"
+      },
+      {
+        "step": 31,
+        "source": "mujina",
+        "page": "yukine",
+        "coverage": "same route"
+      },
+      {
+        "step": 32,
+        "source": "mujina",
+        "page": "yukine",
+        "coverage": "same route"
+      },
+      {
+        "step": 33,
+        "source": "mujina",
+        "page": "yukine",
+        "coverage": "same route"
+      },
+      {
+        "step": 35,
+        "source": "mujina",
+        "page": "yukine",
+        "coverage": "same route"
+      },
+      {
+        "step": 36,
+        "source": "mujina",
+        "page": "fuuko",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 37,
+        "source": "mujina",
+        "page": "yukine",
+        "coverage": "same route"
+      },
+      {
+        "step": 38,
+        "source": "mujina",
+        "page": "kappei",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 39,
+        "source": "mujina",
+        "page": "yukine",
+        "coverage": "same route"
+      },
+      {
+        "step": 40,
+        "source": "mujina",
+        "page": "yukine",
+        "coverage": "same route"
+      },
+      {
+        "step": 41,
+        "source": "mujina",
+        "page": "fuuko",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 43,
+        "source": "mujina",
+        "page": "yukine",
+        "coverage": "same route"
+      },
+      {
+        "step": 44,
+        "source": "mujina",
+        "page": "yukine",
+        "coverage": "same route"
+      },
+      {
+        "step": 46,
+        "source": "mujina",
+        "page": "yukine",
+        "coverage": "same route"
+      },
+      {
+        "step": 47,
+        "source": "mujina",
+        "page": "yukine",
+        "coverage": "same route"
+      },
+      {
+        "step": 48,
+        "source": "mujina",
+        "page": "yukine",
+        "coverage": "same route"
+      }
+    ],
+    "sunohara": [
+      {
+        "step": 0,
+        "source": "mujina",
+        "page": "mei",
+        "coverage": "same route"
+      },
+      {
+        "step": 1,
+        "source": "mujina",
+        "page": "mei",
+        "coverage": "same route"
+      },
+      {
+        "step": 2,
+        "source": "en120",
+        "page": "mei",
+        "coverage": "same route"
+      },
+      {
+        "step": 3,
+        "source": "en120",
+        "page": "mei",
+        "coverage": "same route"
+      },
+      {
+        "step": 4,
+        "source": "mujina",
+        "page": "mei",
+        "coverage": "same route"
+      },
+      {
+        "step": 5,
+        "source": "mujina",
+        "page": "mei",
+        "coverage": "same route"
+      },
+      {
+        "step": 6,
+        "source": "mujina",
+        "page": "mei",
+        "coverage": "same route"
+      },
+      {
+        "step": 7,
+        "source": "mujina",
+        "page": "mei",
+        "coverage": "same route"
+      },
+      {
+        "step": 8,
+        "source": "mujina",
+        "page": "mei",
+        "coverage": "same route"
+      },
+      {
+        "step": 9,
+        "source": "mujina",
+        "page": "mei",
+        "coverage": "same route"
+      },
+      {
+        "step": 10,
+        "source": "mujina",
+        "page": "mei",
+        "coverage": "same route"
+      },
+      {
+        "step": 11,
+        "source": "mujina",
+        "page": "kappei",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 13,
+        "source": "mujina",
+        "page": "mei",
+        "coverage": "same route"
+      },
+      {
+        "step": 14,
+        "source": "mujina",
+        "page": "kappei",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 15,
+        "source": "mujina",
+        "page": "mei",
+        "coverage": "same route"
+      },
+      {
+        "step": 16,
+        "source": "mujina",
+        "page": "mei",
+        "coverage": "same route"
+      },
+      {
+        "step": 17,
+        "source": "mujina",
+        "page": "mei",
+        "coverage": "same route"
+      },
+      {
+        "step": 18,
+        "source": "mujina",
+        "page": "mei",
+        "coverage": "same route"
+      },
+      {
+        "step": 19,
+        "source": "mujina",
+        "page": "mei",
+        "coverage": "same route"
+      },
+      {
+        "step": 20,
+        "source": "en120",
+        "page": "kusayakyuu",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 21,
+        "source": "mujina",
+        "page": "fuuko",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 23,
+        "source": "mujina",
+        "page": "mei",
+        "coverage": "same route"
+      },
+      {
+        "step": 24,
+        "source": "mujina",
+        "page": "mei",
+        "coverage": "same route"
+      },
+      {
+        "step": 25,
+        "source": "en120",
+        "page": "mei",
+        "coverage": "same route"
+      },
+      {
+        "step": 26,
+        "source": "mujina",
+        "page": "mei",
+        "coverage": "same route"
+      },
+      {
+        "step": 27,
+        "source": "mujina",
+        "page": "mei",
+        "coverage": "same route"
+      },
+      {
+        "step": 28,
+        "source": "mujina",
+        "page": "mei",
+        "coverage": "same route"
+      },
+      {
+        "step": 29,
+        "source": "mujina",
+        "page": "mei",
+        "coverage": "same route"
+      },
+      {
+        "step": 30,
+        "source": "mujina",
+        "page": "mei",
+        "coverage": "same route"
+      },
+      {
+        "step": 31,
+        "source": "mujina",
+        "page": "mei",
+        "coverage": "same route"
+      },
+      {
+        "step": 32,
+        "source": "en120",
+        "page": "mei",
+        "coverage": "same route"
+      },
+      {
+        "step": 33,
+        "source": "mujina",
+        "page": "misae",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 34,
+        "source": "mujina",
+        "page": "mei",
+        "coverage": "same route"
+      },
+      {
+        "step": 35,
+        "source": "mujina",
+        "page": "kyou",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 36,
+        "source": "mujina",
+        "page": "mei",
+        "coverage": "same route"
+      },
+      {
+        "step": 37,
+        "source": "mujina",
+        "page": "tomoyo",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 38,
+        "source": "en120",
+        "page": "mei",
+        "coverage": "same route"
+      },
+      {
+        "step": 39,
+        "source": "mujina",
+        "page": "kyou",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 40,
+        "source": "mujina",
+        "page": "mei",
+        "coverage": "same route"
+      },
+      {
+        "step": 41,
+        "source": "mujina",
+        "page": "mei",
+        "coverage": "same route"
+      },
+      {
+        "step": 49,
+        "source": "en120",
+        "page": "mei",
+        "coverage": "same route"
+      }
+    ],
+    "sunohara_bad": [
+      {
+        "step": 0,
+        "source": "mujina",
+        "page": "sunohara_bad",
+        "coverage": "same route"
+      },
+      {
+        "step": 1,
+        "source": "mujina",
+        "page": "sunohara_bad",
+        "coverage": "same route"
+      },
+      {
+        "step": 2,
+        "source": "mujina",
+        "page": "kappei",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 3,
+        "source": "mujina",
+        "page": "sunohara_bad",
+        "coverage": "same route"
+      },
+      {
+        "step": 4,
+        "source": "mujina",
+        "page": "sunohara_bad",
+        "coverage": "same route"
+      },
+      {
+        "step": 5,
+        "source": "mujina",
+        "page": "sunohara_bad",
+        "coverage": "same route"
+      },
+      {
+        "step": 6,
+        "source": "mujina",
+        "page": "sunohara_bad",
+        "coverage": "same route"
+      },
+      {
+        "step": 7,
+        "source": "mujina",
+        "page": "sunohara_bad",
+        "coverage": "same route"
+      },
+      {
+        "step": 8,
+        "source": "mujina",
+        "page": "sunohara_bad",
+        "coverage": "same route"
+      },
+      {
+        "step": 9,
+        "source": "mujina",
+        "page": "sunohara_bad",
+        "coverage": "same route"
+      },
+      {
+        "step": 12,
+        "source": "mujina",
+        "page": "sunohara_bad",
+        "coverage": "same route"
+      },
+      {
+        "step": 13,
+        "source": "mujina",
+        "page": "sunohara_bad",
+        "coverage": "same route"
+      },
+      {
+        "step": 15,
+        "source": "mujina",
+        "page": "sunohara_bad",
+        "coverage": "same route"
+      },
+      {
+        "step": 16,
+        "source": "mujina",
+        "page": "sunohara_bad",
+        "coverage": "same route"
+      },
+      {
+        "step": 17,
+        "source": "mujina",
+        "page": "sunohara_bad",
+        "coverage": "same route"
+      },
+      {
+        "step": 18,
+        "source": "mujina",
+        "page": "sunohara_bad",
+        "coverage": "same route"
+      },
+      {
+        "step": 19,
+        "source": "mujina",
+        "page": "sunohara_bad",
+        "coverage": "same route"
+      },
+      {
+        "step": 22,
+        "source": "mujina",
+        "page": "sunohara_bad",
+        "coverage": "same route"
+      },
+      {
+        "step": 23,
+        "source": "mujina",
+        "page": "sunohara_bad",
+        "coverage": "same route"
+      },
+      {
+        "step": 24,
+        "source": "mujina",
+        "page": "sunohara_bad",
+        "coverage": "same route"
+      },
+      {
+        "step": 25,
+        "source": "mujina",
+        "page": "sunohara_bad",
+        "coverage": "same route"
+      },
+      {
+        "step": 26,
+        "source": "mujina",
+        "page": "fuuko",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 27,
+        "source": "mujina",
+        "page": "fuuko",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 28,
+        "source": "mujina",
+        "page": "sunohara_bad",
+        "coverage": "same route"
+      },
+      {
+        "step": 29,
+        "source": "mujina",
+        "page": "sunohara_bad",
+        "coverage": "same route"
+      },
+      {
+        "step": 30,
+        "source": "mujina",
+        "page": "sunohara_bad",
+        "coverage": "same route"
+      },
+      {
+        "step": 31,
+        "source": "en120",
+        "page": "kotomi",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 32,
+        "source": "mujina",
+        "page": "sunohara_bad",
+        "coverage": "same route"
+      },
+      {
+        "step": 33,
+        "source": "mujina",
+        "page": "sunohara_bad",
+        "coverage": "same route"
+      },
+      {
+        "step": 34,
+        "source": "mujina",
+        "page": "sunohara_bad",
+        "coverage": "same route"
+      },
+      {
+        "step": 35,
+        "source": "en120",
+        "page": "nagisa",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 36,
+        "source": "mujina",
+        "page": "sunohara_bad",
+        "coverage": "same route"
+      },
+      {
+        "step": 37,
+        "source": "mujina",
+        "page": "sunohara_bad",
+        "coverage": "same route"
+      },
+      {
+        "step": 38,
+        "source": "mujina",
+        "page": "sunohara_bad",
+        "coverage": "same route"
+      },
+      {
+        "step": 39,
+        "source": "mujina",
+        "page": "sunohara_bad",
+        "coverage": "same route"
+      },
+      {
+        "step": 40,
+        "source": "mujina",
+        "page": "sunohara_bad",
+        "coverage": "same route"
+      },
+      {
+        "step": 41,
+        "source": "mujina",
+        "page": "sunohara_bad",
+        "coverage": "same route"
+      },
+      {
+        "step": 42,
+        "source": "mujina",
+        "page": "sunohara_bad",
+        "coverage": "same route"
+      },
+      {
+        "step": 43,
+        "source": "mujina",
+        "page": "sunohara_bad",
+        "coverage": "same route"
+      },
+      {
+        "step": 44,
+        "source": "mujina",
+        "page": "sunohara_bad",
+        "coverage": "same route"
+      },
+      {
+        "step": 45,
+        "source": "en120",
+        "page": "tomoyo",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 47,
+        "source": "mujina",
+        "page": "sunohara_bad",
+        "coverage": "same route"
+      },
+      {
+        "step": 48,
+        "source": "mujina",
+        "page": "sunohara_bad",
+        "coverage": "same route"
+      },
+      {
+        "step": 49,
+        "source": "mujina",
+        "page": "sunohara_bad",
+        "coverage": "same route"
+      }
+    ],
+    "nagisa": [
+      {
+        "step": 0,
+        "source": "en120",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 1,
+        "source": "en120",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 2,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 3,
+        "source": "mujina",
+        "page": "kappei",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 4,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 5,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 6,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 7,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 8,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 9,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 10,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 11,
+        "source": "mujina",
+        "page": "kappei",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 12,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 13,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 14,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 16,
+        "source": "mujina",
+        "page": "kappei",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 17,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 18,
+        "source": "mujina",
+        "page": "sunohara_bad",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 19,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 20,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 21,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 22,
+        "source": "en120",
+        "page": "kusayakyuu",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 23,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 25,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 26,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 27,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 28,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 29,
+        "source": "mujina",
+        "page": "kappei",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 30,
+        "source": "en120",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 31,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 32,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 33,
+        "source": "en120",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 34,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 35,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 36,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 37,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 38,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 39,
+        "source": "en120",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 40,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 41,
+        "source": "en120",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 42,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 43,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 44,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 45,
+        "source": "en120",
+        "page": "huuko",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 46,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 48,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 49,
+        "source": "mujina",
+        "page": "tomoyo",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 50,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 51,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 52,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 53,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 54,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 55,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 56,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 57,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 58,
+        "source": "mujina",
+        "page": "baseball",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 59,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 60,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 61,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 62,
+        "source": "en120",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 63,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 64,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 65,
+        "source": "mujina",
+        "page": "koumura",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 66,
+        "source": "mujina",
+        "page": "koumura",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 68,
+        "source": "mujina",
+        "page": "koumura",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 72,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 73,
+        "source": "en120",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 76,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 77,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 78,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 79,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 80,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 81,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 82,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 84,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 85,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 86,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 87,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same route"
+      }
+    ],
+    "after_story": [
+      {
+        "step": 0,
+        "source": "mujina",
+        "page": "after",
+        "coverage": "same route"
+      },
+      {
+        "step": 1,
+        "source": "mujina",
+        "page": "after",
+        "coverage": "same route"
+      },
+      {
+        "step": 2,
+        "source": "mujina",
+        "page": "after",
+        "coverage": "same route"
+      },
+      {
+        "step": 3,
+        "source": "mujina",
+        "page": "after",
+        "coverage": "same route"
+      },
+      {
+        "step": 4,
+        "source": "mujina",
+        "page": "after",
+        "coverage": "same route"
+      },
+      {
+        "step": 5,
+        "source": "mujina",
+        "page": "after",
+        "coverage": "same route"
+      },
+      {
+        "step": 6,
+        "source": "mujina",
+        "page": "after",
+        "coverage": "same route"
+      },
+      {
+        "step": 9,
+        "source": "mujina",
+        "page": "after",
+        "coverage": "same route"
+      },
+      {
+        "step": 10,
+        "source": "mujina",
+        "page": "after",
+        "coverage": "same route"
+      },
+      {
+        "step": 11,
+        "source": "mujina",
+        "page": "after",
+        "coverage": "same route"
+      },
+      {
+        "step": 12,
+        "source": "mujina",
+        "page": "after",
+        "coverage": "same route"
+      },
+      {
+        "step": 13,
+        "source": "mujina",
+        "page": "after",
+        "coverage": "same route"
+      },
+      {
+        "step": 14,
+        "source": "en120",
+        "page": "after",
+        "coverage": "same route"
+      },
+      {
+        "step": 15,
+        "source": "en120",
+        "page": "after",
+        "coverage": "same route"
+      },
+      {
+        "step": 16,
+        "source": "mujina",
+        "page": "after",
+        "coverage": "same route"
+      },
+      {
+        "step": 20,
+        "source": "mujina",
+        "page": "after",
+        "coverage": "same route"
+      },
+      {
+        "step": 21,
+        "source": "mujina",
+        "page": "after",
+        "coverage": "same route"
+      },
+      {
+        "step": 23,
+        "source": "mujina",
+        "page": "after",
+        "coverage": "same route"
+      },
+      {
+        "step": 24,
+        "source": "mujina",
+        "page": "after",
+        "coverage": "same route"
+      }
+    ],
+    "akio": [
+      {
+        "step": 1,
+        "source": "mujina",
+        "page": "after",
+        "coverage": "same route"
+      }
+    ],
+    "true_end": [
+      {
+        "step": 1,
+        "source": "mujina",
+        "page": "after",
+        "coverage": "same route"
+      }
+    ]
+  },
+  "step_source_alignment_notes": "Zero-based step indices whose jpGuide2 quotes Set B. coverage 'same route' = the same route page and date; 'same dated menu; alternate route prefix' = the same literal option printed by B on the same date in another route's chart, corroborating the menu text only. jpGuide2 quotes B verbatim, including its own spacing (for example 'Lv1' with a space) and annotations (※…)."
+}

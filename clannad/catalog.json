@@ -1,0 +1,23 @@
+{
+  "vndb_id": "v4",
+  "title": "CLANNAD",
+  "alttitle": "CLANNAD －クラナド－",
+  "cover_url": "https://t.vndb.org/cv/20/86920.jpg",
+  "added_at": "2026-12-13T09:00:00+00:00",
+  "guide_target": {
+    "label": "CLANNAD パッケージ版（Nintendo Switch・2019年日本語版）",
+    "platform": "Nintendo Switch",
+    "url": "https://vndb.org/r121674"
+  },
+  "guide_target_origin": "automatic",
+  "cover_selection": {
+    "source": "VNDB Kana exact-release image",
+    "release_url": "https://vndb.org/r121674",
+    "image_type": "pkgfront",
+    "dimensions": [
+      400,
+      651
+    ],
+    "rationale": "Portrait package front of the exact Switch package release, returned directly by the VNDB release API."
+  }
+}

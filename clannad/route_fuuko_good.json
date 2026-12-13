@@ -1,0 +1,32 @@
+[
+  {
+    "simpleJp": "セーブ1にロード",
+    "jpGuide1": "＊ここでセーブしておくと便利です。",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "Load save 1 (made before 「鼻を揉む」 on Apr 30 in the Fuuko section)."
+  },
+  {
+    "simpleJp": "鼻を揉む",
+    "jpGuide1": "「鼻を揉む」＊",
+    "jpGuide2": "鼻を揉む",
+    "enGuide": "Apr 30 —"
+  },
+  {
+    "simpleJp": "無理を言う",
+    "jpGuide1": "「無理を言う」",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "May 2 —"
+  },
+  {
+    "simpleJp": "代わる",
+    "jpGuide1": "！「代わる」",
+    "jpGuide2": "代わる",
+    "enGuide": "May 11 — Required flag (！). Choosing 「オッサンに任せておく」 gives the bad ending 「思いのカケラ」."
+  },
+  {
+    "simpleJp": "このままでいてもいいか？",
+    "jpGuide1": "＊「このままでいてもいいか？」を選ぶと風子グッドエンドに分岐。CG達成率100％に必要。",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "Fuuko ending chapter — Fuuko Good End (needed for 100% CG)."
+  }
+]

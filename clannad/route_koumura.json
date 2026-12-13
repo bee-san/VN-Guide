@@ -1,0 +1,362 @@
+[
+  {
+    "simpleJp": "上書きで何か吹き込む",
+    "jpGuide1": "「上書きで何か吹き込む」",
+    "jpGuide2": "上書きで何か吹き込む",
+    "enGuide": "Apr 14 —"
+  },
+  {
+    "simpleJp": "適当に思いついた言葉を発する",
+    "jpGuide1": "「適当に思いついた言葉を発する」＊",
+    "jpGuide2": "適当に思いついた言葉を発する",
+    "enGuide": "Apr 14 — (Second playthrough onward only: on your very first playthrough this follow-up menu does not appear.)"
+  },
+  {
+    "simpleJp": "謝っておく",
+    "jpGuide1": "「謝っておく」",
+    "jpGuide2": "謝っておく",
+    "enGuide": "Apr 15 —"
+  },
+  {
+    "simpleJp": "受ける",
+    "jpGuide1": "「受ける」",
+    "jpGuide2": "受ける",
+    "enGuide": "Apr 15 —"
+  },
+  {
+    "simpleJp": "中庭に下りる",
+    "jpGuide1": "！「中庭に下りる」",
+    "jpGuide2": "中庭に下りる",
+    "enGuide": "Apr 15 — Required flag (！)."
+  },
+  {
+    "simpleJp": "まだ話を続ける",
+    "jpGuide1": "！「まだ話を続ける」",
+    "jpGuide2": "まだ話を続ける",
+    "enGuide": "Apr 15 — Required flag (！)."
+  },
+  {
+    "simpleJp": "成り行きを見守る",
+    "jpGuide1": "「成り行きを見守る」",
+    "jpGuide2": "成り行きを見守る",
+    "enGuide": "Apr 15 —"
+  },
+  {
+    "simpleJp": "興味がある",
+    "jpGuide1": "「興味がある」",
+    "jpGuide2": "興味がある",
+    "enGuide": "Apr 15 —"
+  },
+  {
+    "simpleJp": "気になる",
+    "jpGuide1": "！「気になる」",
+    "jpGuide2": "気になる",
+    "enGuide": "Apr 15 — Required flag (！)."
+  },
+  {
+    "simpleJp": "話しかける",
+    "jpGuide1": "「話しかける」",
+    "jpGuide2": "話しかける",
+    "enGuide": "Apr 15 —"
+  },
+  {
+    "simpleJp": "婆さんに声をかける",
+    "jpGuide1": "「婆さんに声をかける」",
+    "jpGuide2": "婆さんに声をかける",
+    "enGuide": "Apr 16 —"
+  },
+  {
+    "simpleJp": "特に気にしない",
+    "jpGuide1": "「特に気にしない」",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "Apr 16 —"
+  },
+  {
+    "simpleJp": "昨日の女の子のこと…",
+    "jpGuide1": "「昨日の女の子のこと…」",
+    "jpGuide2": "昨日の女の子のこと…",
+    "enGuide": "Apr 16 —"
+  },
+  {
+    "simpleJp": "行く",
+    "jpGuide1": "「行く」",
+    "jpGuide2": "行く",
+    "enGuide": "Apr 16 —"
+  },
+  {
+    "simpleJp": "やめておく",
+    "jpGuide1": "「やめておく」",
+    "jpGuide2": "やめておく",
+    "enGuide": "Apr 16 —"
+  },
+  {
+    "simpleJp": "手伝う",
+    "jpGuide1": "！「手伝う」",
+    "jpGuide2": "手伝う",
+    "enGuide": "Apr 16 — Required flag (！)."
+  },
+  {
+    "simpleJp": "そうしたい",
+    "jpGuide1": "「そうしたい」",
+    "jpGuide2": "そうしたい",
+    "enGuide": "Apr 16 —"
+  },
+  {
+    "simpleJp": "教室に残る",
+    "jpGuide1": "「教室に残る」",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "Apr 17 —"
+  },
+  {
+    "simpleJp": "ついていく",
+    "jpGuide1": "「ついていく」",
+    "jpGuide2": "ついていく",
+    "enGuide": "Apr 17 —"
+  },
+  {
+    "simpleJp": "放っておく",
+    "jpGuide1": "「放っておく」",
+    "jpGuide2": "放っておく",
+    "enGuide": "Apr 17 —"
+  },
+  {
+    "simpleJp": "イラスト",
+    "jpGuide1": "「イラスト」",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "Apr 17 —"
+  },
+  {
+    "simpleJp": "探しに出る",
+    "jpGuide1": "「探しに出る」",
+    "jpGuide2": "探しに出る",
+    "enGuide": "Apr 17 —"
+  },
+  {
+    "simpleJp": "隣の教室を覗いてみる",
+    "jpGuide1": "「隣の教室を覗いてみる」",
+    "jpGuide2": "隣の教室を覗いてみる",
+    "enGuide": "Apr 17 —"
+  },
+  {
+    "simpleJp": "話しかけてみる",
+    "jpGuide1": "「話しかけてみる」",
+    "jpGuide2": "話しかけてみる",
+    "enGuide": "Apr 17 —"
+  },
+  {
+    "simpleJp": "トランプ占い",
+    "jpGuide1": "「トランプ占い」",
+    "jpGuide2": "トランプ占い",
+    "enGuide": "Apr 18 —"
+  },
+  {
+    "simpleJp": "捕まえる",
+    "jpGuide1": "「捕まえる」",
+    "jpGuide2": "捕まえる",
+    "enGuide": "Apr 18 —"
+  },
+  {
+    "simpleJp": "空き教室",
+    "jpGuide1": "「空き教室」",
+    "jpGuide2": "空き教室",
+    "enGuide": "Apr 18 —"
+  },
+  {
+    "simpleJp": "もう少し見ている",
+    "jpGuide1": "「もう少し見ている」",
+    "jpGuide2": "もう少し見ている",
+    "enGuide": "Apr 18 —"
+  },
+  {
+    "simpleJp": "やっぱり教室に戻る",
+    "jpGuide1": "「やっぱり教室に戻る」",
+    "jpGuide2": "やっぱり教室に戻る",
+    "enGuide": "Apr 18 —"
+  },
+  {
+    "simpleJp": "好きな男のタイプは？",
+    "jpGuide1": "「好きな男のタイプは？」",
+    "jpGuide2": "好きな男のタイプは？",
+    "enGuide": "Apr 18 —"
+  },
+  {
+    "simpleJp": "古河の手を引いて、走り抜ける",
+    "jpGuide1": "「古河の手を引いて、走り抜ける」",
+    "jpGuide2": "古河の手を引いて、走り抜ける",
+    "enGuide": "Apr 18 —"
+  },
+  {
+    "simpleJp": "様子を見に行く",
+    "jpGuide1": "「様子を見に行く」",
+    "jpGuide2": "様子を見に行く",
+    "enGuide": "Apr 19 —"
+  },
+  {
+    "simpleJp": "早苗さんは？",
+    "jpGuide1": "「早苗さんは？」",
+    "jpGuide2": "早苗さんは？",
+    "enGuide": "Apr 20 —"
+  },
+  {
+    "simpleJp": "無視",
+    "jpGuide1": "「無視」",
+    "jpGuide2": "無視",
+    "enGuide": "Apr 20 —"
+  },
+  {
+    "simpleJp": "窓の外を見る",
+    "jpGuide1": "！「窓の外を見る」",
+    "jpGuide2": "窓の外を見る",
+    "enGuide": "Apr 21 — Required flag (！)."
+  },
+  {
+    "simpleJp": "待ち続ける",
+    "jpGuide1": "「待ち続ける」",
+    "jpGuide2": "待ち続ける",
+    "enGuide": "Apr 21 —"
+  },
+  {
+    "simpleJp": "代わりに談判してくる",
+    "jpGuide1": "「代わりに談判してくる」",
+    "jpGuide2": "代わりに談判してくる",
+    "enGuide": "Apr 21 —"
+  },
+  {
+    "simpleJp": "盗む",
+    "jpGuide1": "「盗む」",
+    "jpGuide2": "盗む",
+    "enGuide": "Apr 22 —"
+  },
+  {
+    "simpleJp": "もちろんやめる",
+    "jpGuide1": "「もちろんやめる」",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "Apr 22 —"
+  },
+  {
+    "simpleJp": "担任に相談",
+    "jpGuide1": "「担任に相談」",
+    "jpGuide2": "担任に相談",
+    "enGuide": "Apr 22 —"
+  },
+  {
+    "simpleJp": "待ち続ける",
+    "jpGuide1": "「待ち続ける」",
+    "jpGuide2": "待ち続ける",
+    "enGuide": "Apr 22 —"
+  },
+  {
+    "simpleJp": "持って帰る",
+    "jpGuide1": "「持って帰る」",
+    "jpGuide2": "持って帰る",
+    "enGuide": "Apr 22 —"
+  },
+  {
+    "simpleJp": "手伝わない",
+    "jpGuide1": "「手伝わない」",
+    "jpGuide2": "手伝わない",
+    "enGuide": "Apr 22 —"
+  },
+  {
+    "simpleJp": "違う",
+    "jpGuide1": "「違う」",
+    "jpGuide2": "違う",
+    "enGuide": "Apr 23 —"
+  },
+  {
+    "simpleJp": "夕べ眠れずに泣いていたんだろ？",
+    "jpGuide1": "「夕べ眠れずに泣いていたんだろ？」",
+    "jpGuide2": "夕べ眠れずに泣いていたんだろ？",
+    "enGuide": "Apr 23 —"
+  },
+  {
+    "simpleJp": "違う",
+    "jpGuide1": "！「違う」",
+    "jpGuide2": "違う",
+    "enGuide": "Apr 23 — Required flag (！)."
+  },
+  {
+    "simpleJp": "眠る",
+    "jpGuide1": "「眠る」",
+    "jpGuide2": "眠る",
+    "enGuide": "Apr 23 —"
+  },
+  {
+    "simpleJp": "出ない",
+    "jpGuide1": "「出ない」",
+    "jpGuide2": "出ない",
+    "enGuide": "Apr 23 —"
+  },
+  {
+    "simpleJp": "抱きしめる",
+    "jpGuide1": "！「抱きしめる」",
+    "jpGuide2": "抱きしめる",
+    "enGuide": "Apr 24 — Required flag (！)."
+  },
+  {
+    "simpleJp": "先を急ぐ",
+    "jpGuide1": "！「先を急ぐ」",
+    "jpGuide2": "先を急ぐ",
+    "enGuide": "Apr 26 — Required flag (！)."
+  },
+  {
+    "simpleJp": "探す",
+    "jpGuide1": "「探す」",
+    "jpGuide2": "探す",
+    "enGuide": "Apr 26 —"
+  },
+  {
+    "simpleJp": "幸村をメンバーに入れる",
+    "jpGuide1": "「幸村をメンバーに入れる」",
+    "jpGuide2": "幸村をメンバーに入れる",
+    "enGuide": "Apr 26 —"
+  },
+  {
+    "simpleJp": "手伝いだ",
+    "jpGuide1": "「手伝いだ」",
+    "jpGuide2": "手伝いだ",
+    "enGuide": "Apr 27 —"
+  },
+  {
+    "simpleJp": "我慢する",
+    "jpGuide1": "「我慢する」",
+    "jpGuide2": "我慢する",
+    "enGuide": "Apr 27 —"
+  },
+  {
+    "simpleJp": "新校舎で探す",
+    "jpGuide1": "「新校舎で探す」＊",
+    "jpGuide2": "新校舎で探す",
+    "enGuide": "Apr 28 —"
+  },
+  {
+    "simpleJp": "二階を探す",
+    "jpGuide1": "「二階を探す」",
+    "jpGuide2": "二階を探す",
+    "enGuide": "Apr 28 —"
+  },
+  {
+    "simpleJp": "旧校舎で探す",
+    "jpGuide1": "「旧校舎で探す」",
+    "jpGuide2": "旧校舎で探す",
+    "enGuide": "Apr 28 —"
+  },
+  {
+    "simpleJp": "空き教室を探す",
+    "jpGuide1": "「空き教室を探す」",
+    "jpGuide2": "空き教室を探す",
+    "enGuide": "Apr 28 —"
+  },
+  {
+    "simpleJp": "いい",
+    "jpGuide1": "「いい」",
+    "jpGuide2": "いい",
+    "enGuide": "Apr 28 —"
+  },
+  {
+    "simpleJp": "対策を練る",
+    "jpGuide1": "！「対策を練る」",
+    "jpGuide2": "対策を練る",
+    "enGuide": "Apr 28 — Required flag (！). Koumura ending follows. With 「幸村をメンバーに入れる」 chosen on Apr 26 there is no required choice on Apr 30. (If Fuuko is cleared and you already hold a light orb, a light-use event happens on Apr 29; on this recommended order you hold none yet.) Ending: 幸村 — light orb 「幸村の光」."
+  }
+]

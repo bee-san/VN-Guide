@@ -1,0 +1,152 @@
+[
+  {
+    "simpleJp": "自分を落ち着かせる",
+    "jpGuide1": "「自分を落ち着かせる」",
+    "jpGuide2": "自分を落ち着かせる",
+    "enGuide": "May 5 — Start AFTER STORY from the title menu."
+  },
+  {
+    "simpleJp": "いい",
+    "jpGuide1": "「いい」",
+    "jpGuide2": "いい",
+    "enGuide": "May 6 —"
+  },
+  {
+    "simpleJp": "誤解を解く",
+    "jpGuide1": "「誤解を解く」",
+    "jpGuide2": "誤解を解く",
+    "enGuide": "May 9 —"
+  },
+  {
+    "simpleJp": "黙ってじっとしている",
+    "jpGuide1": "「黙ってじっとしている」",
+    "jpGuide2": "黙ってじっとしている",
+    "enGuide": "May 9 —"
+  },
+  {
+    "simpleJp": "テレビを見る",
+    "jpGuide1": "「テレビを見る」",
+    "jpGuide2": "テレビを見る",
+    "enGuide": "May 12 —"
+  },
+  {
+    "simpleJp": "創立者祭",
+    "jpGuide1": "「創立者祭」",
+    "jpGuide2": "創立者祭",
+    "enGuide": "May 13 —"
+  },
+  {
+    "simpleJp": "模試",
+    "jpGuide1": "「模試」",
+    "jpGuide2": "模試",
+    "enGuide": "May 13 —"
+  },
+  {
+    "simpleJp": "反対",
+    "jpGuide1": "「反対」",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "May 16 —"
+  },
+  {
+    "simpleJp": "セーブ3",
+    "jpGuide1": "「ダメじゃなくて無理」 or 「仕方がない…」＊\n＊ここでセーブしておくと効率が良い。初回通過時はどちらを選んでもいい（「仕方がない…」を推奨）が、光を11個以上入手している場合「仕方がない…」を選ぶと▼秋生シナリオに分岐。AFTER STORYを続けるには！「ダメじゃなくて無理」が必須になる。",
+    "jpGuide2": "（セーブA）",
+    "enGuide": "Save here (slot 3) before the first living-together choice. The Akio section loads this save."
+  },
+  {
+    "simpleJp": "ダメじゃなくて無理",
+    "jpGuide1": "「ダメじゃなくて無理」 or 「仕方がない…」＊\n＊ここでセーブしておくと効率が良い。初回通過時はどちらを選んでもいい（「仕方がない…」を推奨）が、光を11個以上入手している場合「仕方がない…」を選ぶと▼秋生シナリオに分岐。AFTER STORYを続けるには！「ダメじゃなくて無理」が必須になる。",
+    "jpGuide2": "ダメじゃなくて無理",
+    "enGuide": "Living-together arc (1) — Required to continue After Story. (「仕方がない…」 leads to the Akio scenario once you hold 11+ light orbs: done in a later section.)"
+  },
+  {
+    "simpleJp": "好き",
+    "jpGuide1": "「好き」",
+    "jpGuide2": "好き",
+    "enGuide": "Sanae chapter — Sanae chapter (appears if you chose 「好き」 on May 2 in the Nagisa route): light orb 「早苗の光」."
+  },
+  {
+    "simpleJp": "正直に答える",
+    "jpGuide1": "●「正直に答える」",
+    "jpGuide2": "正直に答える",
+    "enGuide": "Living-together arc (2) — Light-orb flag (●): needed for the True End. Appears if you chose 「手伝う」 on Apr 20 in the Nagisa route."
+  },
+  {
+    "simpleJp": "歌う",
+    "jpGuide1": "●「歌う」",
+    "jpGuide2": "歌う",
+    "enGuide": "Living-together arc (2) — Light-orb flag (●): needed for the True End. Appears if you chose 「手伝う」 on Apr 20 in the Nagisa route."
+  },
+  {
+    "simpleJp": "さらに続きを訊く",
+    "jpGuide1": "●「さらに続きを訊く」",
+    "jpGuide2": "さらに続きを訊く",
+    "enGuide": "Yoshino chapter (1) — Light-orb flag (●): needed for the True End. Leads to Yoshino chapter (2): light orb 「芳野の光」."
+  },
+  {
+    "simpleJp": "明後日まで待って、一緒にいく",
+    "jpGuide1": "「明後日まで待って、一緒にいく」",
+    "jpGuide2": "明後日まで待って、一緒にいく",
+    "enGuide": "Yoshino chapter (1) —"
+  },
+  {
+    "simpleJp": "………。",
+    "jpGuide1": "！「………。」",
+    "jpGuide2": "・・・・・・・・・。",
+    "enGuide": "Living-together arc (3) — Required flag (！). Choosing 「違う」 gives the bad ending 「還らざる時の終わりに」."
+  },
+  {
+    "simpleJp": "堪える",
+    "jpGuide1": "！「堪える」",
+    "jpGuide2": "堪える",
+    "enGuide": "Living-together arc (3) — Required flag (！). Choosing 「殴りつける」 gives the same bad ending."
+  },
+  {
+    "simpleJp": "後ろから抱きつく",
+    "jpGuide1": "「後ろから抱きつく」",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "Living-together arc (3) —"
+  },
+  {
+    "simpleJp": "もっと強く抱きしめてみる",
+    "jpGuide1": "「もっと強く抱きしめてみる」",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "Living-together arc (3) —"
+  },
+  {
+    "simpleJp": "さすがにそれは失礼だ",
+    "jpGuide1": "「さすがにそれは失礼だ」",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "Living-together arc (3) —"
+  },
+  {
+    "simpleJp": "いらない",
+    "jpGuide1": "「いらない」",
+    "jpGuide2": "いらない",
+    "enGuide": "Living-together arc (4) —"
+  },
+  {
+    "simpleJp": "そろそろ止める",
+    "jpGuide1": "「そろそろ止める」",
+    "jpGuide2": "そろそろ止める",
+    "enGuide": "Living-together arc (4) —"
+  },
+  {
+    "simpleJp": "セーブ4",
+    "jpGuide1": "（第一ガイドに記載なし）",
+    "jpGuide2": "（セーブB）",
+    "enGuide": "Save here (slot 4) before 「協力する」. The True End section loads this save. (Guide A suggests saving a little later, when the CG appears in the birth arc; the earlier documented position is used.)"
+  },
+  {
+    "simpleJp": "協力する",
+    "jpGuide1": "「協力する」",
+    "jpGuide2": "協力する",
+    "enGuide": "Living-together arc (4) — Birth arc follows; later: Naoyuki chapter — light orb 「直幸の光」."
+  },
+  {
+    "simpleJp": "見に行く",
+    "jpGuide1": "●「見に行く」",
+    "jpGuide2": "見に行く",
+    "enGuide": "Ushio chapter — Light-orb flag (●): needed for the True End. Appears because of the light-use event on Apr 29 in the Nagisa route. Leads to the Kouko/Fuuko chapters: light orbs 「公子の光」 and 「風子の光」. The run ends in the illusionary world (幻想世界) and returns to the title without credits: this is not a bad end."
+  }
+]

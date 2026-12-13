@@ -1,0 +1,326 @@
+{
+  "title": "CLANNAD",
+  "vndb_id": "v4",
+  "routes": [
+    {
+      "id": "fuuko",
+      "title": "伊吹 風子（トゥルーエンド）",
+      "reviewed": false,
+      "portrait": "https://t.vndb.org/ch/29/27929.jpg"
+    },
+    {
+      "id": "fuuko_good",
+      "title": "伊吹 風子（グッドエンド）",
+      "reviewed": false,
+      "portrait": "https://t.vndb.org/ch/29/27929.jpg"
+    },
+    {
+      "id": "koumura",
+      "title": "幸村 俊夫",
+      "reviewed": false,
+      "portrait": "https://t.vndb.org/ch/43/27943.jpg"
+    },
+    {
+      "id": "misae",
+      "title": "相楽 美佐枝",
+      "reviewed": false,
+      "portrait": "https://t.vndb.org/ch/37/27937.jpg"
+    },
+    {
+      "id": "tomoyo",
+      "title": "坂上 智代",
+      "reviewed": false,
+      "portrait": "https://t.vndb.org/ch/31/27931.jpg"
+    },
+    {
+      "id": "kyou",
+      "title": "藤林 杏",
+      "reviewed": false,
+      "portrait": "https://t.vndb.org/ch/27/27927.jpg"
+    },
+    {
+      "id": "ryou",
+      "title": "藤林 椋（椋エピローグ）",
+      "reviewed": false,
+      "portrait": "https://t.vndb.org/ch/33/27933.jpg"
+    },
+    {
+      "id": "baseball",
+      "title": "【任意】草野球",
+      "reviewed": false,
+      "portrait": "https://t.vndb.org/ch/42/27942.jpg"
+    },
+    {
+      "id": "kotomi",
+      "title": "一ノ瀬 ことみ",
+      "reviewed": false,
+      "portrait": "https://t.vndb.org/ch/30/27930.jpg"
+    },
+    {
+      "id": "kappei",
+      "title": "柊 勝平",
+      "reviewed": false,
+      "portrait": "https://t.vndb.org/ch/40/27940.jpg"
+    },
+    {
+      "id": "yukine",
+      "title": "宮沢 有紀寧",
+      "reviewed": false,
+      "portrait": "https://t.vndb.org/ch/32/27932.jpg"
+    },
+    {
+      "id": "sunohara",
+      "title": "春原兄妹（陽平・芽衣）",
+      "reviewed": false,
+      "portrait": "https://t.vndb.org/ch/36/27936.jpg"
+    },
+    {
+      "id": "sunohara_bad",
+      "title": "【任意】春原陽平バッドエンド",
+      "reviewed": false,
+      "portrait": "https://t.vndb.org/ch/34/27934.jpg"
+    },
+    {
+      "id": "nagisa",
+      "title": "古河 渚",
+      "reviewed": false,
+      "portrait": "https://t.vndb.org/ch/28/27928.jpg"
+    },
+    {
+      "id": "after_story",
+      "title": "AFTER STORY",
+      "reviewed": false,
+      "portrait": "https://t.vndb.org/ch/92/40092.jpg"
+    },
+    {
+      "id": "akio",
+      "title": "AFTER STORY（古河 秋生）",
+      "reviewed": false,
+      "portrait": "https://t.vndb.org/ch/42/27942.jpg"
+    },
+    {
+      "id": "true_end",
+      "title": "トゥルーエンド",
+      "reviewed": false,
+      "portrait": "https://t.vndb.org/ch/28/27928.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "set": "A",
+      "url": "https://clannad247.cloudfree.jp/guide.html",
+      "title": "にしなど — CLANNAD 攻略（index, 攻略のポイント, 光の入手, プラットフォーム別の相違点）",
+      "language": "ja",
+      "notes": "Directly inspected (fetched 2026-12-13). Complete Japanese walkthrough of every scenario by the fan site にしなど (opened 2007). States it covers all platforms; the author verified PC初回限定版, PC Full Voice, PC Memorial Edition, PS2 and PSP personally and records clear reports from PS3, Xbox360 and Nintendo Switch players who used it. Supplies the recommended order (風子→幸村→美佐枝→智代→藤林姉妹→（草野球）→ことみ→勝平→有紀寧→春原兄妹→渚→AFTER STORY), the 15 orb acquisition/use points and the platform differences. Source of every jpGuide1 quotation."
+    },
+    {
+      "set": "A",
+      "url": "https://clannad247.cloudfree.jp/guide/fuuko.html",
+      "title": "にしなど — fuuko",
+      "language": "ja",
+      "notes": "Directly inspected component of Set A: Fuuko chart incl. Good End condition and the Apr 30 save note."
+    },
+    {
+      "set": "A",
+      "url": "https://clannad247.cloudfree.jp/guide/koumura.html",
+      "title": "にしなど — koumura",
+      "language": "ja",
+      "notes": "Directly inspected component of Set A: Koumura chart."
+    },
+    {
+      "set": "A",
+      "url": "https://clannad247.cloudfree.jp/guide/misae.html",
+      "title": "にしなど — misae",
+      "language": "ja",
+      "notes": "Directly inspected component of Set A: Misae chart."
+    },
+    {
+      "set": "A",
+      "url": "https://clannad247.cloudfree.jp/guide/tomoyo.html",
+      "title": "にしなど — tomoyo",
+      "language": "ja",
+      "notes": "Directly inspected component of Set A: Tomoyo chart incl. Misae orb."
+    },
+    {
+      "set": "A",
+      "url": "https://clannad247.cloudfree.jp/guide/fujibayashi.html",
+      "title": "にしなど — fujibayashi",
+      "language": "ja",
+      "notes": "Directly inspected component of Set A: Kyou/Ryou chart incl. the Apr 28 save for the Kyou/Ryou split and the Ryou epilogue conditions."
+    },
+    {
+      "set": "A",
+      "url": "https://clannad247.cloudfree.jp/guide/baseball.html",
+      "title": "にしなど — baseball",
+      "language": "ja",
+      "notes": "Directly inspected component of Set A: Baseball chart."
+    },
+    {
+      "set": "A",
+      "url": "https://clannad247.cloudfree.jp/guide/kotomi.html",
+      "title": "にしなど — kotomi",
+      "language": "ja",
+      "notes": "Directly inspected component of Set A: Kotomi chart."
+    },
+    {
+      "set": "A",
+      "url": "https://clannad247.cloudfree.jp/guide/kappei.html",
+      "title": "にしなど — kappei",
+      "language": "ja",
+      "notes": "Directly inspected component of Set A: Kappei chart."
+    },
+    {
+      "set": "A",
+      "url": "https://clannad247.cloudfree.jp/guide/yukine.html",
+      "title": "にしなど — yukine",
+      "language": "ja",
+      "notes": "Directly inspected component of Set A: Yukine chart."
+    },
+    {
+      "set": "A",
+      "url": "https://clannad247.cloudfree.jp/guide/sunohara.html",
+      "title": "にしなど — sunohara",
+      "language": "ja",
+      "notes": "Directly inspected component of Set A: Sunohara siblings chart."
+    },
+    {
+      "set": "A",
+      "url": "https://clannad247.cloudfree.jp/guide/nagisa.html",
+      "title": "にしなど — nagisa",
+      "language": "ja",
+      "notes": "Directly inspected component of Set A: Nagisa chart incl. the Apr 29 light-use event."
+    },
+    {
+      "set": "A",
+      "url": "https://clannad247.cloudfree.jp/guide/afterstory.html",
+      "title": "にしなど — afterstory",
+      "language": "ja",
+      "notes": "Directly inspected component of Set A: After Story main chart, Akio chart and True End chart incl. the save at 同棲編(1) and in the birth arc."
+    },
+    {
+      "set": "A",
+      "url": "https://clannad247.cloudfree.jp/guide/badend.html",
+      "title": "にしなど — badend",
+      "language": "ja",
+      "notes": "Directly inspected component of Set A: Sunohara Youhei bad-end chart and the list of every other bad ending with its trigger choice."
+    },
+    {
+      "set": "B",
+      "url": "https://www.onajiananomujina.com/entry/2020/04/02/055848",
+      "title": "同じ穴の貉（たゆすと）— PS4/PS3/PSVita版『CLANNAD』攻略その１ 攻略の手引きと推奨攻略順",
+      "language": "ja",
+      "notes": "Directly inspected independent Japanese firsthand walkthrough of the PS4 release (Prototype console port, the same port family as the Switch target). Its own play order and choices differ from A in flavour choices, so it is an independent second guide, not a copy. Order and orb dependencies; states the guide also applies to the Switch version (same game content)."
+    },
+    {
+      "set": "B",
+      "url": "https://www.onajiananomujina.com/entry/2020/04/03/100000",
+      "title": "同じ穴の貉（たゆすと）— PS4/PS3/PSVita版『CLANNAD』風子ルート",
+      "language": "ja",
+      "notes": "Directly inspected independent Japanese firsthand walkthrough of the PS4 release (Prototype console port, the same port family as the Switch target). Its own play order and choices differ from A in flavour choices, so it is an independent second guide, not a copy. Fuuko True/Good choice list."
+    },
+    {
+      "set": "B",
+      "url": "https://www.onajiananomujina.com/entry/2020/04/04/010853",
+      "title": "同じ穴の貉（たゆすと）— PS4/PS3/PSVita版『CLANNAD』幸村ルート",
+      "language": "ja",
+      "notes": "Directly inspected independent Japanese firsthand walkthrough of the PS4 release (Prototype console port, the same port family as the Switch target). Its own play order and choices differ from A in flavour choices, so it is an independent second guide, not a copy. Koumura choice list."
+    },
+    {
+      "set": "B",
+      "url": "https://www.onajiananomujina.com/entry/2020/04/08/170201",
+      "title": "同じ穴の貉（たゆすと）— PS4/PS3/PSVita版『CLANNAD』美佐江ルート",
+      "language": "ja",
+      "notes": "Directly inspected independent Japanese firsthand walkthrough of the PS4 release (Prototype console port, the same port family as the Switch target). Its own play order and choices differ from A in flavour choices, so it is an independent second guide, not a copy. Misae choice list."
+    },
+    {
+      "set": "B",
+      "url": "https://www.onajiananomujina.com/entry/2020/04/12/175124",
+      "title": "同じ穴の貉（たゆすと）— PS4/PS3/PSVita版『CLANNAD』智代ルート",
+      "language": "ja",
+      "notes": "Directly inspected independent Japanese firsthand walkthrough of the PS4 release (Prototype console port, the same port family as the Switch target). Its own play order and choices differ from A in flavour choices, so it is an independent second guide, not a copy. Tomoyo choice list incl. Misae orb."
+    },
+    {
+      "set": "B",
+      "url": "https://www.onajiananomujina.com/entry/2020/04/23/154323",
+      "title": "同じ穴の貉（たゆすと）— PS4/PS3/PSVita版『CLANNAD』ことみルート",
+      "language": "ja",
+      "notes": "Directly inspected independent Japanese firsthand walkthrough of the PS4 release (Prototype console port, the same port family as the Switch target). Its own play order and choices differ from A in flavour choices, so it is an independent second guide, not a copy. Kotomi choice list."
+    },
+    {
+      "set": "B",
+      "url": "https://www.onajiananomujina.com/entry/2020/05/08/224545",
+      "title": "同じ穴の貉（たゆすと）— PS4/PS3/PSVita版『CLANNAD』勝平ルート",
+      "language": "ja",
+      "notes": "Directly inspected independent Japanese firsthand walkthrough of the PS4 release (Prototype console port, the same port family as the Switch target). Its own play order and choices differ from A in flavour choices, so it is an independent second guide, not a copy. Kappei choice list."
+    },
+    {
+      "set": "B",
+      "url": "https://www.onajiananomujina.com/entry/2020/05/14/041304",
+      "title": "同じ穴の貉（たゆすと）— PS4/PS3/PSVita版『CLANNAD』藤林杏ルート",
+      "language": "ja",
+      "notes": "Directly inspected independent Japanese firsthand walkthrough of the PS4 release (Prototype console port, the same port family as the Switch target). Its own play order and choices differ from A in flavour choices, so it is an independent second guide, not a copy. Kyou choice list."
+    },
+    {
+      "set": "B",
+      "url": "https://www.onajiananomujina.com/entry/2020/05/18/100000",
+      "title": "同じ穴の貉（たゆすと）— PS4/PS3/PSVita版『CLANNAD』藤林涼ルート",
+      "language": "ja",
+      "notes": "Directly inspected independent Japanese firsthand walkthrough of the PS4 release (Prototype console port, the same port family as the Switch target). Its own play order and choices differ from A in flavour choices, so it is an independent second guide, not a copy. Ryou choice list (May 3 「黙って杏を見ている」)."
+    },
+    {
+      "set": "B",
+      "url": "https://www.onajiananomujina.com/entry/2020/05/19/163429",
+      "title": "同じ穴の貉（たゆすと）— PS4/PS3/PSVita版『CLANNAD』草野球ルート",
+      "language": "ja",
+      "notes": "Directly inspected independent Japanese firsthand walkthrough of the PS4 release (Prototype console port, the same port family as the Switch target). Its own play order and choices differ from A in flavour choices, so it is an independent second guide, not a copy. Baseball choice list."
+    },
+    {
+      "set": "B",
+      "url": "https://www.onajiananomujina.com/entry/2020/06/05/023556",
+      "title": "同じ穴の貉（たゆすと）— PS4/PS3/PSVita版『CLANNAD』有紀寧ルート",
+      "language": "ja",
+      "notes": "Directly inspected independent Japanese firsthand walkthrough of the PS4 release (Prototype console port, the same port family as the Switch target). Its own play order and choices differ from A in flavour choices, so it is an independent second guide, not a copy. Yukine choice list."
+    },
+    {
+      "set": "B",
+      "url": "https://www.onajiananomujina.com/entry/2020/06/07/030734",
+      "title": "同じ穴の貉（たゆすと）— PS4/PS3/PSVita版『CLANNAD』春原陽平ルート",
+      "language": "ja",
+      "notes": "Directly inspected independent Japanese firsthand walkthrough of the PS4 release (Prototype console port, the same port family as the Switch target). Its own play order and choices differ from A in flavour choices, so it is an independent second guide, not a copy. Sunohara Youhei bad-end choice list."
+    },
+    {
+      "set": "B",
+      "url": "https://www.onajiananomujina.com/entry/2020/06/15/215529",
+      "title": "同じ穴の貉（たゆすと）— PS4/PS3/PSVita版『CLANNAD』春原芽衣ルート",
+      "language": "ja",
+      "notes": "Directly inspected independent Japanese firsthand walkthrough of the PS4 release (Prototype console port, the same port family as the Switch target). Its own play order and choices differ from A in flavour choices, so it is an independent second guide, not a copy. Sunohara siblings choice list."
+    },
+    {
+      "set": "B",
+      "url": "https://www.onajiananomujina.com/entry/2020/07/02/024754",
+      "title": "同じ穴の貉（たゆすと）— PS4/PS3/PSVita版『CLANNAD』古河渚ルート",
+      "language": "ja",
+      "notes": "Directly inspected independent Japanese firsthand walkthrough of the PS4 release (Prototype console port, the same port family as the Switch target). Its own play order and choices differ from A in flavour choices, so it is an independent second guide, not a copy. Nagisa choice list incl. light-use note."
+    },
+    {
+      "set": "B",
+      "url": "https://www.onajiananomujina.com/entry/2020/08/23/clannad",
+      "title": "同じ穴の貉（たゆすと）— PS4/PS3/PSVita版『CLANNAD』AFTER STORY",
+      "language": "ja",
+      "notes": "Directly inspected independent Japanese firsthand walkthrough of the PS4 release (Prototype console port, the same port family as the Switch target). Its own play order and choices differ from A in flavour choices, so it is an independent second guide, not a copy. After Story choice list with (セーブA) before 「ダメじゃなくて無理」, (セーブB) before 「協力する」, the Akio load and the True End load."
+    },
+    {
+      "set": "B",
+      "url": "https://120en.net/kuranadokouryaku.html",
+      "title": "缶ジュース1本120円 — CLANNAD（PS2版）攻略",
+      "language": "ja",
+      "notes": "Directly inspected independent Japanese route-by-route chart for the PS2 version by すきまネコ (pages nagisa, kyou, kotomi, huuko, tomoyo, yukine, ryou, misae, mei, koumura, kaltupei, after, kusayakyuu). Different valid prefixes from A; prints bad-end triggers for most routes. Used as additional B corroboration where the PS4 guide does not print a step; its 「・・・」 spelling of ellipses is the author's typing."
+    }
+  ],
+  "guide_target": {
+    "label": "CLANNAD パッケージ版（Nintendo Switch・2019年日本語版）",
+    "platform": "Nintendo Switch",
+    "url": "https://vndb.org/r121674"
+  },
+  "generated_at": "2026-12-13T09:00:00+00:00"
+}

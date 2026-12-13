@@ -1,0 +1,302 @@
+[
+  {
+    "simpleJp": "上書きで何か吹き込む",
+    "jpGuide1": "「上書きで何か吹き込む」",
+    "jpGuide2": "上書きで何か吹き込む",
+    "enGuide": "Apr 14 —"
+  },
+  {
+    "simpleJp": "適当に思いついた言葉を発する",
+    "jpGuide1": "「適当に思いついた言葉を発する」＊",
+    "jpGuide2": "適当に思いついた言葉を発する ※プレイ進行度によっては無し",
+    "enGuide": "Apr 14 — (Second playthrough onward only: on your very first playthrough this follow-up menu does not appear.)"
+  },
+  {
+    "simpleJp": "ムシする",
+    "jpGuide1": "「ムシする」",
+    "jpGuide2": "ムシする",
+    "enGuide": "Apr 15 —"
+  },
+  {
+    "simpleJp": "受ける",
+    "jpGuide1": "「受ける」",
+    "jpGuide2": "受ける",
+    "enGuide": "Apr 15 —"
+  },
+  {
+    "simpleJp": "中庭に下りる",
+    "jpGuide1": "「中庭に下りる」",
+    "jpGuide2": "中庭に下りる",
+    "enGuide": "Apr 15 —"
+  },
+  {
+    "simpleJp": "まだ話を続ける",
+    "jpGuide1": "「まだ話を続ける」",
+    "jpGuide2": "まだ話を続ける",
+    "enGuide": "Apr 15 —"
+  },
+  {
+    "simpleJp": "成り行きを見守る",
+    "jpGuide1": "「成り行きを見守る」",
+    "jpGuide2": "成り行きを見守る",
+    "enGuide": "Apr 15 —"
+  },
+  {
+    "simpleJp": "興味がある",
+    "jpGuide1": "「興味がある」",
+    "jpGuide2": "興味がある",
+    "enGuide": "Apr 15 —"
+  },
+  {
+    "simpleJp": "気になる",
+    "jpGuide1": "「気になる」＊",
+    "jpGuide2": "気になる",
+    "enGuide": "Apr 15 —"
+  },
+  {
+    "simpleJp": "話しかける",
+    "jpGuide1": "「話しかける」",
+    "jpGuide2": "話しかける",
+    "enGuide": "Apr 15 —"
+  },
+  {
+    "simpleJp": "行く",
+    "jpGuide1": "「行く」",
+    "jpGuide2": "行く",
+    "enGuide": "Apr 16 —"
+  },
+  {
+    "simpleJp": "やめておく",
+    "jpGuide1": "「やめておく」",
+    "jpGuide2": "やめておく",
+    "enGuide": "Apr 16 —"
+  },
+  {
+    "simpleJp": "そこまですることはない",
+    "jpGuide1": "「そこまですることはない」",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "Apr 16 —"
+  },
+  {
+    "simpleJp": "見に行く",
+    "jpGuide1": "「見に行く」",
+    "jpGuide2": "見に行く",
+    "enGuide": "Apr 17 —"
+  },
+  {
+    "simpleJp": "放っておく",
+    "jpGuide1": "「放っておく」",
+    "jpGuide2": "放っておく",
+    "enGuide": "Apr 17 —"
+  },
+  {
+    "simpleJp": "ついていく",
+    "jpGuide1": "「ついていく」＊",
+    "jpGuide2": "ついていく",
+    "enGuide": "Apr 17 —"
+  },
+  {
+    "simpleJp": "校内で暇を潰す",
+    "jpGuide1": "「校内で暇を潰す」",
+    "jpGuide2": "校内で暇を潰す",
+    "enGuide": "Apr 17 —"
+  },
+  {
+    "simpleJp": "寝ていく",
+    "jpGuide1": "「寝ていく」",
+    "jpGuide2": "寝ていく",
+    "enGuide": "Apr 17 —"
+  },
+  {
+    "simpleJp": "話しかけてみる",
+    "jpGuide1": "「話しかけてみる」",
+    "jpGuide2": "話しかけてみる",
+    "enGuide": "Apr 17 —"
+  },
+  {
+    "simpleJp": "話しかける",
+    "jpGuide1": "「話しかける」",
+    "jpGuide2": "話しかける",
+    "enGuide": "Apr 17 —"
+  },
+  {
+    "simpleJp": "断る",
+    "jpGuide1": "「断る」",
+    "jpGuide2": "断る",
+    "enGuide": "Apr 18 —"
+  },
+  {
+    "simpleJp": "春原を占わせる",
+    "jpGuide1": "「春原を占わせる」",
+    "jpGuide2": "春原を占わせる",
+    "enGuide": "Apr 18 —"
+  },
+  {
+    "simpleJp": "逃がす",
+    "jpGuide1": "「逃がす」",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "Apr 18 —"
+  },
+  {
+    "simpleJp": "空き教室",
+    "jpGuide1": "「空き教室」",
+    "jpGuide2": "空き教室",
+    "enGuide": "Apr 18 —"
+  },
+  {
+    "simpleJp": "もう少し見ている",
+    "jpGuide1": "「もう少し見ている」＊",
+    "jpGuide2": "もう少し見ている",
+    "enGuide": "Apr 18 —"
+  },
+  {
+    "simpleJp": "やっぱり教室に戻る",
+    "jpGuide1": "「やっぱり教室に戻る」",
+    "jpGuide2": "やっぱり教室に戻る",
+    "enGuide": "Apr 18 —"
+  },
+  {
+    "simpleJp": "話しかける",
+    "jpGuide1": "「話しかける」",
+    "jpGuide2": "話しかける",
+    "enGuide": "Apr 18 —"
+  },
+  {
+    "simpleJp": "旧校舎へ",
+    "jpGuide1": "「旧校舎へ」",
+    "jpGuide2": "旧校舎へ",
+    "enGuide": "Apr 19 —"
+  },
+  {
+    "simpleJp": "部室へ",
+    "jpGuide1": "「部室へ」",
+    "jpGuide2": "部室へ",
+    "enGuide": "Apr 19 —"
+  },
+  {
+    "simpleJp": "ついていく",
+    "jpGuide1": "「ついていく」",
+    "jpGuide2": "ついていく",
+    "enGuide": "Apr 20 —"
+  },
+  {
+    "simpleJp": "もう少し様子を見ている",
+    "jpGuide1": "「もう少し様子を見ている」",
+    "jpGuide2": "もう少し様子を見ている",
+    "enGuide": "Apr 20 —"
+  },
+  {
+    "simpleJp": "手伝う",
+    "jpGuide1": "「手伝う」＊",
+    "jpGuide2": "手伝う",
+    "enGuide": "Apr 20 — Helping Yoshino is required: without it the Kappei route ends in the bad ending 「死への道」 near the end."
+  },
+  {
+    "simpleJp": "真面目に起きていく",
+    "jpGuide1": "「真面目に起きていく」",
+    "jpGuide2": "真面目に起きていく",
+    "enGuide": "Apr 21 —"
+  },
+  {
+    "simpleJp": "待ち続ける",
+    "jpGuide1": "「待ち続ける」",
+    "jpGuide2": "待ち続ける",
+    "enGuide": "Apr 21 —"
+  },
+  {
+    "simpleJp": "こんにちは、と言え",
+    "jpGuide1": "「こんにちは、と言え」",
+    "jpGuide2": "こんにちは、と言え",
+    "enGuide": "Apr 22 —"
+  },
+  {
+    "simpleJp": "待ち続ける",
+    "jpGuide1": "「待ち続ける」",
+    "jpGuide2": "待ち続ける",
+    "enGuide": "Apr 22 —"
+  },
+  {
+    "simpleJp": "持って帰る",
+    "jpGuide1": "「持って帰る」",
+    "jpGuide2": "持って帰る",
+    "enGuide": "Apr 22 —"
+  },
+  {
+    "simpleJp": "余計なものなどないよね",
+    "jpGuide1": "「余計なものなどないよね」",
+    "jpGuide2": "余計なものなどないよね",
+    "enGuide": "Apr 23 —"
+  },
+  {
+    "simpleJp": "常に語尾に「それと便座カバー」と付けろ",
+    "jpGuide1": "「常に語尾に『それと便座カバー』と付けろ」",
+    "jpGuide2": "常に語尾に「それと便座カバー」と付けろ",
+    "enGuide": "Apr 23 — This gag line is drawn at random each playthrough, so the exact wording on screen may differ; any of the gag lines offered here is fine (the PS2 guide notes the same)."
+  },
+  {
+    "simpleJp": "眠る",
+    "jpGuide1": "「眠る」",
+    "jpGuide2": "眠る",
+    "enGuide": "Apr 23 —"
+  },
+  {
+    "simpleJp": "代わりに出る",
+    "jpGuide1": "！「代わりに出る」",
+    "jpGuide2": "代わりに出る",
+    "enGuide": "Apr 23 — Required flag (！)."
+  },
+  {
+    "simpleJp": "引き受ける",
+    "jpGuide1": "！「引き受ける」＊1",
+    "jpGuide2": "引き受ける",
+    "enGuide": "Apr 24 — Required flag (！). Locks in the Sunohara siblings route."
+  },
+  {
+    "simpleJp": "それ以外",
+    "jpGuide1": "「それ以外」",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "Apr 24 —"
+  },
+  {
+    "simpleJp": "それ以外",
+    "jpGuide1": "「それ以外」",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "Apr 24 —"
+  },
+  {
+    "simpleJp": "それ以外",
+    "jpGuide1": "「それ以外」",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "Apr 24 —"
+  },
+  {
+    "simpleJp": "それ以外",
+    "jpGuide1": "「それ以外」",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "Apr 24 —"
+  },
+  {
+    "simpleJp": "俺にする",
+    "jpGuide1": "「俺にする」＊2",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "Apr 24 —"
+  },
+  {
+    "simpleJp": "それ以外",
+    "jpGuide1": "「それ以外」",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "Apr 24 —"
+  },
+  {
+    "simpleJp": "古河にする",
+    "jpGuide1": "「古河にする」",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "Apr 24 —"
+  },
+  {
+    "simpleJp": "遠くから見るぐらいいいだろ？",
+    "jpGuide1": "「遠くから見るぐらいいいだろ？」",
+    "jpGuide2": "遠くから見るぐらいいいだろ？",
+    "enGuide": "Apr 29 — Endings: 芽衣エピローグ, 春原エピローグ — light orb 「春原兄妹の光」."
+  }
+]

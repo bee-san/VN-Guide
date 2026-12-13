@@ -1,0 +1,26 @@
+[
+  {
+    "simpleJp": "セーブ3にロード",
+    "jpGuide1": "＊セーブしていた場合はここから。「ダメじゃなくて無理」を選ぶと▲AFTER STORYを続行。",
+    "jpGuide2": "（セーブA）をロード",
+    "enGuide": "Load save 3 (made in After Story before the first living-together choice). You need 11 or more light orbs."
+  },
+  {
+    "simpleJp": "仕方がない…",
+    "jpGuide1": "！「仕方がない…」＊",
+    "jpGuide2": "仕方がない…",
+    "enGuide": "Living-together arc (1) — Required flag (！). With 11+ light orbs this opens the Akio scenario."
+  },
+  {
+    "simpleJp": "エッチなこと",
+    "jpGuide1": "「エッチなこと」",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "Akio chapter —"
+  },
+  {
+    "simpleJp": "おはよう、と返す",
+    "jpGuide1": "「おはよう、と返す」",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "Akio chapter — Ending: 秋生エピローグ — light orb 「秋生の光」 (13 orbs in total)."
+  }
+]

@@ -1,0 +1,272 @@
+[
+  {
+    "simpleJp": "上書きで何か吹き込む",
+    "jpGuide1": "「上書きで何か吹き込む」",
+    "jpGuide2": "上書きで何か吹き込む",
+    "enGuide": "Apr 14 —"
+  },
+  {
+    "simpleJp": "適当に思いついた言葉を発する",
+    "jpGuide1": "「適当に思いついた言葉を発する」＊",
+    "jpGuide2": "適当に思いついた言葉を発する",
+    "enGuide": "Apr 14 — (Second playthrough onward only: on your very first playthrough this follow-up menu does not appear.)"
+  },
+  {
+    "simpleJp": "ムシする",
+    "jpGuide1": "！「ムシする」",
+    "jpGuide2": "ムシする",
+    "enGuide": "Apr 15 — Required flag (！)."
+  },
+  {
+    "simpleJp": "サボる",
+    "jpGuide1": "！「サボる」＊",
+    "jpGuide2": "サボる",
+    "enGuide": "Apr 15 — Required flag (！)."
+  },
+  {
+    "simpleJp": "食べる",
+    "jpGuide1": "♥「食べる」",
+    "jpGuide2": "食べる",
+    "enGuide": "Apr 15 — ♥ condition."
+  },
+  {
+    "simpleJp": "中庭に下りる",
+    "jpGuide1": "！「中庭に下りる」",
+    "jpGuide2": "中庭に下りる",
+    "enGuide": "Apr 15 — Required flag (！)."
+  },
+  {
+    "simpleJp": "まだ話を続ける",
+    "jpGuide1": "！「まだ話を続ける」",
+    "jpGuide2": "まだ話を続ける",
+    "enGuide": "Apr 15 — Required flag (！)."
+  },
+  {
+    "simpleJp": "成り行きを見守る",
+    "jpGuide1": "「成り行きを見守る」",
+    "jpGuide2": "成り行きを見守る",
+    "enGuide": "Apr 15 —"
+  },
+  {
+    "simpleJp": "興味なし",
+    "jpGuide1": "「興味なし」",
+    "jpGuide2": "興味なし",
+    "enGuide": "Apr 15 —"
+  },
+  {
+    "simpleJp": "気になる",
+    "jpGuide1": "「気になる」",
+    "jpGuide2": "気になる",
+    "enGuide": "Apr 15 —"
+  },
+  {
+    "simpleJp": "放っておく",
+    "jpGuide1": "「放っておく」",
+    "jpGuide2": "放っておく",
+    "enGuide": "Apr 15 —"
+  },
+  {
+    "simpleJp": "そこまですることはない",
+    "jpGuide1": "「そこまですることはない」",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "Apr 16 —"
+  },
+  {
+    "simpleJp": "サボる",
+    "jpGuide1": "！「サボる」",
+    "jpGuide2": "サボる",
+    "enGuide": "Apr 17 — Required flag (！)."
+  },
+  {
+    "simpleJp": "ついていく",
+    "jpGuide1": "！「ついていく」",
+    "jpGuide2": "ついていく",
+    "enGuide": "Apr 17 — Required flag (！)."
+  },
+  {
+    "simpleJp": "ページを切ってないか調べる",
+    "jpGuide1": "「ページを切ってないか調べる」＊",
+    "jpGuide2": "ページを切ってないか調べる",
+    "enGuide": "Apr 17 —"
+  },
+  {
+    "simpleJp": "校外で暇を潰す",
+    "jpGuide1": "「校外で暇を潰す」",
+    "jpGuide2": "校外で暇を潰す",
+    "enGuide": "Apr 17 —"
+  },
+  {
+    "simpleJp": "見送る",
+    "jpGuide1": "「見送る」",
+    "jpGuide2": "見送る",
+    "enGuide": "Apr 17 —"
+  },
+  {
+    "simpleJp": "春原を占わせる",
+    "jpGuide1": "「春原を占わせる」",
+    "jpGuide2": "春原を占わせる",
+    "enGuide": "Apr 18 —"
+  },
+  {
+    "simpleJp": "図書室",
+    "jpGuide1": "！「図書室」",
+    "jpGuide2": "図書室",
+    "enGuide": "Apr 18 — Required flag (！)."
+  },
+  {
+    "simpleJp": "隠れて様子を伺う",
+    "jpGuide1": "「隠れて様子を伺う」",
+    "jpGuide2": "隠れて様子を伺う",
+    "enGuide": "Apr 18 —"
+  },
+  {
+    "simpleJp": "図書室に入る",
+    "jpGuide1": "！「図書室に入る」",
+    "jpGuide2": "図書室に入る",
+    "enGuide": "Apr 18 — Required flag (！)."
+  },
+  {
+    "simpleJp": "ページをめくる",
+    "jpGuide1": "「ページをめくる」＊1",
+    "jpGuide2": "ページをめくる",
+    "enGuide": "Apr 18 —"
+  },
+  {
+    "simpleJp": "ほっぺたをつつく",
+    "jpGuide1": "「ほっぺたをつつく」＊1",
+    "jpGuide2": "ほっぺたをつつく",
+    "enGuide": "Apr 18 —"
+  },
+  {
+    "simpleJp": "放っておけない",
+    "jpGuide1": "！「放っておけない」＊2",
+    "jpGuide2": "放っておけない",
+    "enGuide": "Apr 18 — Required flag (！)."
+  },
+  {
+    "simpleJp": "旧校舎へ",
+    "jpGuide1": "「旧校舎へ」",
+    "jpGuide2": "旧校舎へ",
+    "enGuide": "Apr 19 —"
+  },
+  {
+    "simpleJp": "図書室へ",
+    "jpGuide1": "「図書室へ」",
+    "jpGuide2": "図書室へ",
+    "enGuide": "Apr 19 —"
+  },
+  {
+    "simpleJp": "後を追って書店に入る",
+    "jpGuide1": "♥「後を追って書店に入る」＊",
+    "jpGuide2": "後を追って書店に入る",
+    "enGuide": "Apr 19 — ♥ condition."
+  },
+  {
+    "simpleJp": "家まで送ると申し出る",
+    "jpGuide1": "♥「家まで送ると申し出る」",
+    "jpGuide2": "家まで送ると申し出る",
+    "enGuide": "Apr 19 — ♥ condition."
+  },
+  {
+    "simpleJp": "ここにいていいか訊ねる",
+    "jpGuide1": "！「ここにいていいか訊ねる」＊",
+    "jpGuide2": "ここにいていいか訊ねる",
+    "enGuide": "Apr 20 — Required flag (！). Locks in the Kotomi route."
+  },
+  {
+    "simpleJp": "読む",
+    "jpGuide1": "♥「読む」",
+    "jpGuide2": "読む",
+    "enGuide": "Apr 20 — ♥ condition."
+  },
+  {
+    "simpleJp": "遅刻していく",
+    "jpGuide1": "「遅刻していく」",
+    "jpGuide2": "遅刻していく",
+    "enGuide": "Apr 21 —"
+  },
+  {
+    "simpleJp": "待ち構える",
+    "jpGuide1": "「待ち構える」",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "Apr 21 —"
+  },
+  {
+    "simpleJp": "ちょっとからかってみる",
+    "jpGuide1": "♥「ちょっとからかってみる」",
+    "jpGuide2": "ちょっとからかってみる",
+    "enGuide": "Apr 21 — ♥ condition."
+  },
+  {
+    "simpleJp": "職員室に行ってみる",
+    "jpGuide1": "「職員室に行ってみる」＊",
+    "jpGuide2": "職員室に行ってみる",
+    "enGuide": "Apr 23 —"
+  },
+  {
+    "simpleJp": "もちろん逃げる",
+    "jpGuide1": "「もちろん逃げる」",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "Apr 25 —"
+  },
+  {
+    "simpleJp": "外出する",
+    "jpGuide1": "♥「外出する」",
+    "jpGuide2": "外出する",
+    "enGuide": "Apr 29 — ♥ condition."
+  },
+  {
+    "simpleJp": "ことみを助ける",
+    "jpGuide1": "！「ことみを助ける」",
+    "jpGuide2": "ことみを助ける",
+    "enGuide": "Apr 30 — Required flag (！). Choosing 「様子を見る」 gives a bad ending."
+  },
+  {
+    "simpleJp": "今はまだ違いますが…",
+    "jpGuide1": "！「今はまだ違いますが…」",
+    "jpGuide2": "今はまだ違いますが…",
+    "enGuide": "May 3 — Required flag (！). Choosing 「ただの友人です」 gives a bad ending."
+  },
+  {
+    "simpleJp": "邪魔者たちを追い払う",
+    "jpGuide1": "「邪魔者たちを追い払う」",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "May 4 —"
+  },
+  {
+    "simpleJp": "…もうこのままでいい",
+    "jpGuide1": "！「…もうこのままでいい」",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "May 4 — Required flag (！). Choosing 「意地でもふたりきりでデートする」 gives a bad ending."
+  },
+  {
+    "simpleJp": "告白する",
+    "jpGuide1": "♥「告白する」＊",
+    "jpGuide2": "告白する",
+    "enGuide": "May 5 — ♥ condition. With at least six ♥ choices taken (this chart takes seven) no extra menu follows."
+  },
+  {
+    "simpleJp": "なぜそんなことを訊くんですか？",
+    "jpGuide1": "「なぜそんなことを訊くんですか？」",
+    "jpGuide2": "なぜそんなことを訊くんですか？",
+    "enGuide": "May 8 —"
+  },
+  {
+    "simpleJp": "続ける",
+    "jpGuide1": "！「続ける」",
+    "jpGuide2": "続ける",
+    "enGuide": "May 10 — Required flag (！). Choosing 「やめる」 gives the bad ending 「閉ざされた扉」."
+  },
+  {
+    "simpleJp": "「あきらめるな」と言う",
+    "jpGuide1": "！「『あきらめるな』と言う」",
+    "jpGuide2": "「あきらめるな」と言う",
+    "enGuide": "May 11 — Required flag (！)."
+  },
+  {
+    "simpleJp": "続ける",
+    "jpGuide1": "！「続ける」",
+    "jpGuide2": "続ける",
+    "enGuide": "May 11 — Required flag (！). Ending: ことみエピローグ — light orb 「ことみの光」."
+  }
+]

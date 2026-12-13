@@ -1,0 +1,380 @@
+[
+  {
+    "simpleJp": "上書きで何か吹き込む",
+    "jpGuide1": "「上書きで何か吹き込む」",
+    "jpGuide2": "上書きで何か吹き込む",
+    "enGuide": "Apr 14 —"
+  },
+  {
+    "simpleJp": "適当に思いついた言葉を発する",
+    "jpGuide1": "「適当に思いついた言葉を発する」＊",
+    "jpGuide2": "適当に思いついた言葉を発する",
+    "enGuide": "Apr 14 — (Second playthrough onward only: on your very first playthrough this follow-up menu does not appear.)"
+  },
+  {
+    "simpleJp": "ムシする",
+    "jpGuide1": "「ムシする」",
+    "jpGuide2": "ムシする",
+    "enGuide": "Apr 15 —"
+  },
+  {
+    "simpleJp": "受ける",
+    "jpGuide1": "「受ける」",
+    "jpGuide2": "受ける",
+    "enGuide": "Apr 15 —"
+  },
+  {
+    "simpleJp": "中庭に下りる",
+    "jpGuide1": "！「中庭に下りる」",
+    "jpGuide2": "中庭に下りる",
+    "enGuide": "Apr 15 — Required flag (！)."
+  },
+  {
+    "simpleJp": "まだ話を続ける",
+    "jpGuide1": "！「まだ話を続ける」",
+    "jpGuide2": "まだ話を続ける",
+    "enGuide": "Apr 15 — Required flag (！)."
+  },
+  {
+    "simpleJp": "成り行きを見守る",
+    "jpGuide1": "！「成り行きを見守る」",
+    "jpGuide2": "成り行きを見守る",
+    "enGuide": "Apr 15 — Required flag (！)."
+  },
+  {
+    "simpleJp": "興味がある",
+    "jpGuide1": "！「興味がある」",
+    "jpGuide2": "興味がある",
+    "enGuide": "Apr 15 — Required flag (！)."
+  },
+  {
+    "simpleJp": "気になる",
+    "jpGuide1": "「気になる」＊",
+    "jpGuide2": "気になる",
+    "enGuide": "Apr 15 —"
+  },
+  {
+    "simpleJp": "話しかける",
+    "jpGuide1": "●「話しかける」",
+    "jpGuide2": "話しかける",
+    "enGuide": "Apr 15 — Light-orb flag (●): needed for the True End."
+  },
+  {
+    "simpleJp": "行く",
+    "jpGuide1": "！「行く」",
+    "jpGuide2": "行く",
+    "enGuide": "Apr 16 — Required flag (！)."
+  },
+  {
+    "simpleJp": "やめておく",
+    "jpGuide1": "「やめておく」",
+    "jpGuide2": "やめておく",
+    "enGuide": "Apr 16 —"
+  },
+  {
+    "simpleJp": "そこまですることはない",
+    "jpGuide1": "「そこまですることはない」＊",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "Apr 16 —"
+  },
+  {
+    "simpleJp": "見に行く",
+    "jpGuide1": "「見に行く」",
+    "jpGuide2": "見に行く",
+    "enGuide": "Apr 17 —"
+  },
+  {
+    "simpleJp": "ついていく",
+    "jpGuide1": "「ついていく」",
+    "jpGuide2": "ついていく",
+    "enGuide": "Apr 17 —"
+  },
+  {
+    "simpleJp": "ついていく",
+    "jpGuide1": "！「ついていく」",
+    "jpGuide2": "ついていく",
+    "enGuide": "Apr 17 — Required flag (！)."
+  },
+  {
+    "simpleJp": "校内で暇を潰す",
+    "jpGuide1": "「校内で暇を潰す」",
+    "jpGuide2": "校内で暇を潰す",
+    "enGuide": "Apr 17 —"
+  },
+  {
+    "simpleJp": "寝ていく",
+    "jpGuide1": "「寝ていく」",
+    "jpGuide2": "寝ていく",
+    "enGuide": "Apr 17 —"
+  },
+  {
+    "simpleJp": "話しかけてみる",
+    "jpGuide1": "「話しかけてみる」",
+    "jpGuide2": "話しかけてみる",
+    "enGuide": "Apr 17 —"
+  },
+  {
+    "simpleJp": "話しかける",
+    "jpGuide1": "●「話しかける」＊",
+    "jpGuide2": "話しかける",
+    "enGuide": "Apr 17 — Light-orb flag (●): needed for the True End."
+  },
+  {
+    "simpleJp": "引き受ける",
+    "jpGuide1": "！「引き受ける」",
+    "jpGuide2": "引き受ける",
+    "enGuide": "Apr 18 — Required flag (！)."
+  },
+  {
+    "simpleJp": "蹴り返す",
+    "jpGuide1": "「蹴り返す」",
+    "jpGuide2": "蹴り返す",
+    "enGuide": "Apr 18 —"
+  },
+  {
+    "simpleJp": "春原を占わせる",
+    "jpGuide1": "「春原を占わせる」",
+    "jpGuide2": "春原を占わせる",
+    "enGuide": "Apr 18 —"
+  },
+  {
+    "simpleJp": "逃がす",
+    "jpGuide1": "「逃がす」",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "Apr 18 —"
+  },
+  {
+    "simpleJp": "空き教室",
+    "jpGuide1": "「空き教室」",
+    "jpGuide2": "空き教室",
+    "enGuide": "Apr 18 —"
+  },
+  {
+    "simpleJp": "もう少し見ている",
+    "jpGuide1": "「もう少し見ている」＊",
+    "jpGuide2": "もう少し見ている",
+    "enGuide": "Apr 18 —"
+  },
+  {
+    "simpleJp": "寝にいく",
+    "jpGuide1": "「寝にいく」",
+    "jpGuide2": "寝にいく",
+    "enGuide": "Apr 18 —"
+  },
+  {
+    "simpleJp": "もう少し話をする",
+    "jpGuide1": "「もう少し話をする」＊",
+    "jpGuide2": "もう少し話をする",
+    "enGuide": "Apr 18 —"
+  },
+  {
+    "simpleJp": "教室に戻る",
+    "jpGuide1": "「教室に戻る」",
+    "jpGuide2": "教室に戻る",
+    "enGuide": "Apr 18 —"
+  },
+  {
+    "simpleJp": "助ける",
+    "jpGuide1": "！「助ける」",
+    "jpGuide2": "助ける",
+    "enGuide": "Apr 18 — Required flag (！)."
+  },
+  {
+    "simpleJp": "話しかける",
+    "jpGuide1": "●「話しかける」",
+    "jpGuide2": "話しかける",
+    "enGuide": "Apr 18 — Light-orb flag (●): needed for the True End."
+  },
+  {
+    "simpleJp": "もう、やめさせる",
+    "jpGuide1": "！「もう、やめさせる」",
+    "jpGuide2": "もう、やめさせる",
+    "enGuide": "Apr 19 — Required flag (！)."
+  },
+  {
+    "simpleJp": "旧校舎へ",
+    "jpGuide1": "「旧校舎へ」",
+    "jpGuide2": "旧校舎へ",
+    "enGuide": "Apr 19 —"
+  },
+  {
+    "simpleJp": "部室へ",
+    "jpGuide1": "「部室へ」",
+    "jpGuide2": "部室へ",
+    "enGuide": "Apr 19 —"
+  },
+  {
+    "simpleJp": "無視",
+    "jpGuide1": "「無視」＊",
+    "jpGuide2": "無視",
+    "enGuide": "Apr 20 —"
+  },
+  {
+    "simpleJp": "また来ていいか訊く",
+    "jpGuide1": "「また来ていいか訊く」",
+    "jpGuide2": "また来ていいか訊く",
+    "enGuide": "Apr 20 —"
+  },
+  {
+    "simpleJp": "真面目に起きていく",
+    "jpGuide1": "！「真面目に起きていく」",
+    "jpGuide2": "真面目に起きていく",
+    "enGuide": "Apr 21 — Required flag (！)."
+  },
+  {
+    "simpleJp": "声をかける",
+    "jpGuide1": "！「声をかける」",
+    "jpGuide2": "声をかける",
+    "enGuide": "Apr 21 — Required flag (！)."
+  },
+  {
+    "simpleJp": "待ち続ける",
+    "jpGuide1": "「待ち続ける」",
+    "jpGuide2": "待ち続ける",
+    "enGuide": "Apr 21 —"
+  },
+  {
+    "simpleJp": "そうだな",
+    "jpGuide1": "！「そうだな」",
+    "jpGuide2": "そうだな",
+    "enGuide": "Apr 21 — Required flag (！)."
+  },
+  {
+    "simpleJp": "強引に食べる",
+    "jpGuide1": "「強引に食べる」",
+    "jpGuide2": "強引に食べる",
+    "enGuide": "Apr 21 —"
+  },
+  {
+    "simpleJp": "やめておく",
+    "jpGuide1": "！「やめておく」＊",
+    "jpGuide2": "やめておく",
+    "enGuide": "Apr 21 — Required flag (！)."
+  },
+  {
+    "simpleJp": "今、帰るところ",
+    "jpGuide1": "「今、帰るところ」",
+    "jpGuide2": "今、帰るところ",
+    "enGuide": "Apr 22 —"
+  },
+  {
+    "simpleJp": "いや、そういうのじゃなくて…",
+    "jpGuide1": "！「いや、そういうのじゃなくて…」",
+    "jpGuide2": "いや、そういうのじゃなくて…",
+    "enGuide": "Apr 22 — Required flag (！)."
+  },
+  {
+    "simpleJp": "もう、やめさせる",
+    "jpGuide1": "！「もう、やめさせる」",
+    "jpGuide2": "もう、やめさせる",
+    "enGuide": "Apr 22 — Required flag (！)."
+  },
+  {
+    "simpleJp": "余計なものなどないよね",
+    "jpGuide1": "「余計なものなどないよね」",
+    "jpGuide2": "余計なものなどないよね",
+    "enGuide": "Apr 23 —"
+  },
+  {
+    "simpleJp": "俺を見つけるリアクションから入れ",
+    "jpGuide1": "「俺を見つけるリアクションから入れ」",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "Apr 23 —"
+  },
+  {
+    "simpleJp": "眠る",
+    "jpGuide1": "「眠る」",
+    "jpGuide2": "眠る",
+    "enGuide": "Apr 23 —"
+  },
+  {
+    "simpleJp": "あいつが演劇部を目指していたことを",
+    "jpGuide1": "！「あいつが演劇部を目指していたことを」",
+    "jpGuide2": "あいつが演劇部を目指していたことを",
+    "enGuide": "Apr 23 — Required flag (！)."
+  },
+  {
+    "simpleJp": "智代と居たいだけなのかもしれない",
+    "jpGuide1": "！「智代と居たいだけなのかもしれない」＊",
+    "jpGuide2": "智代と居たいだけなのかもしれない",
+    "enGuide": "Apr 24 — Required flag (！). Locks in the Tomoyo route."
+  },
+  {
+    "simpleJp": "支度を始める",
+    "jpGuide1": "「支度を始める」",
+    "jpGuide2": "支度を始める",
+    "enGuide": "Apr 25 —"
+  },
+  {
+    "simpleJp": "学食で食べる",
+    "jpGuide1": "「学食で食べる」＊",
+    "jpGuide2": "学食で食べる",
+    "enGuide": "Apr 26 —"
+  },
+  {
+    "simpleJp": "なら、その分、今…",
+    "jpGuide1": "「なら、その分、今…」",
+    "jpGuide2": "なら、その分、今…",
+    "enGuide": "May 2 —"
+  },
+  {
+    "simpleJp": "エッチなこと",
+    "jpGuide1": "「エッチなこと」",
+    "jpGuide2": "エッチなこと",
+    "enGuide": "May 2 —"
+  },
+  {
+    "simpleJp": "シミュレーションしてみる",
+    "jpGuide1": "「シミュレーションしてみる」＊",
+    "jpGuide2": "シミュレーションしてみる",
+    "enGuide": "May 3 —"
+  },
+  {
+    "simpleJp": "シミュレーションしてみる",
+    "jpGuide1": "「シミュレーションしてみる」",
+    "jpGuide2": "シミュレーションしてみる",
+    "enGuide": "May 3 —"
+  },
+  {
+    "simpleJp": "いや…違う",
+    "jpGuide1": "「いや…違う」",
+    "jpGuide2": "いや…違う",
+    "enGuide": "May 3 —"
+  },
+  {
+    "simpleJp": "度の過ぎた妄想をする",
+    "jpGuide1": "「度の過ぎた妄想をする」",
+    "jpGuide2": "度の過ぎた妄想をする",
+    "enGuide": "May 4 —"
+  },
+  {
+    "simpleJp": "このままじゃいけないと思った",
+    "jpGuide1": "！「このままじゃいけないと思った」",
+    "jpGuide2": "このままじゃいけないと思った",
+    "enGuide": "May 5 — Required flag (！). Choosing 「このままでいいと思った」 gives the bad ending 「智代～坂の上からの転落」."
+  },
+  {
+    "simpleJp": "口出しする",
+    "jpGuide1": "「口出しする」＊",
+    "jpGuide2": "口出しする",
+    "enGuide": "May 6 —"
+  },
+  {
+    "simpleJp": "よくない",
+    "jpGuide1": "！「よくない」",
+    "jpGuide2": "よくない",
+    "enGuide": "May 6 — Required flag (！). Choosing 「いい」 gives the same bad ending."
+  },
+  {
+    "simpleJp": "蹴り返す",
+    "jpGuide1": "「蹴り返す」＊1",
+    "jpGuide2": "蹴り返す",
+    "enGuide": "May 11 —"
+  },
+  {
+    "simpleJp": "手伝う",
+    "jpGuide1": "●「手伝う」＊2",
+    "jpGuide2": "手伝う",
+    "enGuide": "May 11 — Light-orb flag (●): needed for the True End. With the Misae route cleared you get 「美佐枝の光」 here. Ending: 智代エピローグ — light orb 「智代の光」."
+  }
+]

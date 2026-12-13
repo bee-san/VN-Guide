@@ -1,0 +1,44 @@
+[
+  {
+    "simpleJp": "セーブ2にロード",
+    "jpGuide1": "＊ここでセーブしておくと杏シナリオと椋シナリオにそれぞれ分岐できます。",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "Load save 2 (made before the hair question on Apr 28 in the Kyou section)."
+  },
+  {
+    "simpleJp": "短い髪が好き",
+    "jpGuide1": "杏「長い髪が好き」 or 椋「短い髪が好き」＊",
+    "jpGuide2": "短い髪が好き",
+    "enGuide": "Apr 28 — Ryou path."
+  },
+  {
+    "simpleJp": "まずかったぞ…",
+    "jpGuide1": "「まずかったぞ…」",
+    "jpGuide2": "まずかったぞ…",
+    "enGuide": "May 1 —"
+  },
+  {
+    "simpleJp": "黙って杏を見ている",
+    "jpGuide1": "（第一ガイドに記載なし）",
+    "jpGuide2": "黙って杏を見ている",
+    "enGuide": "May 3 — Ryou path: do NOT choose 「練習をしてみる」 (that is the Kyou condition). Both Japanese route charts for Ryou choose 「黙って杏を見ている」."
+  },
+  {
+    "simpleJp": "タンザナイト",
+    "jpGuide1": "杏「アメジスト」 or 椋「タンザナイト」",
+    "jpGuide2": "タンザナイト",
+    "enGuide": "May 4 — Ryou path."
+  },
+  {
+    "simpleJp": "恋人",
+    "jpGuide1": "「恋人」",
+    "jpGuide2": "恋人",
+    "enGuide": "May 5 —"
+  },
+  {
+    "simpleJp": "キスをする",
+    "jpGuide1": "！「キスをする」",
+    "jpGuide2": "キスをする",
+    "enGuide": "May 5 — Required flag (！). Ending: 椋エピローグ on May 6 (needed for 100% CG on console versions; no light orb)."
+  }
+]

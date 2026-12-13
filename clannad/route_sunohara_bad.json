@@ -1,0 +1,302 @@
+[
+  {
+    "simpleJp": "やめておく",
+    "jpGuide1": "「やめておく」",
+    "jpGuide2": "やめておく",
+    "enGuide": "Apr 14 —"
+  },
+  {
+    "simpleJp": "ムシする",
+    "jpGuide1": "！「ムシする」",
+    "jpGuide2": "ムシする",
+    "enGuide": "Apr 15 — Required flag (！)."
+  },
+  {
+    "simpleJp": "受ける",
+    "jpGuide1": "「受ける」",
+    "jpGuide2": "受ける",
+    "enGuide": "Apr 15 —"
+  },
+  {
+    "simpleJp": "中庭に下りる",
+    "jpGuide1": "！「中庭に下りる」",
+    "jpGuide2": "中庭に下りる",
+    "enGuide": "Apr 15 — Required flag (！)."
+  },
+  {
+    "simpleJp": "まだ話を続ける",
+    "jpGuide1": "！「まだ話を続ける」",
+    "jpGuide2": "まだ話を続ける",
+    "enGuide": "Apr 15 — Required flag (！)."
+  },
+  {
+    "simpleJp": "成り行きを見守る",
+    "jpGuide1": "！「成り行きを見守る」",
+    "jpGuide2": "成り行きを見守る",
+    "enGuide": "Apr 15 — Required flag (！)."
+  },
+  {
+    "simpleJp": "興味がある",
+    "jpGuide1": "！「興味がある」",
+    "jpGuide2": "興味がある",
+    "enGuide": "Apr 15 — Required flag (！)."
+  },
+  {
+    "simpleJp": "気になる",
+    "jpGuide1": "！「気になる」",
+    "jpGuide2": "気になる",
+    "enGuide": "Apr 15 — Required flag (！)."
+  },
+  {
+    "simpleJp": "放っておく",
+    "jpGuide1": "！「放っておく」",
+    "jpGuide2": "放っておく",
+    "enGuide": "Apr 15 — Required flag (！)."
+  },
+  {
+    "simpleJp": "行く",
+    "jpGuide1": "！「行く」",
+    "jpGuide2": "行く",
+    "enGuide": "Apr 16 — Required flag (！)."
+  },
+  {
+    "simpleJp": "サボる",
+    "jpGuide1": "！「サボる」",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "Apr 16 — Required flag (！)."
+  },
+  {
+    "simpleJp": "断る",
+    "jpGuide1": "「断る」",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "Apr 16 —"
+  },
+  {
+    "simpleJp": "走って買いにいく",
+    "jpGuide1": "！「走って買いに行く」",
+    "jpGuide2": "走って買いにいく",
+    "enGuide": "Apr 16 — Required flag (！). (The guide spells this 「走って買いに行く」 here; every other chart and the second guide print 「走って買いにいく」.)"
+  },
+  {
+    "simpleJp": "手伝う",
+    "jpGuide1": "！「手伝う」",
+    "jpGuide2": "手伝う",
+    "enGuide": "Apr 16 — Required flag (！)."
+  },
+  {
+    "simpleJp": "そんなわけにはいかない",
+    "jpGuide1": "「そんなわけにはいかない」",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "Apr 16 —"
+  },
+  {
+    "simpleJp": "見に行く",
+    "jpGuide1": "「見に行く」",
+    "jpGuide2": "見に行く",
+    "enGuide": "Apr 17 —"
+  },
+  {
+    "simpleJp": "ついていく",
+    "jpGuide1": "「ついていく」",
+    "jpGuide2": "ついていく",
+    "enGuide": "Apr 17 —"
+  },
+  {
+    "simpleJp": "ついていく",
+    "jpGuide1": "！「ついていく」",
+    "jpGuide2": "ついていく",
+    "enGuide": "Apr 17 — Required flag (！)."
+  },
+  {
+    "simpleJp": "サボる",
+    "jpGuide1": "！「サボる」",
+    "jpGuide2": "サボる",
+    "enGuide": "Apr 17 — Required flag (！)."
+  },
+  {
+    "simpleJp": "ついていく",
+    "jpGuide1": "！「ついていく」",
+    "jpGuide2": "ついていく",
+    "enGuide": "Apr 17 — Required flag (！)."
+  },
+  {
+    "simpleJp": "どうでもいいので放っておく",
+    "jpGuide1": "「どうでもいいので放っておく」",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "Apr 17 —"
+  },
+  {
+    "simpleJp": "イラスト",
+    "jpGuide1": "「イラスト」",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "Apr 17 —"
+  },
+  {
+    "simpleJp": "探しに出る",
+    "jpGuide1": "！「探しに出る」",
+    "jpGuide2": "探しに出る",
+    "enGuide": "Apr 17 — Required flag (！)."
+  },
+  {
+    "simpleJp": "隣の教室を覗いてみる",
+    "jpGuide1": "！「隣の教室を覗いてみる」",
+    "jpGuide2": "隣の教室を覗いてみる",
+    "enGuide": "Apr 17 — Required flag (！)."
+  },
+  {
+    "simpleJp": "立ち去る",
+    "jpGuide1": "！「立ち去る」",
+    "jpGuide2": "立ち去る",
+    "enGuide": "Apr 17 — Required flag (！)."
+  },
+  {
+    "simpleJp": "引き受ける",
+    "jpGuide1": "！「引き受ける」",
+    "jpGuide2": "引き受ける",
+    "enGuide": "Apr 18 — Required flag (！)."
+  },
+  {
+    "simpleJp": "よける",
+    "jpGuide1": "「よける」",
+    "jpGuide2": "よける",
+    "enGuide": "Apr 18 —"
+  },
+  {
+    "simpleJp": "春原を占わせる",
+    "jpGuide1": "「春原を占わせる」",
+    "jpGuide2": "春原を占わせる",
+    "enGuide": "Apr 18 —"
+  },
+  {
+    "simpleJp": "図書室",
+    "jpGuide1": "！「図書室」",
+    "jpGuide2": "図書室",
+    "enGuide": "Apr 18 — Required flag (！)."
+  },
+  {
+    "simpleJp": "隠れて様子を伺う",
+    "jpGuide1": "「隠れて様子を伺う」",
+    "jpGuide2": "隠れて様子を伺う",
+    "enGuide": "Apr 18 —"
+  },
+  {
+    "simpleJp": "図書室に入る",
+    "jpGuide1": "！「図書室に入る」",
+    "jpGuide2": "図書室に入る",
+    "enGuide": "Apr 18 — Required flag (！)."
+  },
+  {
+    "simpleJp": "名前を呼ぶ",
+    "jpGuide1": "「名前を呼ぶ」",
+    "jpGuide2": "名前を呼ぶ",
+    "enGuide": "Apr 18 —"
+  },
+  {
+    "simpleJp": "放っておけない",
+    "jpGuide1": "！「放っておけない」",
+    "jpGuide2": "放っておけない",
+    "enGuide": "Apr 18 — Required flag (！)."
+  },
+  {
+    "simpleJp": "これからはことみと食べる",
+    "jpGuide1": "！「これからはことみと食べる」",
+    "jpGuide2": "これからはことみと食べる",
+    "enGuide": "Apr 18 — Required flag (！)."
+  },
+  {
+    "simpleJp": "助ける",
+    "jpGuide1": "！「助ける」",
+    "jpGuide2": "助ける",
+    "enGuide": "Apr 18 — Required flag (！)."
+  },
+  {
+    "simpleJp": "どんな演劇をやるんですか？",
+    "jpGuide1": "「どんな演劇をやるんですか？」",
+    "jpGuide2": "どんな演劇をやるんですか？",
+    "enGuide": "Apr 18 —"
+  },
+  {
+    "simpleJp": "もう、やめさせる",
+    "jpGuide1": "！「もう、やめさせる」",
+    "jpGuide2": "もう、やめさせる",
+    "enGuide": "Apr 19 — Required flag (！)."
+  },
+  {
+    "simpleJp": "旧校舎へ",
+    "jpGuide1": "！「旧校舎へ」",
+    "jpGuide2": "旧校舎へ",
+    "enGuide": "Apr 19 — Required flag (！)."
+  },
+  {
+    "simpleJp": "資料室へ",
+    "jpGuide1": "！「資料室へ」＊",
+    "jpGuide2": "資料室へ",
+    "enGuide": "Apr 19 — Required flag (！). The PS2 version lacks this option (per guide A); the PS4/PS3/Vita guide lists it."
+  },
+  {
+    "simpleJp": "立ち去る",
+    "jpGuide1": "！「立ち去る」",
+    "jpGuide2": "立ち去る",
+    "enGuide": "Apr 19 — Required flag (！)."
+  },
+  {
+    "simpleJp": "ここで別れる",
+    "jpGuide1": "「ここで別れる」",
+    "jpGuide2": "ここで別れる",
+    "enGuide": "Apr 19 —"
+  },
+  {
+    "simpleJp": "図書室から立ち去る",
+    "jpGuide1": "！「図書室から立ち去る」",
+    "jpGuide2": "図書室から立ち去る",
+    "enGuide": "Apr 20 — Required flag (！)."
+  },
+  {
+    "simpleJp": "真面目に起きていく",
+    "jpGuide1": "！「真面目に起きていく」",
+    "jpGuide2": "真面目に起きていく",
+    "enGuide": "Apr 21 — Required flag (！)."
+  },
+  {
+    "simpleJp": "声をかける",
+    "jpGuide1": "！「声をかける」",
+    "jpGuide2": "声をかける",
+    "enGuide": "Apr 21 — Required flag (！)."
+  },
+  {
+    "simpleJp": "そうだな",
+    "jpGuide1": "！「そうだな」",
+    "jpGuide2": "そうだな",
+    "enGuide": "Apr 21 — Required flag (！)."
+  },
+  {
+    "simpleJp": "辛抱する",
+    "jpGuide1": "「辛抱する」",
+    "jpGuide2": "辛抱する",
+    "enGuide": "Apr 21 —"
+  },
+  {
+    "simpleJp": "黙秘",
+    "jpGuide1": "「黙秘」",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "Apr 22 —"
+  },
+  {
+    "simpleJp": "迷惑だ",
+    "jpGuide1": "「迷惑だ」＊",
+    "jpGuide2": "迷惑だ",
+    "enGuide": "Apr 22 —"
+  },
+  {
+    "simpleJp": "こんにちは、と言え",
+    "jpGuide1": "「こんにちは、と言え」",
+    "jpGuide2": "こんにちは、と言え",
+    "enGuide": "Apr 23 —"
+  },
+  {
+    "simpleJp": "ああ",
+    "jpGuide1": "！「ああ」",
+    "jpGuide2": "ああ",
+    "enGuide": "Apr 23 — Required flag (！). Ending: 春原陽平バッドエンド — returns to the title without credits (optional, no light orb)."
+  }
+]

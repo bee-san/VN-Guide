@@ -1,0 +1,494 @@
+[
+  {
+    "simpleJp": "上書きで何か吹き込む",
+    "jpGuide1": "「上書きで何か吹き込む」",
+    "jpGuide2": "上書きで何か吹き込む",
+    "enGuide": "Apr 14 — First playthrough: only this menu appears. (From the second playthrough onward a follow-up menu appears: choose 「適当に思いついた言葉を発する」.)"
+  },
+  {
+    "simpleJp": "ムシする",
+    "jpGuide1": "「ムシする」",
+    "jpGuide2": "ムシする",
+    "enGuide": "Apr 15 —"
+  },
+  {
+    "simpleJp": "受ける",
+    "jpGuide1": "「受ける」",
+    "jpGuide2": "受ける",
+    "enGuide": "Apr 15 —"
+  },
+  {
+    "simpleJp": "中庭に下りる",
+    "jpGuide1": "！「中庭に下りる」",
+    "jpGuide2": "中庭に下りる",
+    "enGuide": "Apr 15 — Required flag (！)."
+  },
+  {
+    "simpleJp": "まだ話を続ける",
+    "jpGuide1": "！「まだ話を続ける」",
+    "jpGuide2": "まだ話を続ける",
+    "enGuide": "Apr 15 — Required flag (！)."
+  },
+  {
+    "simpleJp": "成り行きを見守る",
+    "jpGuide1": "「成り行きを見守る」",
+    "jpGuide2": "成り行きを見守る",
+    "enGuide": "Apr 15 —"
+  },
+  {
+    "simpleJp": "興味がある",
+    "jpGuide1": "「興味がある」",
+    "jpGuide2": "興味がある",
+    "enGuide": "Apr 15 —"
+  },
+  {
+    "simpleJp": "気になる",
+    "jpGuide1": "！「気になる」",
+    "jpGuide2": "気になる",
+    "enGuide": "Apr 15 — Required flag (！)."
+  },
+  {
+    "simpleJp": "放っておく",
+    "jpGuide1": "「放っておく」",
+    "jpGuide2": "放っておく",
+    "enGuide": "Apr 15 —"
+  },
+  {
+    "simpleJp": "行く",
+    "jpGuide1": "「行く」",
+    "jpGuide2": "行く",
+    "enGuide": "Apr 16 —"
+  },
+  {
+    "simpleJp": "やめておく",
+    "jpGuide1": "「やめておく」",
+    "jpGuide2": "やめておく",
+    "enGuide": "Apr 16 —"
+  },
+  {
+    "simpleJp": "走って買いにいく",
+    "jpGuide1": "！「走って買いにいく」",
+    "jpGuide2": "走って買いにいく",
+    "enGuide": "Apr 16 — Required flag (！)."
+  },
+  {
+    "simpleJp": "手伝う",
+    "jpGuide1": "！「手伝う」",
+    "jpGuide2": "手伝う",
+    "enGuide": "Apr 16 — Required flag (！)."
+  },
+  {
+    "simpleJp": "そうしたい",
+    "jpGuide1": "「そうしたい」",
+    "jpGuide2": "そうしたい",
+    "enGuide": "Apr 16 —"
+  },
+  {
+    "simpleJp": "教室に残る",
+    "jpGuide1": "「教室に残る」",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "Apr 17 —"
+  },
+  {
+    "simpleJp": "放っておく",
+    "jpGuide1": "「放っておく」",
+    "jpGuide2": "放っておく",
+    "enGuide": "Apr 17 —"
+  },
+  {
+    "simpleJp": "ついていく",
+    "jpGuide1": "「ついていく」",
+    "jpGuide2": "ついていく",
+    "enGuide": "Apr 17 —"
+  },
+  {
+    "simpleJp": "コラボレーション",
+    "jpGuide1": "「コラボレーション」",
+    "jpGuide2": "コラボレーション",
+    "enGuide": "Apr 17 —"
+  },
+  {
+    "simpleJp": "探しに出る",
+    "jpGuide1": "！「探しに出る」",
+    "jpGuide2": "探しに出る",
+    "enGuide": "Apr 17 — Required flag (！)."
+  },
+  {
+    "simpleJp": "隣の教室を覗いてみる",
+    "jpGuide1": "！「隣の教室を覗いてみる」",
+    "jpGuide2": "隣の教室を覗いてみる",
+    "enGuide": "Apr 17 — Required flag (！)."
+  },
+  {
+    "simpleJp": "話しかけてみる",
+    "jpGuide1": "！「話しかけてみる」",
+    "jpGuide2": "話しかけてみる",
+    "enGuide": "Apr 17 — Required flag (！)."
+  },
+  {
+    "simpleJp": "断る",
+    "jpGuide1": "「断る」",
+    "jpGuide2": "断る",
+    "enGuide": "Apr 18 —"
+  },
+  {
+    "simpleJp": "春原を占わせる",
+    "jpGuide1": "「春原を占わせる」",
+    "jpGuide2": "春原を占わせる",
+    "enGuide": "Apr 18 —"
+  },
+  {
+    "simpleJp": "逃がす",
+    "jpGuide1": "「逃がす」",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "Apr 18 —"
+  },
+  {
+    "simpleJp": "空き教室",
+    "jpGuide1": "！「空き教室」",
+    "jpGuide2": "空き教室",
+    "enGuide": "Apr 18 — Required flag (！)."
+  },
+  {
+    "simpleJp": "もう少し見ている",
+    "jpGuide1": "！「もう少し見ている」",
+    "jpGuide2": "もう少し見ている",
+    "enGuide": "Apr 18 — Required flag (！)."
+  },
+  {
+    "simpleJp": "寝にいく",
+    "jpGuide1": "「寝にいく」",
+    "jpGuide2": "寝にいく",
+    "enGuide": "Apr 18 —"
+  },
+  {
+    "simpleJp": "もう少し話をする",
+    "jpGuide1": "「もう少し話をする」",
+    "jpGuide2": "もう少し話をする",
+    "enGuide": "Apr 18 —"
+  },
+  {
+    "simpleJp": "寝ていく",
+    "jpGuide1": "「寝ていく」",
+    "jpGuide2": "寝ていく",
+    "enGuide": "Apr 18 —"
+  },
+  {
+    "simpleJp": "ビラの絵はなんなんですか？",
+    "jpGuide1": "「ビラの絵はなんなんですか？」",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "Apr 18 —"
+  },
+  {
+    "simpleJp": "古河としばらく離れて歩く",
+    "jpGuide1": "「古河としばらく離れて歩く」",
+    "jpGuide2": "古河としばらく離れて歩く",
+    "enGuide": "Apr 18 —"
+  },
+  {
+    "simpleJp": "様子を見に行く",
+    "jpGuide1": "「様子を見に行く」",
+    "jpGuide2": "様子を見に行く",
+    "enGuide": "Apr 19 —"
+  },
+  {
+    "simpleJp": "古河の具合は？",
+    "jpGuide1": "「古河の具合は？」",
+    "jpGuide2": "古河の具合は？",
+    "enGuide": "Apr 20 —"
+  },
+  {
+    "simpleJp": "ついていく",
+    "jpGuide1": "「ついていく」",
+    "jpGuide2": "ついていく",
+    "enGuide": "Apr 20 —"
+  },
+  {
+    "simpleJp": "もう少し様子を見ている",
+    "jpGuide1": "「もう少し様子を見ている」",
+    "jpGuide2": "もう少し様子を見ている",
+    "enGuide": "Apr 20 —"
+  },
+  {
+    "simpleJp": "手伝う",
+    "jpGuide1": "「手伝う」",
+    "jpGuide2": "手伝う",
+    "enGuide": "Apr 20 —"
+  },
+  {
+    "simpleJp": "窓の外を見る",
+    "jpGuide1": "！「窓の外を見る」",
+    "jpGuide2": "窓の外を見る",
+    "enGuide": "Apr 21 — Required flag (！)."
+  },
+  {
+    "simpleJp": "暇だから、鼻からジュースを飲ませてみる",
+    "jpGuide1": "「暇だから、鼻からジュースを飲ませてみる」",
+    "jpGuide2": "暇だから、鼻からジュースを飲ませてみる",
+    "enGuide": "Apr 21 —"
+  },
+  {
+    "simpleJp": "代わりに談判してくる",
+    "jpGuide1": "「代わりに談判してくる」",
+    "jpGuide2": "代わりに談判してくる",
+    "enGuide": "Apr 21 —"
+  },
+  {
+    "simpleJp": "智代に話しかける",
+    "jpGuide1": "「智代に話しかける」",
+    "jpGuide2": "智代に話しかける",
+    "enGuide": "Apr 22 —"
+  },
+  {
+    "simpleJp": "魔法",
+    "jpGuide1": "「魔法」",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "Apr 22 —"
+  },
+  {
+    "simpleJp": "風子に相談してみる",
+    "jpGuide1": "「風子に相談してみる」",
+    "jpGuide2": "風子に相談してみる",
+    "enGuide": "Apr 22 —"
+  },
+  {
+    "simpleJp": "藤林姉妹に相談",
+    "jpGuide1": "「藤林姉妹に相談」",
+    "jpGuide2": "藤林姉妹に相談",
+    "enGuide": "Apr 22 —"
+  },
+  {
+    "simpleJp": "悪戯をする",
+    "jpGuide1": "「悪戯をする」",
+    "jpGuide2": "悪戯をする",
+    "enGuide": "Apr 22 —"
+  },
+  {
+    "simpleJp": "どこかに置いてくるLV1",
+    "jpGuide1": "「どこかに置いてくるLV1」",
+    "jpGuide2": "どこかに置いてくる Lv1",
+    "enGuide": "Apr 22 —"
+  },
+  {
+    "simpleJp": "持って帰る",
+    "jpGuide1": "「持って帰る」",
+    "jpGuide2": "持って帰る",
+    "enGuide": "Apr 22 —"
+  },
+  {
+    "simpleJp": "手伝わない",
+    "jpGuide1": "「手伝わない」",
+    "jpGuide2": "手伝わない",
+    "enGuide": "Apr 22 —"
+  },
+  {
+    "simpleJp": "違う",
+    "jpGuide1": "「違う」",
+    "jpGuide2": "違う",
+    "enGuide": "Apr 23 —"
+  },
+  {
+    "simpleJp": "四六時中も好きと言って",
+    "jpGuide1": "「四六時中も好きと言って」",
+    "jpGuide2": "四六時中も好きと言って",
+    "enGuide": "Apr 23 —"
+  },
+  {
+    "simpleJp": "違う",
+    "jpGuide1": "「違う」",
+    "jpGuide2": "違う",
+    "enGuide": "Apr 23 —"
+  },
+  {
+    "simpleJp": "気分転換",
+    "jpGuide1": "「気分転換」",
+    "jpGuide2": "気分転換",
+    "enGuide": "Apr 23 —"
+  },
+  {
+    "simpleJp": "呼び止める",
+    "jpGuide1": "「呼び止める」",
+    "jpGuide2": "呼び止める",
+    "enGuide": "Apr 23 —"
+  },
+  {
+    "simpleJp": "悪戯をする",
+    "jpGuide1": "「悪戯をする」",
+    "jpGuide2": "悪戯をする",
+    "enGuide": "Apr 23 —"
+  },
+  {
+    "simpleJp": "話している相手をすり替えるLV1",
+    "jpGuide1": "「話している相手をすり替えるLV1」",
+    "jpGuide2": "話している相手をすり替える Lv1",
+    "enGuide": "Apr 23 —"
+  },
+  {
+    "simpleJp": "代わりに出る",
+    "jpGuide1": "「代わりに出る」",
+    "jpGuide2": "代わりに出る",
+    "enGuide": "Apr 23 —"
+  },
+  {
+    "simpleJp": "呼びとめる",
+    "jpGuide1": "！「呼びとめる」",
+    "jpGuide2": "呼びとめる",
+    "enGuide": "Apr 24 — Required flag (！)."
+  },
+  {
+    "simpleJp": "悪戯をする",
+    "jpGuide1": "「悪戯をする」",
+    "jpGuide2": "悪戯をする",
+    "enGuide": "Apr 24 —"
+  },
+  {
+    "simpleJp": "話している相手をすり替えるLV2",
+    "jpGuide1": "「話している相手をすり替えるLV2」",
+    "jpGuide2": "話している相手をすり替える Lv2",
+    "enGuide": "Apr 24 —"
+  },
+  {
+    "simpleJp": "そのままでいる",
+    "jpGuide1": "♥「そのままでいる」＊",
+    "jpGuide2": "そのままでいる ※風子 Trueへ",
+    "enGuide": "Apr 24 — ♥ condition. Fuuko True End condition. (Choosing 「抱きしめる」 here leads instead toward the Nagisa/Koumura routes and the Fuuko Good End.)"
+  },
+  {
+    "simpleJp": "呼びとめる",
+    "jpGuide1": "！「呼びとめる」",
+    "jpGuide2": "呼びとめる",
+    "enGuide": "Apr 25 — Required flag (！)."
+  },
+  {
+    "simpleJp": "鼻からジュースを飲ませるLV2",
+    "jpGuide1": "「鼻からジュースを飲ませるLV2」",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "Apr 25 —"
+  },
+  {
+    "simpleJp": "訊いてみる",
+    "jpGuide1": "！「訊いてみる」＊",
+    "jpGuide2": "訊いてみる",
+    "enGuide": "Apr 26 — Required flag (！). Locks in the Fuuko route."
+  },
+  {
+    "simpleJp": "置いていく",
+    "jpGuide1": "「置いていく」",
+    "jpGuide2": "置いていく",
+    "enGuide": "Apr 26 —"
+  },
+  {
+    "simpleJp": "手伝うことにした",
+    "jpGuide1": "！「手伝うことにした」",
+    "jpGuide2": "手伝うことにした",
+    "enGuide": "Apr 26 — Required flag (！). Choosing 「退散することにした」 here gives the bad ending 「刹那の風」."
+  },
+  {
+    "simpleJp": "どこかに置いてくるLV2",
+    "jpGuide1": "「どこかに置いてくるLV2」",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "Apr 26 —"
+  },
+  {
+    "simpleJp": "正直にそのことを告げる",
+    "jpGuide1": "「正直にそのことを告げる」",
+    "jpGuide2": "正直にそのことを告げる",
+    "enGuide": "Apr 27 —"
+  },
+  {
+    "simpleJp": "おもむろに鼻をつまむ",
+    "jpGuide1": "「おもむろに鼻をつまむ」",
+    "jpGuide2": "おもむろに鼻をつまむ",
+    "enGuide": "Apr 27 —"
+  },
+  {
+    "simpleJp": "そうだな…",
+    "jpGuide1": "「そうだな…」",
+    "jpGuide2": "そうだな…",
+    "enGuide": "Apr 27 —"
+  },
+  {
+    "simpleJp": "長寿箸",
+    "jpGuide1": "「長寿箸」",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "Apr 28 —"
+  },
+  {
+    "simpleJp": "話し合いに参加させる",
+    "jpGuide1": "「話し合いに参加させる」",
+    "jpGuide2": "話し合いに参加させる",
+    "enGuide": "Apr 28 —"
+  },
+  {
+    "simpleJp": "悪戯をする",
+    "jpGuide1": "「悪戯をする」",
+    "jpGuide2": "悪戯をする",
+    "enGuide": "Apr 28 —"
+  },
+  {
+    "simpleJp": "どこかに置いてくるMaster",
+    "jpGuide1": "「どこかに置いてくるMaster」",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "Apr 28 —"
+  },
+  {
+    "simpleJp": "抱いている彫刻をすり替えるLV1",
+    "jpGuide1": "「抱いている彫刻をすり替えるLV1」",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "Apr 28 —"
+  },
+  {
+    "simpleJp": "渚についていく",
+    "jpGuide1": "「渚についていく」",
+    "jpGuide2": "渚についていく",
+    "enGuide": "Apr 29 —"
+  },
+  {
+    "simpleJp": "悪戯をする",
+    "jpGuide1": "「悪戯をする」",
+    "jpGuide2": "悪戯をする",
+    "enGuide": "Apr 29 —"
+  },
+  {
+    "simpleJp": "抱いている彫刻をすり替えるLV2",
+    "jpGuide1": "「抱いている彫刻をすり替えるLV2」",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "Apr 29 —"
+  },
+  {
+    "simpleJp": "新校舎三階の廊下",
+    "jpGuide1": "「新校舎三階の廊下」",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "Apr 30 —"
+  },
+  {
+    "simpleJp": "セーブ1",
+    "jpGuide1": "「鼻を揉む」＊\n＊ここでセーブしておくと便利です。詳細はネタバレのオールクリア後の追加要素で。",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "Apr 30 — Save here (slot 1) before 「鼻を揉む」. The Fuuko Good End section later loads this save."
+  },
+  {
+    "simpleJp": "鼻を揉む",
+    "jpGuide1": "「鼻を揉む」＊",
+    "jpGuide2": "鼻を揉む",
+    "enGuide": "Apr 30 —"
+  },
+  {
+    "simpleJp": "無理を言う",
+    "jpGuide1": "「無理を言う」",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "May 2 —"
+  },
+  {
+    "simpleJp": "代わる",
+    "jpGuide1": "！「代わる」",
+    "jpGuide2": "代わる",
+    "enGuide": "May 11 — Required flag (！). Choosing 「オッサンに任せておく」 gives the bad ending 「思いのカケラ」."
+  },
+  {
+    "simpleJp": "キスしてもいいか？",
+    "jpGuide1": "♥「キスしてもいいか？」＊",
+    "jpGuide2": "キスしてもいいか？",
+    "enGuide": "Fuuko ending chapter — ♥ condition. Fuuko True End. (「このままでいてもいいか？」 gives the Good End: done in the next section.) Ending: 風子エピローグ — 「風子の思い」 is engraved (no light orb; enables the light-use event later)."
+  }
+]
