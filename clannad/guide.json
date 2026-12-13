@@ -315,6 +315,20 @@
       "title": "缶ジュース1本120円 — CLANNAD（PS2版）攻略",
       "language": "ja",
       "notes": "Directly inspected independent Japanese route-by-route chart for the PS2 version by すきまネコ (pages nagisa, kyou, kotomi, huuko, tomoyo, yukine, ryou, misae, mei, koumura, kaltupei, after, kusayakyuu). Different valid prefixes from A; prints bad-end triggers for most routes. Used as additional B corroboration where the PS4 guide does not print a step; its 「・・・」 spelling of ellipses is the author's typing."
+    },
+    {
+      "set": "B",
+      "url": "https://www5d.biglobe.ne.jp/~rodemass/game_k/gk_clannad.html",
+      "title": "ゲーム攻略メモ～CLANNAD－クラナド－～",
+      "language": "ja",
+      "notes": "Directly inspected (by the accuracy reviewer, 2026-12-13) independent Japanese choice chart for every route. Used for literal corroboration only: Fuuko 「キスしていいか？」, 「素直に校門へ向かう」, 「明後日まで待って、一緒にいく」, 「………。」."
+    },
+    {
+      "set": "B",
+      "url": "https://clannad-lab.seesaa.net/article/66497445.html",
+      "title": "CLANNAD -クラナド- 攻略LAB — 伊吹 風子ルート (and the site's other route articles)",
+      "language": "ja",
+      "notes": "Directly inspected (by the accuracy reviewer, 2026-12-13) independent Japanese route charts. Used for literal corroboration only: Fuuko 「キスしていいか？」 and 「…Lv１」/「…Lv２」 spellings; it also advises saving before Fuuko's final choice."
     }
   ],
   "guide_target": {

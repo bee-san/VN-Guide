@@ -324,10 +324,10 @@
     "enGuide": "Apr 23 —"
   },
   {
-    "simpleJp": "話している相手をすり替えるLV1",
+    "simpleJp": "話している相手をすり替えるLv1",
     "jpGuide1": "「話している相手をすり替えるLV1」",
     "jpGuide2": "話している相手をすり替える Lv1",
-    "enGuide": "Apr 23 —"
+    "enGuide": "Apr 23 — (Guide A writes 「LV」; the other guides print 「Lv」.)"
   },
   {
     "simpleJp": "代わりに出る",
@@ -348,10 +348,10 @@
     "enGuide": "Apr 24 —"
   },
   {
-    "simpleJp": "話している相手をすり替えるLV2",
+    "simpleJp": "話している相手をすり替えるLv2",
     "jpGuide1": "「話している相手をすり替えるLV2」",
     "jpGuide2": "話している相手をすり替える Lv2",
-    "enGuide": "Apr 24 —"
+    "enGuide": "Apr 24 — (Guide A writes 「LV」; the other guides print 「Lv」.)"
   },
   {
     "simpleJp": "抱きしめる",
@@ -370,6 +370,334 @@
     "jpGuide1": "「探す」",
     "jpGuide2": "探す",
     "enGuide": "Apr 26 —"
+  },
+  {
+    "simpleJp": "セーブ3",
+    "jpGuide1": "「幸村をメンバーに入れる」※１\n＊1 ここでセーブしておくとイベントをいろいろ変えることができます。詳細はネタバレの古河渚 完全制覇！で。",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "Apr 26 — Save here (slot 3) before 「幸村をメンバーに入れる」. Guide A documents a save here and another on Apr 29 before the light-use event; the earlier documented position is used. The two 夢の終幕 bad-end detours below load it."
+  },
+  {
+    "simpleJp": "幸村をメンバーに入れる",
+    "jpGuide1": "「幸村をメンバーに入れる」※１",
+    "jpGuide2": "幸村をメンバーに入れる",
+    "enGuide": "Bad-end detour 「夢の終幕」 (1/2): play on from save 3. Apr 26 — Light orbs are kept by the game itself, not the save. Guide A says the Apr 29 light-use event takes one orb when you meet Kouko; whether replaying it from an earlier save takes a second orb is not documented, so check the orb count on the title screen after these detours (you need 7 when After Story starts).",
+    "badEndPath": "夢の終幕"
+  },
+  {
+    "simpleJp": "ああ",
+    "jpGuide1": "「ああ」＊2",
+    "jpGuide2": "ああ",
+    "enGuide": "Apr 26 —"
+  },
+  {
+    "simpleJp": "いい",
+    "jpGuide1": "「いい」",
+    "jpGuide2": "いい",
+    "enGuide": "Apr 27 —"
+  },
+  {
+    "simpleJp": "旧校舎で探す",
+    "jpGuide1": "「旧校舎で探す」",
+    "jpGuide2": "旧校舎で探す",
+    "enGuide": "Apr 28 —"
+  },
+  {
+    "simpleJp": "空き教室を探す",
+    "jpGuide1": "「空き教室を探す」",
+    "jpGuide2": "空き教室を探す",
+    "enGuide": "Apr 28 —"
+  },
+  {
+    "simpleJp": "考え直す",
+    "jpGuide1": "！「考え直す」＊1",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "Apr 28 — Required flag (！)."
+  },
+  {
+    "simpleJp": "旧校舎で探す",
+    "jpGuide1": "「旧校舎で探す」",
+    "jpGuide2": "旧校舎で探す",
+    "enGuide": "Apr 28 —"
+  },
+  {
+    "simpleJp": "資料室を探す",
+    "jpGuide1": "「資料室を探す」",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "Apr 28 —"
+  },
+  {
+    "simpleJp": "頼まない",
+    "jpGuide1": "！「頼まない」＊1",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "Apr 28 — Required flag (！)."
+  },
+  {
+    "simpleJp": "それもやめる",
+    "jpGuide1": "「それもやめる」",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "Apr 28 —"
+  },
+  {
+    "simpleJp": "新校舎で探す",
+    "jpGuide1": "「新校舎で探す」",
+    "jpGuide2": "新校舎で探す",
+    "enGuide": "Apr 28 —"
+  },
+  {
+    "simpleJp": "三階を探す",
+    "jpGuide1": "「三階を探す」",
+    "jpGuide2": "三階を探す",
+    "enGuide": "Apr 28 —"
+  },
+  {
+    "simpleJp": "めんどくさいな…",
+    "jpGuide1": "「めんどくさいな…」",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "Apr 28 —"
+  },
+  {
+    "simpleJp": "別に無理はしなくていいぞ",
+    "jpGuide1": "！「別に無理はしなくていいぞ」＊1",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "Apr 28 — Required flag (！)."
+  },
+  {
+    "simpleJp": "新校舎で探す",
+    "jpGuide1": "「新校舎で探す」＊2",
+    "jpGuide2": "新校舎で探す",
+    "enGuide": "Apr 28 —"
+  },
+  {
+    "simpleJp": "二階を探す",
+    "jpGuide1": "「二階を探す」",
+    "jpGuide2": "二階を探す",
+    "enGuide": "Apr 28 —"
+  },
+  {
+    "simpleJp": "いける",
+    "jpGuide1": "「いける」",
+    "jpGuide2": "いける",
+    "enGuide": "Apr 28 —"
+  },
+  {
+    "simpleJp": "馬鹿のやり収め",
+    "jpGuide1": "「馬鹿のやり収め」",
+    "jpGuide2": "馬鹿のやり収め",
+    "enGuide": "Apr 28 —"
+  },
+  {
+    "simpleJp": "好きにさせる",
+    "jpGuide1": "「好きにさせる」＊3",
+    "jpGuide2": "好きにさせる",
+    "enGuide": "Apr 28 —"
+  },
+  {
+    "simpleJp": "もう一度頼む",
+    "jpGuide1": "「もう一度頼む」",
+    "jpGuide2": "もう一度頼む",
+    "enGuide": "Apr 29 — Light-use event: with the Fuuko route cleared and at least one orb held, an orb is used when you meet Kouko (「風子の思い」が記憶を解き放った！). This is needed for two After Story orbs."
+  },
+  {
+    "simpleJp": "最後は俺に",
+    "jpGuide1": "！「最後は俺に」＊",
+    "jpGuide2": "最後は俺に",
+    "enGuide": "Apr 30 — Required flag (！). Locks in the Nagisa route."
+  },
+  {
+    "simpleJp": "耳元で愛を囁き続ける",
+    "jpGuide1": "「耳元で愛を囁き続ける」",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "May 1 —"
+  },
+  {
+    "simpleJp": "好き",
+    "jpGuide1": "●「好き」",
+    "jpGuide2": "好き",
+    "enGuide": "May 2 — Light-orb flag (●): needed for the True End. Needed for Sanae's light orb in After Story."
+  },
+  {
+    "simpleJp": "唇を奪う",
+    "jpGuide1": "「唇を奪う」",
+    "jpGuide2": "唇を奪う",
+    "enGuide": "May 10 —"
+  },
+  {
+    "simpleJp": "あんたは父親としては失格だ",
+    "jpGuide1": "5月11日「あんたは父親としては失格だ」を選ぶ。",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "May 11 — Bad end 「夢の終幕」 (the drama club performance fails). The PS2 guide marks this menu 「間違えるとバッドエンド。」."
+  },
+  {
+    "simpleJp": "セーブ3にロード",
+    "jpGuide1": "（第一ガイドに記載なし）",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "Bad end reached: load the save and continue with the main path.",
+    "isLoad": true
+  },
+  {
+    "simpleJp": "幸村をメンバーに入れる",
+    "jpGuide1": "「幸村をメンバーに入れる」※１",
+    "jpGuide2": "幸村をメンバーに入れる",
+    "enGuide": "Bad-end detour 「夢の終幕」 (2/2): play on from save 3. Apr 26 —",
+    "badEndPath": "夢の終幕"
+  },
+  {
+    "simpleJp": "ああ",
+    "jpGuide1": "「ああ」＊2",
+    "jpGuide2": "ああ",
+    "enGuide": "Apr 26 —"
+  },
+  {
+    "simpleJp": "いい",
+    "jpGuide1": "「いい」",
+    "jpGuide2": "いい",
+    "enGuide": "Apr 27 —"
+  },
+  {
+    "simpleJp": "旧校舎で探す",
+    "jpGuide1": "「旧校舎で探す」",
+    "jpGuide2": "旧校舎で探す",
+    "enGuide": "Apr 28 —"
+  },
+  {
+    "simpleJp": "空き教室を探す",
+    "jpGuide1": "「空き教室を探す」",
+    "jpGuide2": "空き教室を探す",
+    "enGuide": "Apr 28 —"
+  },
+  {
+    "simpleJp": "考え直す",
+    "jpGuide1": "！「考え直す」＊1",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "Apr 28 — Required flag (！)."
+  },
+  {
+    "simpleJp": "旧校舎で探す",
+    "jpGuide1": "「旧校舎で探す」",
+    "jpGuide2": "旧校舎で探す",
+    "enGuide": "Apr 28 —"
+  },
+  {
+    "simpleJp": "資料室を探す",
+    "jpGuide1": "「資料室を探す」",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "Apr 28 —"
+  },
+  {
+    "simpleJp": "頼まない",
+    "jpGuide1": "！「頼まない」＊1",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "Apr 28 — Required flag (！)."
+  },
+  {
+    "simpleJp": "それもやめる",
+    "jpGuide1": "「それもやめる」",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "Apr 28 —"
+  },
+  {
+    "simpleJp": "新校舎で探す",
+    "jpGuide1": "「新校舎で探す」",
+    "jpGuide2": "新校舎で探す",
+    "enGuide": "Apr 28 —"
+  },
+  {
+    "simpleJp": "三階を探す",
+    "jpGuide1": "「三階を探す」",
+    "jpGuide2": "三階を探す",
+    "enGuide": "Apr 28 —"
+  },
+  {
+    "simpleJp": "めんどくさいな…",
+    "jpGuide1": "「めんどくさいな…」",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "Apr 28 —"
+  },
+  {
+    "simpleJp": "別に無理はしなくていいぞ",
+    "jpGuide1": "！「別に無理はしなくていいぞ」＊1",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "Apr 28 — Required flag (！)."
+  },
+  {
+    "simpleJp": "新校舎で探す",
+    "jpGuide1": "「新校舎で探す」＊2",
+    "jpGuide2": "新校舎で探す",
+    "enGuide": "Apr 28 —"
+  },
+  {
+    "simpleJp": "二階を探す",
+    "jpGuide1": "「二階を探す」",
+    "jpGuide2": "二階を探す",
+    "enGuide": "Apr 28 —"
+  },
+  {
+    "simpleJp": "いける",
+    "jpGuide1": "「いける」",
+    "jpGuide2": "いける",
+    "enGuide": "Apr 28 —"
+  },
+  {
+    "simpleJp": "馬鹿のやり収め",
+    "jpGuide1": "「馬鹿のやり収め」",
+    "jpGuide2": "馬鹿のやり収め",
+    "enGuide": "Apr 28 —"
+  },
+  {
+    "simpleJp": "好きにさせる",
+    "jpGuide1": "「好きにさせる」＊3",
+    "jpGuide2": "好きにさせる",
+    "enGuide": "Apr 28 —"
+  },
+  {
+    "simpleJp": "もう一度頼む",
+    "jpGuide1": "「もう一度頼む」",
+    "jpGuide2": "もう一度頼む",
+    "enGuide": "Apr 29 — Light-use event: with the Fuuko route cleared and at least one orb held, an orb is used when you meet Kouko (「風子の思い」が記憶を解き放った！). This is needed for two After Story orbs."
+  },
+  {
+    "simpleJp": "最後は俺に",
+    "jpGuide1": "！「最後は俺に」＊",
+    "jpGuide2": "最後は俺に",
+    "enGuide": "Apr 30 — Required flag (！). Locks in the Nagisa route."
+  },
+  {
+    "simpleJp": "耳元で愛を囁き続ける",
+    "jpGuide1": "「耳元で愛を囁き続ける」",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "May 1 —"
+  },
+  {
+    "simpleJp": "好き",
+    "jpGuide1": "●「好き」",
+    "jpGuide2": "好き",
+    "enGuide": "May 2 — Light-orb flag (●): needed for the True End. Needed for Sanae's light orb in After Story."
+  },
+  {
+    "simpleJp": "唇を奪う",
+    "jpGuide1": "「唇を奪う」",
+    "jpGuide2": "唇を奪う",
+    "enGuide": "May 10 —"
+  },
+  {
+    "simpleJp": "あんたはいい父親だ",
+    "jpGuide1": "！「あんたはいい父親だ」",
+    "jpGuide2": "あんたはいい父親だ",
+    "enGuide": "May 11 — Required flag (！). Choosing 「あんたは父親としては失格だ」 gives the bad ending 「夢の終幕」."
+  },
+  {
+    "simpleJp": "黙って見ている",
+    "jpGuide1": "5月11日「黙って見ている」を選ぶ。",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "May 11 — Bad end 「夢の終幕」. The PS2 guide marks this menu 「間違えるとバッドエンド。」."
+  },
+  {
+    "simpleJp": "セーブ3にロード",
+    "jpGuide1": "（第一ガイドに記載なし）",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "Bad end reached: load the save and continue with the main path.",
+    "isLoad": true
   },
   {
     "simpleJp": "幸村をメンバーに入れる",

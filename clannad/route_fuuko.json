@@ -264,10 +264,10 @@
     "enGuide": "Apr 22 —"
   },
   {
-    "simpleJp": "どこかに置いてくるLV1",
+    "simpleJp": "どこかに置いてくるLv1",
     "jpGuide1": "「どこかに置いてくるLV1」",
     "jpGuide2": "どこかに置いてくる Lv1",
-    "enGuide": "Apr 22 —"
+    "enGuide": "Apr 22 — (Guide A writes 「LV」; the other guides print 「Lv」.)"
   },
   {
     "simpleJp": "持って帰る",
@@ -318,10 +318,10 @@
     "enGuide": "Apr 23 —"
   },
   {
-    "simpleJp": "話している相手をすり替えるLV1",
+    "simpleJp": "話している相手をすり替えるLv1",
     "jpGuide1": "「話している相手をすり替えるLV1」",
     "jpGuide2": "話している相手をすり替える Lv1",
-    "enGuide": "Apr 23 —"
+    "enGuide": "Apr 23 — (Guide A writes 「LV」; the other guides print 「Lv」.)"
   },
   {
     "simpleJp": "代わりに出る",
@@ -342,10 +342,10 @@
     "enGuide": "Apr 24 —"
   },
   {
-    "simpleJp": "話している相手をすり替えるLV2",
+    "simpleJp": "話している相手をすり替えるLv2",
     "jpGuide1": "「話している相手をすり替えるLV2」",
     "jpGuide2": "話している相手をすり替える Lv2",
-    "enGuide": "Apr 24 —"
+    "enGuide": "Apr 24 — (Guide A writes 「LV」; the other guides print 「Lv」.)"
   },
   {
     "simpleJp": "そのままでいる",
@@ -360,10 +360,10 @@
     "enGuide": "Apr 25 — Required flag (！)."
   },
   {
-    "simpleJp": "鼻からジュースを飲ませるLV2",
+    "simpleJp": "鼻からジュースを飲ませるLv2",
     "jpGuide1": "「鼻からジュースを飲ませるLV2」",
     "jpGuide2": "（第二ガイドに記載なし）",
-    "enGuide": "Apr 25 —"
+    "enGuide": "Apr 25 — (Guide A writes 「LV」; the other guides print 「Lv」.)"
   },
   {
     "simpleJp": "訊いてみる",
@@ -384,10 +384,10 @@
     "enGuide": "Apr 26 — Required flag (！). Choosing 「退散することにした」 here gives the bad ending 「刹那の風」."
   },
   {
-    "simpleJp": "どこかに置いてくるLV2",
+    "simpleJp": "どこかに置いてくるLv2",
     "jpGuide1": "「どこかに置いてくるLV2」",
     "jpGuide2": "（第二ガイドに記載なし）",
-    "enGuide": "Apr 26 —"
+    "enGuide": "Apr 26 — (Guide A writes 「LV」; the other guides print 「Lv」.)"
   },
   {
     "simpleJp": "正直にそのことを告げる",
@@ -432,10 +432,10 @@
     "enGuide": "Apr 28 —"
   },
   {
-    "simpleJp": "抱いている彫刻をすり替えるLV1",
+    "simpleJp": "抱いている彫刻をすり替えるLv1",
     "jpGuide1": "「抱いている彫刻をすり替えるLV1」",
     "jpGuide2": "（第二ガイドに記載なし）",
-    "enGuide": "Apr 28 —"
+    "enGuide": "Apr 28 — (Guide A writes 「LV」; the other guides print 「Lv」.)"
   },
   {
     "simpleJp": "渚についていく",
@@ -450,10 +450,10 @@
     "enGuide": "Apr 29 —"
   },
   {
-    "simpleJp": "抱いている彫刻をすり替えるLV2",
+    "simpleJp": "抱いている彫刻をすり替えるLv2",
     "jpGuide1": "「抱いている彫刻をすり替えるLV2」",
     "jpGuide2": "（第二ガイドに記載なし）",
-    "enGuide": "Apr 29 —"
+    "enGuide": "Apr 29 — (Guide A writes 「LV」; the other guides print 「Lv」.)"
   },
   {
     "simpleJp": "新校舎三階の廊下",
@@ -466,6 +466,32 @@
     "jpGuide1": "「鼻を揉む」＊\n＊ここでセーブしておくと便利です。詳細はネタバレのオールクリア後の追加要素で。",
     "jpGuide2": "（第二ガイドに記載なし）",
     "enGuide": "Apr 30 — Save here (slot 1) before 「鼻を揉む」. The Fuuko Good End section later loads this save."
+  },
+  {
+    "simpleJp": "鼻を揉む",
+    "jpGuide1": "「鼻を揉む」＊",
+    "jpGuide2": "鼻を揉む",
+    "enGuide": "Bad-end detour 「思いのカケラ」: play on from save 1. Apr 30 —",
+    "badEndPath": "思いのカケラ"
+  },
+  {
+    "simpleJp": "無理を言う",
+    "jpGuide1": "「無理を言う」",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "May 2 —"
+  },
+  {
+    "simpleJp": "オッサンに任せておく",
+    "jpGuide1": "5月11日「オッサンに任せておく」を選んでいる。",
+    "jpGuide2": "「オッサンに任せておく」を選ぶとバッドエンド。",
+    "enGuide": "May 11 — Bad end 「思いのカケラ」 (Nagisa walks off hand in hand with you)."
+  },
+  {
+    "simpleJp": "セーブ1にロード",
+    "jpGuide1": "（第一ガイドに記載なし）",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "Bad end reached: load the save and continue with the main path.",
+    "isLoad": true
   },
   {
     "simpleJp": "鼻を揉む",
@@ -486,9 +512,9 @@
     "enGuide": "May 11 — Required flag (！). Choosing 「オッサンに任せておく」 gives the bad ending 「思いのカケラ」."
   },
   {
-    "simpleJp": "キスしてもいいか？",
+    "simpleJp": "キスしていいか？",
     "jpGuide1": "♥「キスしてもいいか？」＊",
     "jpGuide2": "キスしてもいいか？",
-    "enGuide": "Fuuko ending chapter — ♥ condition. Fuuko True End. (「このままでいてもいいか？」 gives the Good End: done in the next section.) Ending: 風子エピローグ — 「風子の思い」 is engraved (no light orb; enables the light-use event later)."
+    "enGuide": "Fuuko ending chapter — ♥ condition. Fuuko True End. (「このままでいてもいいか？」 gives the Good End: done in the next section.) Ending: 風子エピローグ — 「風子の思い」 is engraved (no light orb; enables the light-use event later). (Guide A and the PS2 guide print 「キスしてもいいか？」; the PS4 guide, ゲーム攻略メモ and CLANNAD 攻略LAB print 「キスしていいか？」, used here.)"
   }
 ]

@@ -48,10 +48,116 @@
     "enGuide": "May 16 —"
   },
   {
-    "simpleJp": "セーブ3",
+    "simpleJp": "セーブ4",
     "jpGuide1": "「ダメじゃなくて無理」 or 「仕方がない…」＊\n＊ここでセーブしておくと効率が良い。初回通過時はどちらを選んでもいい（「仕方がない…」を推奨）が、光を11個以上入手している場合「仕方がない…」を選ぶと▼秋生シナリオに分岐。AFTER STORYを続けるには！「ダメじゃなくて無理」が必須になる。",
     "jpGuide2": "（セーブA）",
-    "enGuide": "Save here (slot 3) before the first living-together choice. The Akio section loads this save."
+    "enGuide": "Save here (slot 4) before the first living-together choice. The Akio section loads this save."
+  },
+  {
+    "simpleJp": "ダメじゃなくて無理",
+    "jpGuide1": "「ダメじゃなくて無理」 or 「仕方がない…」＊\n＊ここでセーブしておくと効率が良い。初回通過時はどちらを選んでもいい（「仕方がない…」を推奨）が、光を11個以上入手している場合「仕方がない…」を選ぶと▼秋生シナリオに分岐。AFTER STORYを続けるには！「ダメじゃなくて無理」が必須になる。",
+    "jpGuide2": "ダメじゃなくて無理",
+    "enGuide": "Bad-end detour 「還らざる時の終わりに」 (1/2): play on from save 4. Living-together arc (1) — Required to continue After Story. (「仕方がない…」 leads to the Akio scenario once you hold 11+ light orbs: done in a later section.)",
+    "badEndPath": "還らざる時の終わりに"
+  },
+  {
+    "simpleJp": "好き",
+    "jpGuide1": "「好き」",
+    "jpGuide2": "好き",
+    "enGuide": "Sanae chapter — Sanae chapter (appears if you chose 「好き」 on May 2 in the Nagisa route): light orb 「早苗の光」."
+  },
+  {
+    "simpleJp": "正直に答える",
+    "jpGuide1": "●「正直に答える」",
+    "jpGuide2": "正直に答える",
+    "enGuide": "Living-together arc (2) — Light-orb flag (●): needed for the True End. Appears if you chose 「手伝う」 on Apr 20 in the Nagisa route."
+  },
+  {
+    "simpleJp": "歌う",
+    "jpGuide1": "●「歌う」",
+    "jpGuide2": "歌う",
+    "enGuide": "Living-together arc (2) — Light-orb flag (●): needed for the True End. Appears if you chose 「手伝う」 on Apr 20 in the Nagisa route."
+  },
+  {
+    "simpleJp": "さらに続きを訊く",
+    "jpGuide1": "●「さらに続きを訊く」",
+    "jpGuide2": "さらに続きを訊く",
+    "enGuide": "Yoshino chapter (1) — Light-orb flag (●): needed for the True End. Leads to Yoshino chapter (2): light orb 「芳野の光」."
+  },
+  {
+    "simpleJp": "明後日まで待って、一緒にいく",
+    "jpGuide1": "「明後日まで待って、一緒にいく」",
+    "jpGuide2": "明後日まで待って、一緒にいく",
+    "enGuide": "Yoshino chapter (1) —"
+  },
+  {
+    "simpleJp": "違う",
+    "jpGuide1": "同棲編(3)「違う」を選ぶ。",
+    "jpGuide2": "「違う」を選ぶとバッドエンド。",
+    "enGuide": "Living-together arc (3) — Bad end 「還らざる時の終わりに」 (you leave the town), the only bad end of After Story."
+  },
+  {
+    "simpleJp": "セーブ4にロード",
+    "jpGuide1": "（第一ガイドに記載なし）",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "Bad end reached: load the save and continue with the main path.",
+    "isLoad": true
+  },
+  {
+    "simpleJp": "ダメじゃなくて無理",
+    "jpGuide1": "「ダメじゃなくて無理」 or 「仕方がない…」＊\n＊ここでセーブしておくと効率が良い。初回通過時はどちらを選んでもいい（「仕方がない…」を推奨）が、光を11個以上入手している場合「仕方がない…」を選ぶと▼秋生シナリオに分岐。AFTER STORYを続けるには！「ダメじゃなくて無理」が必須になる。",
+    "jpGuide2": "ダメじゃなくて無理",
+    "enGuide": "Bad-end detour 「還らざる時の終わりに」 (2/2): play on from save 4. Living-together arc (1) — Required to continue After Story. (「仕方がない…」 leads to the Akio scenario once you hold 11+ light orbs: done in a later section.)",
+    "badEndPath": "還らざる時の終わりに"
+  },
+  {
+    "simpleJp": "好き",
+    "jpGuide1": "「好き」",
+    "jpGuide2": "好き",
+    "enGuide": "Sanae chapter — Sanae chapter (appears if you chose 「好き」 on May 2 in the Nagisa route): light orb 「早苗の光」."
+  },
+  {
+    "simpleJp": "正直に答える",
+    "jpGuide1": "●「正直に答える」",
+    "jpGuide2": "正直に答える",
+    "enGuide": "Living-together arc (2) — Light-orb flag (●): needed for the True End. Appears if you chose 「手伝う」 on Apr 20 in the Nagisa route."
+  },
+  {
+    "simpleJp": "歌う",
+    "jpGuide1": "●「歌う」",
+    "jpGuide2": "歌う",
+    "enGuide": "Living-together arc (2) — Light-orb flag (●): needed for the True End. Appears if you chose 「手伝う」 on Apr 20 in the Nagisa route."
+  },
+  {
+    "simpleJp": "さらに続きを訊く",
+    "jpGuide1": "●「さらに続きを訊く」",
+    "jpGuide2": "さらに続きを訊く",
+    "enGuide": "Yoshino chapter (1) — Light-orb flag (●): needed for the True End. Leads to Yoshino chapter (2): light orb 「芳野の光」."
+  },
+  {
+    "simpleJp": "明後日まで待って、一緒にいく",
+    "jpGuide1": "「明後日まで待って、一緒にいく」",
+    "jpGuide2": "明後日まで待って、一緒にいく",
+    "enGuide": "Yoshino chapter (1) —"
+  },
+  {
+    "simpleJp": "………。",
+    "jpGuide1": "！「………。」",
+    "jpGuide2": "・・・・・・・・・。",
+    "enGuide": "Living-together arc (3) — Required flag (！). Choosing 「違う」 gives the bad ending 「還らざる時の終わりに」."
+  },
+  {
+    "simpleJp": "殴りつける",
+    "jpGuide1": "同棲編(3)「殴りつける」を選ぶ。",
+    "jpGuide2": "「殴りつける」を選ぶとバッドエンド。",
+    "enGuide": "Living-together arc (3) — Bad end 「還らざる時の終わりに」."
+  },
+  {
+    "simpleJp": "セーブ4にロード",
+    "jpGuide1": "（第一ガイドに記載なし）",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "Bad end reached: load the save and continue with the main path.",
+    "isLoad": true
   },
   {
     "simpleJp": "ダメじゃなくて無理",
@@ -132,10 +238,10 @@
     "enGuide": "Living-together arc (4) —"
   },
   {
-    "simpleJp": "セーブ4",
+    "simpleJp": "セーブ5",
     "jpGuide1": "（第一ガイドに記載なし）",
     "jpGuide2": "（セーブB）",
-    "enGuide": "Save here (slot 4) before 「協力する」. The True End section loads this save. (Guide A suggests saving a little later, when the CG appears in the birth arc; the earlier documented position is used.)"
+    "enGuide": "Save here (slot 5) before 「協力する」. The True End section loads this save. (Guide A suggests saving a little later, when the CG appears in the birth arc; the earlier documented position is used.)"
   },
   {
     "simpleJp": "協力する",

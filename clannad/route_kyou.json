@@ -249,6 +249,100 @@
     "simpleJp": "長い髪が好き",
     "jpGuide1": "杏「長い髪が好き」 or 椋「短い髪が好き」＊",
     "jpGuide2": "長い髪が好き",
+    "enGuide": "Bad-end detour 「別れの予兆」 (1/2): play on from save 2. Apr 28 — Kyou path.",
+    "badEndPath": "別れの予兆"
+  },
+  {
+    "simpleJp": "まずかったぞ…",
+    "jpGuide1": "「まずかったぞ…」",
+    "jpGuide2": "まずかったぞ…",
+    "enGuide": "May 1 —"
+  },
+  {
+    "simpleJp": "練習をしてみる",
+    "jpGuide1": "杏「練習をしてみる」",
+    "jpGuide2": "練習をしてみる",
+    "enGuide": "May 3 — Kyou path."
+  },
+  {
+    "simpleJp": "アメジスト",
+    "jpGuide1": "杏「アメジスト」 or 椋「タンザナイト」",
+    "jpGuide2": "アメジスト",
+    "enGuide": "May 4 — Kyou path."
+  },
+  {
+    "simpleJp": "恋人",
+    "jpGuide1": "「恋人」",
+    "jpGuide2": "恋人",
+    "enGuide": "May 5 —"
+  },
+  {
+    "simpleJp": "キスをしない",
+    "jpGuide1": "杏エピローグ条件（4月28日「長い髪が好き」、5月3日「練習をしてみる」、5月4日「アメジスト」、5月5日「キスをする」、5月6日「飛び出す」）と、椋エピローグ条件（4月28日「短い髪が好き」、5月4日「タンザナイト」、5月5日「キスをする」）のどちらも満たしていない。",
+    "jpGuide2": "「キスをしない」を選ぶとバッドエンド。",
+    "enGuide": "May 5 — Leads to the bad end 「別れの予兆」 on May 13 (guide A: neither the Kyou nor the Ryou conditions are met). If another menu appears before then, any option is fine."
+  },
+  {
+    "simpleJp": "セーブ2にロード",
+    "jpGuide1": "（第一ガイドに記載なし）",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "Bad end reached: load the save and continue with the main path.",
+    "isLoad": true
+  },
+  {
+    "simpleJp": "長い髪が好き",
+    "jpGuide1": "杏「長い髪が好き」 or 椋「短い髪が好き」＊",
+    "jpGuide2": "長い髪が好き",
+    "enGuide": "Bad-end detour 「別れの予兆」 (2/2): play on from save 2. Apr 28 — Kyou path.",
+    "badEndPath": "別れの予兆"
+  },
+  {
+    "simpleJp": "まずかったぞ…",
+    "jpGuide1": "「まずかったぞ…」",
+    "jpGuide2": "まずかったぞ…",
+    "enGuide": "May 1 —"
+  },
+  {
+    "simpleJp": "練習をしてみる",
+    "jpGuide1": "杏「練習をしてみる」",
+    "jpGuide2": "練習をしてみる",
+    "enGuide": "May 3 — Kyou path."
+  },
+  {
+    "simpleJp": "アメジスト",
+    "jpGuide1": "杏「アメジスト」 or 椋「タンザナイト」",
+    "jpGuide2": "アメジスト",
+    "enGuide": "May 4 — Kyou path."
+  },
+  {
+    "simpleJp": "恋人",
+    "jpGuide1": "「恋人」",
+    "jpGuide2": "恋人",
+    "enGuide": "May 5 —"
+  },
+  {
+    "simpleJp": "キスをする",
+    "jpGuide1": "！「キスをする」",
+    "jpGuide2": "キスをする",
+    "enGuide": "May 5 — Required flag (！). Choosing 「キスをしない」 leads to the bad ending 「別れの予兆」 on May 13."
+  },
+  {
+    "simpleJp": "立ち去る",
+    "jpGuide1": "杏エピローグ条件（4月28日「長い髪が好き」、5月3日「練習をしてみる」、5月4日「アメジスト」、5月5日「キスをする」、5月6日「飛び出す」）と、椋エピローグ条件（4月28日「短い髪が好き」、5月4日「タンザナイト」、5月5日「キスをする」）のどちらも満たしていない。",
+    "jpGuide2": "「立ち去る」を選ぶとバッドエンド。",
+    "enGuide": "May 7 — Bad end. Guide A lists 「飛び出す」 among the Kyou-epilogue conditions whose absence leads to 「別れの予兆」; the PS2 guide says 「立ち去る」 is a bad end."
+  },
+  {
+    "simpleJp": "セーブ2にロード",
+    "jpGuide1": "（第一ガイドに記載なし）",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "Bad end reached: load the save and continue with the main path.",
+    "isLoad": true
+  },
+  {
+    "simpleJp": "長い髪が好き",
+    "jpGuide1": "杏「長い髪が好き」 or 椋「短い髪が好き」＊",
+    "jpGuide2": "長い髪が好き",
     "enGuide": "Apr 28 — Kyou path."
   },
   {

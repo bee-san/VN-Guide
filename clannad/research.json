@@ -14,7 +14,7 @@
       "portrait": "https://t.vndb.org/ch/29/27929.jpg",
       "prerequisites": [],
       "is_true_ending": false,
-      "notes": "Start a new game. Guide A (にしなど) recommends Fuuko first: she must be cleared before Nagisa and Koumura for the light-use event. This route follows Nagisa until Apr 24, where 「そのままでいる」 branches to Fuuko. Save 1 is made before 「鼻を揉む」 on Apr 30 (A documents this save point). On the very first playthrough the Apr 14 follow-up menu does not appear, so it is left out here. Ending: 風子エピローグ (no light orb).",
+      "notes": "Start a new game. Guide A (にしなど) recommends Fuuko first: she must be cleared before Nagisa and Koumura for the light-use event. This route follows Nagisa until Apr 24, where 「そのままでいる」 branches to Fuuko. Save 1 is made before 「鼻を揉む」 on Apr 30 (A documents this save point); the bad end 思いのカケラ (May 11 「オッサンに任せておく」) is a save-backed detour from it. On the very first playthrough the Apr 14 follow-up menu does not appear, so it is left out here. Ending: 風子エピローグ (no light orb).",
       "portrait_source": {
         "url": "https://vndb.org/c501",
         "api": "https://api.vndb.org/kana/character",
@@ -88,7 +88,7 @@
       "portrait": "https://t.vndb.org/ch/27/27927.jpg",
       "prerequisites": [],
       "is_true_ending": false,
-      "notes": "New game. Save 2 before the Apr 28 hair question (documented by A); the Ryou section loads it. Light orb 「杏の光」.",
+      "notes": "New game. Save 2 before the Apr 28 hair question (documented by A); the Ryou section loads it. Two save-backed detours from save 2 reach the bad end 別れの予兆 (May 5 「キスをしない」; May 7 「立ち去る」). Light orb 「杏の光」.",
       "portrait_source": {
         "url": "https://vndb.org/c537",
         "api": "https://api.vndb.org/kana/character",
@@ -204,7 +204,7 @@
         "fuuko"
       ],
       "is_true_ending": false,
-      "notes": "New game; clear it last among School Life routes. With Fuuko cleared and at least one orb held, the Apr 29 light-use event uses one orb (needed for the Kouko/Fuuko orbs in After Story). Apr 20 「手伝う」 and May 2 「好き」 are needed for Yoshino's and Sanae's orbs. Ending 渚 (no orb; unlocks After Story once all ten scenarios are cleared).",
+      "notes": "New game; clear it last among School Life routes. With Fuuko cleared and at least one orb held, the Apr 29 light-use event uses one orb (needed for the Kouko/Fuuko orbs in After Story). Apr 20 「手伝う」 and May 2 「好き」 are needed for Yoshino's and Sanae's orbs. Save 3 before 「幸村をメンバーに入れる」 on Apr 26 (A documents saves here and on Apr 29; the earlier position is used), with two save-backed detours to the bad end 夢の終幕 (May 11 「あんたは父親としては失格だ」 / 「黙って見ている」). Ending 渚 (no orb; unlocks After Story once all ten scenarios are cleared).",
       "portrait_source": {
         "url": "https://vndb.org/c478",
         "api": "https://api.vndb.org/kana/character",
@@ -229,7 +229,7 @@
         "nagisa"
       ],
       "is_true_ending": false,
-      "notes": "Start AFTER STORY from the title menu (needs all ten scenarios cleared and 8 orbs collected, or 7 after the light-use event). Early choices follow A's True End chart (the same flavour choices the PS4/PS3/Vita guide uses on its first run); the scenario chapters follow A's main chart. Save 3 before 「ダメじゃなくて無理」 (A and B), save 4 before 「協力する」 (B's セーブB; A documents a slightly later save in the birth arc). Orbs: 早苗, 芳野, 直幸, 公子, 風子. Ends in the illusionary world and returns to the title (not a bad end).",
+      "notes": "Start AFTER STORY from the title menu (needs all ten scenarios cleared and 8 orbs collected, or 7 after the light-use event). Early choices follow A's True End chart (the same flavour choices the PS4/PS3/Vita guide uses on its first run); the scenario chapters follow A's main chart. Save 4 before 「ダメじゃなくて無理」 (A and B), with two save-backed detours to the bad end 還らざる時の終わりに (同棲編(3) 「違う」 / 「殴りつける」); save 5 before 「協力する」 (B's セーブB; A documents a slightly later save in the birth arc). Orbs: 早苗, 芳野, 直幸, 公子, 風子. Ends in the illusionary world and returns to the title (not a bad end).",
       "portrait_source": {
         "url": "https://vndb.org/c15867",
         "api": "https://api.vndb.org/kana/character",
@@ -245,7 +245,7 @@
         "after_story"
       ],
       "is_true_ending": false,
-      "notes": "Load save 3 with 11+ orbs and choose 「仕方がない…」. Light orb 「秋生の光」 (13 in total). Ordinary cross-section load.",
+      "notes": "Load save 4 with 11+ orbs and choose 「仕方がない…」. Light orb 「秋生の光」 (13 in total). Ordinary cross-section load.",
       "portrait_source": {
         "url": "https://vndb.org/c15864",
         "api": "https://api.vndb.org/kana/character",
@@ -261,7 +261,7 @@
         "akio"
       ],
       "is_true_ending": true,
-      "notes": "Load save 4 with all 13 orbs and choose 「協力する」: the birth arc leads straight to 渚エピローグ and the epilogue on the first pass (the 「呼ぶ」 menu only appears on later replays, so it is not listed).",
+      "notes": "Load save 5 with all 13 orbs and choose 「協力する」: the birth arc leads straight to 渚エピローグ and the epilogue on the first pass (the 「呼ぶ」 menu only appears on later replays, so it is not listed).",
       "portrait_source": {
         "url": "https://vndb.org/c478",
         "api": "https://api.vndb.org/kana/character",
@@ -499,6 +499,20 @@
       "title": "缶ジュース1本120円 — CLANNAD（PS2版）攻略",
       "language": "ja",
       "notes": "Directly inspected independent Japanese route-by-route chart for the PS2 version by すきまネコ (pages nagisa, kyou, kotomi, huuko, tomoyo, yukine, ryou, misae, mei, koumura, kaltupei, after, kusayakyuu). Different valid prefixes from A; prints bad-end triggers for most routes. Used as additional B corroboration where the PS4 guide does not print a step; its 「・・・」 spelling of ellipses is the author's typing."
+    },
+    {
+      "set": "B",
+      "url": "https://www5d.biglobe.ne.jp/~rodemass/game_k/gk_clannad.html",
+      "title": "ゲーム攻略メモ～CLANNAD－クラナド－～",
+      "language": "ja",
+      "notes": "Directly inspected (by the accuracy reviewer, 2026-12-13) independent Japanese choice chart for every route. Used for literal corroboration only: Fuuko 「キスしていいか？」, 「素直に校門へ向かう」, 「明後日まで待って、一緒にいく」, 「………。」."
+    },
+    {
+      "set": "B",
+      "url": "https://clannad-lab.seesaa.net/article/66497445.html",
+      "title": "CLANNAD -クラナド- 攻略LAB — 伊吹 風子ルート (and the site's other route articles)",
+      "language": "ja",
+      "notes": "Directly inspected (by the accuracy reviewer, 2026-12-13) independent Japanese route charts. Used for literal corroboration only: Fuuko 「キスしていいか？」 and 「…Lv１」/「…Lv２」 spellings; it also advises saving before Fuuko's final choice."
     }
   ],
   "source_search": {
@@ -538,12 +552,12 @@
           "assessment": "Accepted as additional independent B corroboration (PS2 version)."
         },
         {
-          "url": "https://clannad-lab.seesaa.net/article/66674272.html",
-          "assessment": "Found by search; not inspected further because two independent complete Japanese guides were already in hand. Not counted."
+          "url": "https://clannad-lab.seesaa.net/article/66497445.html",
+          "assessment": "Inspected during accuracy review; independent route charts. Added as literal corroboration (Fuuko final choice, Lv spelling)."
         },
         {
           "url": "https://www5d.biglobe.ne.jp/~rodemass/game_k/gk_clannad.html",
-          "assessment": "Found by search; not inspected further for the same reason. Not counted."
+          "assessment": "Inspected during accuracy review; independent route charts. Added as literal corroboration (Fuuko final choice and other spellings)."
         }
       ]
     },
@@ -591,7 +605,7 @@
     ],
     "rationale": "Portrait package front of the exact Switch package release, returned directly by the VNDB release API."
   },
-  "disagreements": "Tier dual_verified: every section's executable sequence is guide A (にしなど); guide B (同じ穴の貉, PS4/PS3/Vita) independently lists each route's locking choices, endings and orb conditions, with 120en (PS2) as further corroboration. B often takes other flavour options at the same menus, so where B prints a different option jpGuide2 holds the B literal only when B prints the same option (same route and date, or the same date in another route's chart: see step_source_alignment), and otherwise the exact placeholder （第二ガイドに記載なし）. A few required (！) steps are printed by A only (for example Nagisa Apr 28 「考え直す」/「頼まない」/「別に無理はしなくていいぞ」, Kappei and Yukine Apr 24 「逃げる」, Kotomi May 4 「…もうこのままでいい」): B reaches the same route through a different valid prefix (Kotomi: both B guides take 「このままでもいいか…」 at what is apparently an earlier menu of the same day) and agrees on the route's locking choice and ending. No English walkthrough could be inspected (StrategyWiki refused every request), so English is absent after search.\n\nLiteral reconciliation for simpleJp (A's quotations stay verbatim in jpGuide1): A writes a quote inside a choice with 『』 because it wraps every choice in 「」; simpleJp uses 「」 as both B guides print it (「あきらめるな」と言う, 常に語尾に「それと便座カバー」と付けろ). A's Sunohara bad-end chart alone spells 「走って買いに行く」; every other A chart and B print 「走って買いにいく」, used in simpleJp. A prints 「LV1」/「LV2」 where B prints 「 Lv1」; A's spelling is kept. A prints 「マジ？　いいのか？」 with a full-width space, as 120en does; the PS4 guide omits the space. Fuuko's final choice is 「キスしてもいいか？」 in A and 120en and 「キスしていいか？」 in the PS4 guide; A and 120en are followed. The Apr 23 option from Sunohara's phone gag is drawn at random each playthrough (120en: 「この選択肢は毎回変わります」), so its wording can differ on screen.\n\nPlatform text: A marks some After Story options as having effects only on PC and one option (「見たいと言う」) as appearing only on PC. To stay safe on the Switch target, After Story's May 5–May 16 choices and 同棲編(3)/(4) follow A's True End chart (「自分を落ち着かせる」 … 「協力する」), which matches the PS4 guide's first run, while the scenario chapters (早苗 「好き」, 同棲編(2), 芳野(1), 汐 「見に行く」) follow A's main chart; all of these menus are flavour except those marked ！/●, so the mix is executable. A notes PS2/PSP show 「エプロンだけの日」 for PC 「裸エプロンの日」; that menu is not used here.\n\nSaves: save 1 (Fuuko, before 「鼻を揉む」) and save 2 (Kyou, before the Apr 28 hair question) are A-only documented save points; save 3 (before 「ダメじゃなくて無理」) is documented by both (A: ここでセーブ; B: セーブA); save 4 is B's セーブB before 「協力する」, earlier than A's suggested save when the birth-arc CG appears (earlier documented position used). The four later sections that start from these saves (Fuuko Good End, Ryou, Akio, True End) begin with ordinary cross-section loads, not isLoad returns.\n\nNon-main endings: the Fuuko Good End, the Ryou epilogue and the Sunohara Youhei bad end are full sections because A documents them with charts or save points. A's bad-end page and 120en list many other bad endings, each reached by taking the wrong option at a step of the main path (for example Nagisa May 11 「あんたは父親としては失格だ」 → 夢の終幕, Kyou Apr 25 「どこかで時間をつぶす」 → タイムオーバー, Kotomi Apr 30 「様子を見る」, Tomoyo May 5 「このままでいいと思った」, Yukine 「起こす」, Misae Apr 21 missing answers → 届かぬ願い, Kappei 「まぁ…しょうがないな…」, After Story 同棲編(3) 「違う」/「殴りつける」 → 還らざる時の終わりに, the baseball losses). Neither guide documents a save before these branches, and the standards forbid inventing saves; a replay-from-the-start detour for each would repeat 30–80 choices. They are therefore named in the enGuide text of the step where the wrong option appears instead of being emitted as badEndPath detours. This is a known scope limit for the reviewers to rule on; the gamebook GAME OVERs and the generic 終わる世界 ending are likewise not detoured.\n\nConditional menus: on the very first playthrough the Apr 14 follow-up 「適当に思いついた言葉を発する」 does not appear (A: 初回通過時は選択肢が出現しない), so the first section omits it and every later section includes it. On the first 13-orb pass the birth arc goes straight to 渚エピローグ without the 「呼ぶ」 menu (A, 120en), so the True End section ends at 「協力する」. Koumura with Koumura as the 3on3 member has no Apr 30 choice (A). Kotomi's chart takes seven ♥ choices, so the extra 「今は黙っておく」 menu does not appear. In the optional Sunohara bad-end chart, A lists 「資料室へ」 on Apr 19, which A says the PS2 version lacks; the PS4 guide lists it.\n\nOrb plan (A 光の入手): Fuuko first with no orb, then Koumura (no light-use because no orb is held yet), Misae before Tomoyo (Misae's orb is taken in Tomoyo), Kyou, Kotomi, Kappei, Yukine, Sunohara (8 orbs with Koumura and Tomoyo/Misae), Nagisa last (the Apr 29 light-use event spends one: 7), After Story +5 (早苗, 芳野, 直幸, 公子, 風子 = 12), Akio needs 11 and gives the 13th, the True End needs 13.",
+  "disagreements": "Tier dual_verified: every section's executable sequence is guide A (にしなど); guide B (同じ穴の貉, PS4/PS3/Vita) independently lists each route's locking choices, endings and orb conditions, with 120en (PS2) as further corroboration. B often takes other flavour options at the same menus, so where B prints a different option jpGuide2 holds the B literal only when B prints the same option (same route and date, or the same date in another route's chart: see step_source_alignment), and otherwise the exact placeholder （第二ガイドに記載なし）. A few required (！) steps are printed by A only (for example Nagisa Apr 28 「考え直す」/「頼まない」/「別に無理はしなくていいぞ」, Kappei and Yukine Apr 24 「逃げる」, Kotomi May 4 「…もうこのままでいい」): B reaches the same route through a different valid prefix (Kotomi: both B guides take 「このままでもいいか…」 at what is apparently an earlier menu of the same day) and agrees on the route's locking choice and ending. No English walkthrough could be inspected (StrategyWiki refused every request), so English is absent after search.\n\nLiteral reconciliation for simpleJp (A's quotations stay verbatim in jpGuide1): A writes a quote inside a choice with 『』 because it wraps every choice in 「」; simpleJp uses 「」 as both B guides print it (「あきらめるな」と言う, 常に語尾に「それと便座カバー」と付けろ). A's Sunohara bad-end chart alone spells 「走って買いに行く」; every other A chart and B print 「走って買いにいく」, used in simpleJp. A prints 「LV1」/「LV2」; the PS4 guide, 120en-era charts and CLANNAD 攻略LAB print 「Lv1」/「Lv２」, so simpleJp uses Lv (fuuko steps for どこかに置いてくる, 話している相手をすり替える, 鼻からジュースを飲ませる, 抱いている彫刻をすり替える; nagisa 話している相手をすり替える); 「どこかに置いてくるMaster」 is printed by A only and kept. Fuuko's final True End choice is 「キスしていいか？」 as printed by the PS4 guide (the Switch's port family), ゲーム攻略メモ and CLANNAD 攻略LAB; A and the PS2 guide print 「キスしてもいいか？」. The Good End option stays 「このままでいてもいいか？」 (A, PS2 guide, ゲーム攻略メモ, 攻略LAB; only the PS4 guide prints 「このままでいていいか？」). Kept after checking: 「素直に校門へ向かう」 (A, 120en, ゲーム攻略メモ; PS4 guide and 攻略LAB print 「に」), 「明後日まで待って、一緒にいく」 (A, 120en, ゲーム攻略メモ; PS4 guide 「行く」), 「………。」 (A, ゲーム攻略メモ; 120en 「・・・・・・・・・。」 is the same length; PS4 guide 「……。」). A prints 「マジ？　いいのか？」 with a full-width space, as 120en does; the PS4 guide omits the space. The Apr 23 option from Sunohara's phone gag is drawn at random each playthrough (120en: 「この選択肢は毎回変わります」), so its wording can differ on screen.\n\nPlatform text: A marks some After Story options as having effects only on PC and one option (「見たいと言う」) as appearing only on PC. To stay safe on the Switch target, After Story's May 5–May 16 choices and 同棲編(3)/(4) follow A's True End chart (「自分を落ち着かせる」 … 「協力する」), which matches the PS4 guide's first run, while the scenario chapters (早苗 「好き」, 同棲編(2), 芳野(1), 汐 「見に行く」) follow A's main chart; all of these menus are flavour except those marked ！/●, so the mix is executable. A notes PS2/PSP show 「エプロンだけの日」 for PC 「裸エプロンの日」; that menu is not used here.\n\nSaves: save 1 (Fuuko, before 「鼻を揉む」) and save 2 (Kyou, before the Apr 28 hair question) are A-only documented save points. Save 3 (Nagisa, before 「幸村をメンバーに入れる」 on Apr 26) is A's ※1 ここでセーブ; A documents a second save on Apr 29 before the light-use event, and the earlier documented position is used. Save 4 (before 「ダメじゃなくて無理」) is documented by both (A: ここでセーブ; B: セーブA); save 5 is B's セーブB before 「協力する」, earlier than A's suggested save when the birth-arc CG appears (earlier documented position used). The four later sections that start from these saves (Fuuko Good End, Ryou, Akio, True End) begin with ordinary cross-section loads, not isLoad returns. Light orbs are system data, not save data; whether replaying the Apr 29 light-use event from save 3 takes a second orb is not documented, and the Nagisa detour step tells the player to check the orb count (7 at the start of After Story).\n\nNon-main endings: the Fuuko Good End, the Ryou epilogue and the Sunohara Youhei bad end are full sections because A documents them with charts or save points. Save-backed badEndPath/isLoad detours (authoring-contracts shape: the detour replays the main steps after the save, takes the wrong option, then loads) are included where a documented save precedes the branch: Fuuko 思いのカケラ (save 1, May 11 「オッサンに任せておく」); Kyou 別れの予兆 twice (save 2, May 5 「キスをしない」 and May 7 「立ち去る」; A's 別れの予兆 conditions list 「キスをする」 and 「飛び出す」 among the Kyou-epilogue conditions, 120en marks both wrong options as bad ends); Nagisa 夢の終幕 twice (save 3, May 11 「あんたは父親としては失格だ」 and 「黙って見ている」); After Story 還らざる時の終わりに twice (save 4, 同棲編(3) 「違う」 and 「殴りつける」). The bad-end steps quote A's bad-end page in jpGuide1 and 120en's note in jpGuide2 where it names the option (Nagisa: 120en only says 間違えるとバッドエンド, so jpGuide2 is the omission placeholder). Bad endings with no documented save before their branch are left out as detours, pending the owner's decision, and named instead in the enGuide of the step where the wrong option appears: Fuuko 刹那の風 (Apr 26 「退散することにした」), Kyou タイムオーバー (Apr 25 「どこかで時間をつぶす」) and オモイオモワレフリフラレ (Apr 26 「だから付き合うのは…」), Kotomi ことみ～図書室の別れ and 閉ざされた扉, Tomoyo 智代～坂の上からの転落, Yukine 兄の面影 and 兄と妹, Misae 届かぬ願い, Kappei すくいきれないもの and 死への道, and the baseball losses. Adding them would need either invented saves (forbidden) or a replay from the start of 30–80 choices each. The gamebook GAME OVERs and the generic 終わる世界 ending are likewise not detoured.\n\nConditional menus: on the very first playthrough the Apr 14 follow-up 「適当に思いついた言葉を発する」 does not appear (A: 初回通過時は選択肢が出現しない), so the first section omits it and every later section includes it. On the first 13-orb pass the birth arc goes straight to 渚エピローグ without the 「呼ぶ」 menu (A, 120en), so the True End section ends at 「協力する」. Koumura with Koumura as the 3on3 member has no Apr 30 choice (A). Kotomi's chart takes seven ♥ choices, so the extra 「今は黙っておく」 menu does not appear. In the optional Sunohara bad-end chart, A lists 「資料室へ」 on Apr 19, which A says the PS2 version lacks; the PS4 guide lists it.\n\nOrb plan (A 光の入手): Fuuko first with no orb, then Koumura (no light-use because no orb is held yet), Misae before Tomoyo (Misae's orb is taken in Tomoyo), Kyou, Kotomi, Kappei, Yukine, Sunohara (8 orbs with Koumura and Tomoyo/Misae), Nagisa last (the Apr 29 light-use event spends one: 7), After Story +5 (早苗, 芳野, 直幸, 公子, 風子 = 12), Akio needs 11 and gives the 13th, the True End needs 13.",
   "generated_at": "2026-12-13T09:00:00+00:00",
   "step_source_alignment": {
     "fuuko": [
@@ -998,13 +1012,19 @@
         "coverage": "same route"
       },
       {
-        "step": 80,
+        "step": 82,
         "source": "mujina",
         "page": "fuuko",
         "coverage": "same route"
       },
       {
-        "step": 81,
+        "step": 84,
+        "source": "mujina",
+        "page": "fuuko",
+        "coverage": "same route"
+      },
+      {
+        "step": 85,
         "source": "en120",
         "page": "huuko",
         "coverage": "same route"
@@ -2232,13 +2252,79 @@
         "coverage": "same dated menu; alternate route prefix"
       },
       {
-        "step": 46,
+        "step": 48,
         "source": "mujina",
         "page": "kyou",
         "coverage": "same route"
       },
       {
-        "step": 47,
+        "step": 49,
+        "source": "mujina",
+        "page": "kyou",
+        "coverage": "same route"
+      },
+      {
+        "step": 50,
+        "source": "mujina",
+        "page": "kyou",
+        "coverage": "same route"
+      },
+      {
+        "step": 51,
+        "source": "mujina",
+        "page": "kyou",
+        "coverage": "same route"
+      },
+      {
+        "step": 52,
+        "source": "mujina",
+        "page": "ryou",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 53,
+        "source": "mujina",
+        "page": "kyou",
+        "coverage": "same route"
+      },
+      {
+        "step": 56,
+        "source": "mujina",
+        "page": "kyou",
+        "coverage": "same route"
+      },
+      {
+        "step": 57,
+        "source": "mujina",
+        "page": "kyou",
+        "coverage": "same route"
+      },
+      {
+        "step": 58,
+        "source": "mujina",
+        "page": "kyou",
+        "coverage": "same route"
+      },
+      {
+        "step": 59,
+        "source": "mujina",
+        "page": "kyou",
+        "coverage": "same route"
+      },
+      {
+        "step": 60,
+        "source": "mujina",
+        "page": "ryou",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 61,
+        "source": "mujina",
+        "page": "kyou",
+        "coverage": "same route"
+      },
+      {
+        "step": 62,
         "source": "mujina",
         "page": "kyou",
         "coverage": "same route"
@@ -4138,14 +4224,8 @@
         "coverage": "same route"
       },
       {
-        "step": 62,
-        "source": "en120",
-        "page": "nagisa",
-        "coverage": "same route"
-      },
-      {
         "step": 63,
-        "source": "mujina",
+        "source": "en120",
         "page": "nagisa",
         "coverage": "same route"
       },
@@ -4158,8 +4238,8 @@
       {
         "step": 65,
         "source": "mujina",
-        "page": "koumura",
-        "coverage": "same dated menu; alternate route prefix"
+        "page": "nagisa",
+        "coverage": "same route"
       },
       {
         "step": 66,
@@ -4168,34 +4248,34 @@
         "coverage": "same dated menu; alternate route prefix"
       },
       {
-        "step": 68,
+        "step": 67,
         "source": "mujina",
         "page": "koumura",
         "coverage": "same dated menu; alternate route prefix"
       },
       {
-        "step": 72,
+        "step": 69,
+        "source": "mujina",
+        "page": "koumura",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 73,
         "source": "mujina",
         "page": "nagisa",
         "coverage": "same route"
       },
       {
-        "step": 73,
+        "step": 74,
         "source": "en120",
         "page": "nagisa",
         "coverage": "same route"
       },
       {
-        "step": 76,
-        "source": "mujina",
-        "page": "nagisa",
-        "coverage": "same dated menu; alternate route prefix"
-      },
-      {
         "step": 77,
         "source": "mujina",
         "page": "nagisa",
-        "coverage": "same route"
+        "coverage": "same dated menu; alternate route prefix"
       },
       {
         "step": 78,
@@ -4228,7 +4308,7 @@
         "coverage": "same route"
       },
       {
-        "step": 84,
+        "step": 83,
         "source": "mujina",
         "page": "nagisa",
         "coverage": "same route"
@@ -4246,7 +4326,223 @@
         "coverage": "same route"
       },
       {
-        "step": 87,
+        "step": 89,
+        "source": "en120",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 90,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 91,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 92,
+        "source": "mujina",
+        "page": "koumura",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 93,
+        "source": "mujina",
+        "page": "koumura",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 95,
+        "source": "mujina",
+        "page": "koumura",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 99,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 100,
+        "source": "en120",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 103,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 104,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 105,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 106,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 107,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 108,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 109,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 111,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 112,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 113,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 116,
+        "source": "en120",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 117,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 118,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 119,
+        "source": "mujina",
+        "page": "koumura",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 120,
+        "source": "mujina",
+        "page": "koumura",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 122,
+        "source": "mujina",
+        "page": "koumura",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 126,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 127,
+        "source": "en120",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 130,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same dated menu; alternate route prefix"
+      },
+      {
+        "step": 131,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 132,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 133,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 134,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 135,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 136,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 138,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 139,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 140,
+        "source": "mujina",
+        "page": "nagisa",
+        "coverage": "same route"
+      },
+      {
+        "step": 141,
         "source": "mujina",
         "page": "nagisa",
         "coverage": "same route"
@@ -4332,13 +4628,19 @@
         "coverage": "same route"
       },
       {
-        "step": 15,
-        "source": "en120",
+        "step": 17,
+        "source": "mujina",
         "page": "after",
         "coverage": "same route"
       },
       {
-        "step": 16,
+        "step": 18,
+        "source": "mujina",
+        "page": "after",
+        "coverage": "same route"
+      },
+      {
+        "step": 19,
         "source": "mujina",
         "page": "after",
         "coverage": "same route"
@@ -4356,13 +4658,85 @@
         "coverage": "same route"
       },
       {
+        "step": 22,
+        "source": "en120",
+        "page": "after",
+        "coverage": "same route"
+      },
+      {
         "step": 23,
+        "source": "en120",
+        "page": "after",
+        "coverage": "same route"
+      },
+      {
+        "step": 26,
         "source": "mujina",
         "page": "after",
         "coverage": "same route"
       },
       {
-        "step": 24,
+        "step": 27,
+        "source": "mujina",
+        "page": "after",
+        "coverage": "same route"
+      },
+      {
+        "step": 28,
+        "source": "mujina",
+        "page": "after",
+        "coverage": "same route"
+      },
+      {
+        "step": 29,
+        "source": "mujina",
+        "page": "after",
+        "coverage": "same route"
+      },
+      {
+        "step": 30,
+        "source": "mujina",
+        "page": "after",
+        "coverage": "same route"
+      },
+      {
+        "step": 31,
+        "source": "en120",
+        "page": "after",
+        "coverage": "same route"
+      },
+      {
+        "step": 32,
+        "source": "en120",
+        "page": "after",
+        "coverage": "same route"
+      },
+      {
+        "step": 33,
+        "source": "mujina",
+        "page": "after",
+        "coverage": "same route"
+      },
+      {
+        "step": 37,
+        "source": "mujina",
+        "page": "after",
+        "coverage": "same route"
+      },
+      {
+        "step": 38,
+        "source": "mujina",
+        "page": "after",
+        "coverage": "same route"
+      },
+      {
+        "step": 40,
+        "source": "mujina",
+        "page": "after",
+        "coverage": "same route"
+      },
+      {
+        "step": 41,
         "source": "mujina",
         "page": "after",
         "coverage": "same route"
