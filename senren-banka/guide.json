@@ -1,0 +1,85 @@
+{
+  "title": "Senren * Banka",
+  "vndb_id": "v19073",
+  "routes": [
+    {
+      "id": "yoshino",
+      "title": "朝武 芳乃",
+      "reviewed": true,
+      "portrait": "https://t.vndb.org/ch/07/95007.jpg"
+    },
+    {
+      "id": "koharu",
+      "title": "鞍馬 小春",
+      "reviewed": true,
+      "portrait": "https://t.vndb.org/ch/03/95003.jpg"
+    },
+    {
+      "id": "roka",
+      "title": "馬庭 芦花",
+      "reviewed": true,
+      "portrait": "https://t.vndb.org/ch/05/95005.jpg"
+    },
+    {
+      "id": "murasame",
+      "title": "ムラサメ",
+      "reviewed": true,
+      "portrait": "https://t.vndb.org/ch/06/95006.jpg"
+    },
+    {
+      "id": "mako",
+      "title": "常陸 茉子",
+      "reviewed": true,
+      "portrait": "https://t.vndb.org/ch/02/95002.jpg"
+    },
+    {
+      "id": "lena",
+      "title": "レナ・リヒテナウアー",
+      "reviewed": true,
+      "portrait": "https://t.vndb.org/ch/04/95004.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "set": "A",
+      "url": "https://galge.seiya-saiga.com/game/galge/switch/senrenbanka_switch.html",
+      "title": "誠也の部屋：別館【千恋＊万花 Switch版 攻略】",
+      "language": "ja",
+      "notes": "Directly inspected (re-fetched 2026-12-19 and decoded as cp932/Shift_JIS; byte-identical to the first fetch). This is the complete choice chart written specifically for the Switch version. It says the Switch version is a port of the Steam version and is download-only in Japan (「Steam版からの移植で国内ではDL専売です。」). Its header table, as printed, has the header row 最終更新日 | アップデート | CS版移植時の追加要素 and the value row 22/5/26 | 有 | 無: the page date is 22/5/26, the Switch release has had an update (有), and the console port added nothing (無). The chart was verified on the Steam build (「Steam版を元に攻略確認済み。」), so it does not cover the Switch update data. No inspected source reports a story-choice change from that update; this is a residual, non-blocking caveat (see version_applicability). It gives the Koharu/Roka unlock (「メイン4人のうち、誰か1人クリア後から攻略可能」), the branch rule (affection 2 locks a route; main beats sub when both are 2), saves ◆セーブ01-05, and every Switch menu choice for 芳乃/茉子/ムラサメ/レナ/小春/芦花 END plus 俺たちの戦いは以下略END. No H-scene choices appear on this page. Every jpGuide1 quotation comes from it."
+    },
+    {
+      "set": "A",
+      "url": "https://seiya-saiga.com/game/yuzu-soft/senrenbanka.html",
+      "title": "誠也の部屋【千恋＊万花 攻略】（PC版）",
+      "language": "ja",
+      "notes": "Directly inspected (EUC-JP). Same author's chart for the original PC version (updated 20/02/15). Used only to check versions: its story-branch choices and saves 01-04 match the Switch page word for word. The only extra content is the H-scene choices, a 射精場所 setting note, and the After Story H-scenario choices, which the Switch page leaves out. Not quoted in route files."
+    },
+    {
+      "set": "B",
+      "url": "https://kannagi35.com/x/senren-banka-walkthrough",
+      "title": "巫-KANNAGI- 千恋*万花 攻略",
+      "language": "ja",
+      "notes": "Directly inspected. This is an independent, complete written walkthrough of the PC version (published 2016-07-30), organised as Chapter/scene/choice tables for the common route, all six heroines, 俺たちの戦いは以下略 and the After Stories. Its format, recommended order (以下略→芳乃→小春/芦花→ムラサメ→茉子→レナ) and route prefixes all differ from A, for example its normal-end path and its 単独行動 prefix for the sub-route, so it is not a copy. It supplies the unlock table (all four main heroines 条件なし; 小春/芦花 need one of the four cleared) and a save before the first menu. Source of every jpGuide2 quotation. Its H-scene and After Story choices are not part of the all-ages Switch release and are not used."
+    },
+    {
+      "set": "B",
+      "url": "https://flirtingnavi.net/webdata/Senren/index.html",
+      "title": "いちゃいちゃNavi 千恋＊万花 攻略",
+      "language": "ja",
+      "notes": "Directly inspected. An independent PC choice walkthrough with its own per-heroine paths starting 誤魔化す/都会の方かな/変じゃないよ. It corroborates every story-branch choice text used here (釣り, やっぱダメ, 言葉でお礼を言う, ちょっと心配だ……, 朝武さんを安心させる, 山菜, 単独行動, 頭を撫でてあげる, そういうことなら……, 小春の言葉を信じる, 変なことは言わない方がいいか, 小春の笑顔, 芦花姉の笑顔). It also describes the normal end 「俺たちの戦いは以下略」 as the result when no heroine's branch condition is met, including a first-run attempt at the sub-route. Supplementary corroboration only; not quoted in jpGuide2."
+    },
+    {
+      "set": "B",
+      "url": "https://blog.chaotic-notes.com/articles/guide-senren-banka/",
+      "title": "Chaotic Notes — 千恋＊万花 全ルート詳細攻略ガイド",
+      "language": "ja",
+      "notes": "Directly inspected (2024-08-05, PC). Gives flag and affection tables for every common-route menu and the order of the automatic branches: Lena at 眠れない芳乃, Yoshino/Mako at 最後の一つは？, Murasame then Koharu & Roka at これからについて, otherwise ノーマルEND. The sub-route also requires one epilogue seen. It also lists its own save points (セーブ01 「どうする？」, セーブ02 「廉太郎に任せる？」, セーブ03 「不安げな朝武さんに……」). Used only to check that A's paths reach the stated endings; not quoted in jpGuide2."
+    }
+  ],
+  "guide_target": {
+    "label": "千恋＊万花 Nintendo Switch ダウンロード版（2022年・日本語対応、NekoNyan）",
+    "platform": "Nintendo Switch",
+    "url": "https://vndb.org/r90190"
+  },
+  "generated_at": "2026-12-19T16:10:00+00:00"
+}

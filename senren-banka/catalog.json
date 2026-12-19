@@ -1,0 +1,23 @@
+{
+  "vndb_id": "v19073",
+  "title": "Senren * Banka",
+  "alttitle": "千恋＊万花",
+  "cover_url": "https://store-jp.nintendo.com/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw66510828/products/D70010000046432/squareHeroBanner/dbcf1fea4d996319c0f75ed8ebb95c90dc68547df1d810fa747fce438c843e13.jpg",
+  "added_at": "2026-12-19T15:40:00+00:00",
+  "guide_target": {
+    "label": "千恋＊万花 Nintendo Switch ダウンロード版（2022年・日本語対応、NekoNyan）",
+    "platform": "Nintendo Switch",
+    "url": "https://vndb.org/r90190"
+  },
+  "guide_target_origin": "caller_explicit",
+  "cover_selection": {
+    "aspect": "square",
+    "source": "Nintendo Store (Japan) squareHeroBanner of the exact download product D70010000046432 (千恋＊万花 ダウンロード版, publisher NEKONYAN, application ID 01005f80166fa000)",
+    "verification_url": "https://store-jp.nintendo.com/item/software/D70010000046432",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "reason": "The VNDB release r90190 has no images, and the Japanese Switch release is download-only, so it has no package front. The Japanese store offers two official images for this product: a 1024x1024 square banner (Murasame, with the 千恋＊万花 logo at bottom right) and a 1920x1080 hero banner. The square image is used because the strict priority is portrait > square > landscape, and in the full-bleed centered crop Murasame's face stays recognisable (part of the logo is cut). In the landscape banner both the logo and the face are cut. The 615x1000 VNDB portrait belongs to the separate 2024 Limited Run Games package (r106942) and is deliberately not used."
+  }
+}

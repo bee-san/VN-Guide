@@ -1,0 +1,26 @@
+[
+  {
+    "simpleJp": "セーブ5にロード",
+    "jpGuide1": "※誰か１人クリア後に\n◆セーブ04から",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "Requires at least one of Yoshino, Mako, Murasame or Lena cleared (the Yoshino section does this). Load save 5 from the Yoshino section (guide A's save 04)."
+  },
+  {
+    "simpleJp": "変なことは言わない方がいいか",
+    "jpGuide1": "変なことは言わない方がいいか\n■サブキャラルート",
+    "jpGuide2": "変なことは言わない方がいいか",
+    "enGuide": "Ch. 3-6 「不安げな朝武さんに…」. With the sub-heroine value at 2 and a route already cleared, the story enters the shared Koharu/Roka sub-route. English release: “Don't say anything unnecessary”."
+  },
+  {
+    "simpleJp": "セーブ6",
+    "jpGuide1": "◆セーブ05",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "Save before the 「見たい笑顔は……」 menu (guide A's save 05). The Roka section loads this save."
+  },
+  {
+    "simpleJp": "小春の笑顔",
+    "jpGuide1": "小春の笑顔\n■小春ルート━━━━\n小春END",
+    "jpGuide2": "小春の笑顔",
+    "enGuide": "Sub-route scene 「見たい笑顔は……」 (guide B: Ch. 6-3). Locks Koharu. No more choices on the Switch version; play on to 小春END. English release: “Koharu's”."
+  }
+]
