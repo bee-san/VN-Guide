@@ -5,37 +5,37 @@
     {
       "id": "yoshino",
       "title": "朝武 芳乃",
-      "reviewed": false,
+      "reviewed": true,
       "portrait": "https://t.vndb.org/ch/07/95007.jpg"
     },
     {
       "id": "koharu",
       "title": "鞍馬 小春",
-      "reviewed": false,
+      "reviewed": true,
       "portrait": "https://t.vndb.org/ch/03/95003.jpg"
     },
     {
       "id": "roka",
       "title": "馬庭 芦花",
-      "reviewed": false,
+      "reviewed": true,
       "portrait": "https://t.vndb.org/ch/05/95005.jpg"
     },
     {
       "id": "murasame",
       "title": "ムラサメ",
-      "reviewed": false,
+      "reviewed": true,
       "portrait": "https://t.vndb.org/ch/06/95006.jpg"
     },
     {
       "id": "mako",
       "title": "常陸 茉子",
-      "reviewed": false,
+      "reviewed": true,
       "portrait": "https://t.vndb.org/ch/02/95002.jpg"
     },
     {
       "id": "lena",
       "title": "レナ・リヒテナウアー",
-      "reviewed": false,
+      "reviewed": true,
       "portrait": "https://t.vndb.org/ch/04/95004.jpg"
     }
   ],
