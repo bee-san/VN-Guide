@@ -1,0 +1,100 @@
+[
+  {
+    "simpleJp": "セーブ1",
+    "jpGuide1": "（第一ガイドに記載なし）",
+    "jpGuide2": "最初の選択肢まで進め、ルートの分岐用にセーブデータを残す。",
+    "enGuide": "New game (はじめから). Optional checkpoint documented by guide B just before the first menu (Ch. 1-1). This guide never loads it; the later sections load saves 2-5 instead."
+  },
+  {
+    "simpleJp": "正直に言う",
+    "jpGuide1": "正直に言う：サブ+1　(★誤魔化す)",
+    "jpGuide2": "正直に言う",
+    "enGuide": "Ch. 1-1 「芦花に見惚れて…」. Sub-heroine (Koharu/Roka) +1; needed later for the Koharu and Roka sections. English release: “Tell her the truth”."
+  },
+  {
+    "simpleJp": "どうだろ？",
+    "jpGuide1": "どうだろ？：茉子+1　(★都会の方かな)",
+    "jpGuide2": "どうだろ?",
+    "enGuide": "Ch. 2-5 「ココと都会とどっち?」. Mako +1. English release: “I'm not so sure…”."
+  },
+  {
+    "simpleJp": "可愛いと思う",
+    "jpGuide1": "可愛いと思う：レナ+1(★変じゃないよ)",
+    "jpGuide2": "可愛いと思う",
+    "enGuide": "Ch. 3-2 「変ではありませんか?」. Lena +1. English release: “I think you look cute”."
+  },
+  {
+    "simpleJp": "セーブ2",
+    "jpGuide1": "◆セーブ01",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "Save before the Ch. 3-2 「山の中でリフレッシュ」 menu (guide A's save 01). The Murasame and Mako sections load this save."
+  },
+  {
+    "simpleJp": "釣り",
+    "jpGuide1": "釣り",
+    "jpGuide2": "釣り",
+    "enGuide": "Ch. 3-2 「山の中でリフレッシュ」 — fishing (opens the 「廉太郎に任せる?」 menu next). English release: “Fishing”."
+  },
+  {
+    "simpleJp": "セーブ3",
+    "jpGuide1": "◆セーブ02",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "Save before the 「廉太郎に任せる?」 menu (guide A's save 02). The Lena section loads this save."
+  },
+  {
+    "simpleJp": "やっぱダメ",
+    "jpGuide1": "やっぱダメ：芳乃+1",
+    "jpGuide2": "やっぱダメ",
+    "enGuide": "Ch. 3-2 「廉太郎に任せる?」. Yoshino +1. English release: “Definitely not”."
+  },
+  {
+    "simpleJp": "言葉でお礼を言う",
+    "jpGuide1": "言葉でお礼を言う",
+    "jpGuide2": "言葉でお礼を言う",
+    "enGuide": "Ch. 3-2 「ムラサメへのお礼」. English release: “Praise her”."
+  },
+  {
+    "simpleJp": "セーブ4",
+    "jpGuide1": "◆セーブ03",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "Save before the Ch. 3-4 「小春の料理は…」 menu (guide A's save 03). The normal-ending detour below starts here and returns here."
+  },
+  {
+    "simpleJp": "ちょっと心配だ……",
+    "jpGuide1": "ちょっと心配だ……",
+    "jpGuide2": "ちょっと心配だ……",
+    "enGuide": "Normal-ending detour (俺たちの戦いは以下略): Ch. 3-4 「小春の料理は…」. English release: “I'm a little worried…”.",
+    "badEndPath": "俺たちの戦いは以下略END"
+  },
+  {
+    "simpleJp": "変なことは言わない方がいいか",
+    "jpGuide1": "変なことは言わない方がいいか\n俺たちの戦いは以下略END",
+    "jpGuide2": "変なことは言わない方がいいか",
+    "enGuide": "Ch. 3-6 「不安げな朝武さんに…」. No heroine reaches the branch threshold, so the common route ends in the normal ending 「俺たちの戦いは以下略」 (it has its own CG). English release: “Don't say anything unnecessary”."
+  },
+  {
+    "simpleJp": "セーブ4にロード",
+    "jpGuide1": "◆セーブ03から",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "Normal ending reached: load save 4 (guide A's save 03) and continue with the Yoshino path. Guide A plays Yoshino first and then loads this save for the normal ending; the branch point is the same.",
+    "isLoad": true
+  },
+  {
+    "simpleJp": "小春の言葉を信じる",
+    "jpGuide1": "小春の言葉を信じる：サブ+1",
+    "jpGuide2": "小春の言葉を信じる",
+    "enGuide": "Ch. 3-4 「小春の料理は…」. Sub-heroine +1 (2 in total). This does not affect Yoshino, but it lets the Koharu section reuse save 5. English release: “Believe in Koharu”."
+  },
+  {
+    "simpleJp": "セーブ5",
+    "jpGuide1": "◆セーブ04",
+    "jpGuide2": "（第二ガイドに記載なし）",
+    "enGuide": "Save before the Ch. 3-6 「不安げな朝武さんに…」 menu (guide A's save 04). The Koharu section loads this save."
+  },
+  {
+    "simpleJp": "朝武さんを安心させる",
+    "jpGuide1": "朝武さんを安心させる：芳乃+1\n■芳乃ルート━━━━\n芳乃END",
+    "jpGuide2": "朝武さんを安心させる",
+    "enGuide": "Ch. 3-6 「不安げな朝武さんに…」. Yoshino +1 (2 in total) locks Yoshino's route. No more choices on the Switch version; play on to 芳乃END. Clearing this route also unlocks the Koharu/Roka sub-routes. English release: “Reassure Tomotake-san”."
+  }
+]

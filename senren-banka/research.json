@@ -1,0 +1,471 @@
+{
+  "title": "Senren * Banka",
+  "vndb_id": "v19073",
+  "guide_target": {
+    "label": "千恋＊万花 Nintendo Switch ダウンロード版（2022年・日本語対応、NekoNyan）",
+    "platform": "Nintendo Switch",
+    "url": "https://vndb.org/r90190"
+  },
+  "verification_tier": "dual_verified",
+  "routes": [
+    {
+      "id": "yoshino",
+      "title": "朝武 芳乃",
+      "portrait": "https://t.vndb.org/ch/07/95007.jpg",
+      "prerequisites": [],
+      "is_true_ending": false,
+      "notes": "New game. This section's choices follow guide A's (誠也の部屋 Switch版) shared first-play tree: 正直に言う / どうだろ？ / 可愛いと思う, save, 釣り, save, やっぱダメ, 言葉でお礼を言う, save, 小春の言葉を信じる, save, 朝武さんを安心させる → 芳乃END. Saves 2-5 are guide A's ◆セーブ01-04 and are reused by the later sections. Save 1 is guide B's checkpoint before the first menu; it is documented but never loaded. The normal ending 俺たちの戦いは以下略 is included as a save-backed detour from save 4 (A: ◆セーブ03から ちょっと心配だ…… / 変なことは言わない方がいいか). Guide B recommends seeing it first, so it is played before the Yoshino continuation.",
+      "portrait_source": {
+        "url": "https://vndb.org/c44768",
+        "api": "https://api.vndb.org/kana/character",
+        "character_id": "c44768",
+        "verification": "Matched 朝武 芳乃 by Japanese name among VNDB characters of v19073; image.url returned directly by the Kana API (250x300, sexual 0)."
+      }
+    },
+    {
+      "id": "koharu",
+      "title": "鞍馬 小春",
+      "portrait": "https://t.vndb.org/ch/03/95003.jpg",
+      "prerequisites": [
+        "yoshino"
+      ],
+      "is_true_ending": false,
+      "notes": "Sub-heroine. A, B and いちゃいちゃNavi/Chaotic Notes all say Koharu and Roka open only after one of the four main heroines (Yoshino, Mako, Murasame, Lena) has been cleared. Loads save 5 from the Yoshino section (A: ※誰か１人クリア後に ◆セーブ04から), then 変なことは言わない方がいいか → shared sub-route → save 6 → 小春の笑顔 → 小春END.",
+      "portrait_source": {
+        "url": "https://vndb.org/c44772",
+        "api": "https://api.vndb.org/kana/character",
+        "character_id": "c44772",
+        "verification": "Matched 鞍馬 小春 by Japanese name among VNDB characters of v19073; image.url returned directly by the Kana API (250x300, sexual 0)."
+      }
+    },
+    {
+      "id": "roka",
+      "title": "馬庭 芦花",
+      "portrait": "https://t.vndb.org/ch/05/95005.jpg",
+      "prerequisites": [
+        "koharu"
+      ],
+      "is_true_ending": false,
+      "notes": "Sub-heroine. Same unlock condition as Koharu (one main-heroine clear). Loads save 6 from the Koharu section (A: ◆セーブ05から), then 芦花姉の笑顔 → 芦花END.",
+      "portrait_source": {
+        "url": "https://vndb.org/c44773",
+        "api": "https://api.vndb.org/kana/character",
+        "character_id": "c44773",
+        "verification": "Matched 馬庭 芦花 by Japanese name among VNDB characters of v19073; image.url returned directly by the Kana API (250x300, sexual 0)."
+      }
+    },
+    {
+      "id": "murasame",
+      "title": "ムラサメ",
+      "portrait": "https://t.vndb.org/ch/06/95006.jpg",
+      "prerequisites": [
+        "yoshino"
+      ],
+      "is_true_ending": false,
+      "notes": "No unlock condition (B: 条件なし). Loads save 2 from the Yoshino section (A: ◆セーブ01から): 単独行動 / 頭を撫でてあげる / ちょっと心配だ…… / 変なことは言わない方がいいか → ムラサメEND. Its only prerequisite is the Yoshino section, because it loads that section's save.",
+      "portrait_source": {
+        "url": "https://vndb.org/c44770",
+        "api": "https://api.vndb.org/kana/character",
+        "character_id": "c44770",
+        "verification": "Matched ムラサメ by Japanese name among VNDB characters of v19073; image.url returned directly by the Kana API (250x300, sexual 0)."
+      }
+    },
+    {
+      "id": "mako",
+      "title": "常陸 茉子",
+      "portrait": "https://t.vndb.org/ch/02/95002.jpg",
+      "prerequisites": [
+        "yoshino"
+      ],
+      "is_true_ending": false,
+      "notes": "No unlock condition (B: 条件なし). Loads save 2 from the Yoshino section (A: ◆セーブ01から): 山菜 / 言葉でお礼を言う / ちょっと心配だ…… / 変なことは言わない方がいいか → 茉子END.",
+      "portrait_source": {
+        "url": "https://vndb.org/c44769",
+        "api": "https://api.vndb.org/kana/character",
+        "character_id": "c44769",
+        "verification": "Matched 常陸 茉子 by Japanese name among VNDB characters of v19073; image.url returned directly by the Kana API (250x300, sexual 0)."
+      }
+    },
+    {
+      "id": "lena",
+      "title": "レナ・リヒテナウアー",
+      "portrait": "https://t.vndb.org/ch/04/95004.jpg",
+      "prerequisites": [
+        "yoshino"
+      ],
+      "is_true_ending": false,
+      "notes": "No unlock condition (B: 条件なし). B recommends clearing Lena last (Chaotic Notes calls it the story's grand ending; neither source makes it a locked or true ending). Loads save 3 from the Yoshino section (A: ◆セーブ02から): そういうことなら…… / 言葉でお礼を言う / ちょっと心配だ…… / 変なことは言わない方がいいか → レナEND.",
+      "portrait_source": {
+        "url": "https://vndb.org/c44771",
+        "api": "https://api.vndb.org/kana/character",
+        "character_id": "c44771",
+        "verification": "Matched レナ・リヒテナウアー by Japanese name among VNDB characters of v19073; image.url returned directly by the Kana API (250x300, sexual 0)."
+      }
+    }
+  ],
+  "recommended_order": [
+    "yoshino",
+    "koharu",
+    "roka",
+    "murasame",
+    "mako",
+    "lena"
+  ],
+  "sources": [
+    {
+      "set": "A",
+      "url": "https://galge.seiya-saiga.com/game/galge/switch/senrenbanka_switch.html",
+      "title": "誠也の部屋：別館【千恋＊万花 Switch版 攻略】",
+      "language": "ja",
+      "notes": "Directly inspected (fetched 2026-12-19, Shift_JIS). This is the complete choice chart written specifically for the Switch version (page date 22/5/26). It says the Switch version is a port of the Steam version and is download-only in Japan, and that the chart was checked on the Steam version (「Steam版を元に攻略確認済み」). It lists no additions for the console port (「CS版移植時の追加要素：無」). It gives the Koharu/Roka unlock (「メイン4人のうち、誰か1人クリア後から攻略可能」), the branch rule (affection 2 locks a route; main beats sub when both are 2), saves ◆セーブ01-05, and every Switch menu choice for 芳乃/茉子/ムラサメ/レナ/小春/芦花 END plus 俺たちの戦いは以下略END. No H-scene choices appear on this page. Every jpGuide1 quotation comes from it."
+    },
+    {
+      "set": "A",
+      "url": "https://seiya-saiga.com/game/yuzu-soft/senrenbanka.html",
+      "title": "誠也の部屋【千恋＊万花 攻略】（PC版）",
+      "language": "ja",
+      "notes": "Directly inspected (EUC-JP). Same author's chart for the original PC version (updated 20/02/15). Used only to check versions: its story-branch choices and saves 01-04 match the Switch page word for word. The only extra content is the H-scene choices, a 射精場所 setting note, and the After Story H-scenario choices, which the Switch page leaves out. Not quoted in route files."
+    },
+    {
+      "set": "B",
+      "url": "https://kannagi35.com/x/senren-banka-walkthrough",
+      "title": "巫-KANNAGI- 千恋*万花 攻略",
+      "language": "ja",
+      "notes": "Directly inspected. This is an independent, complete written walkthrough of the PC version (published 2016-07-30), organised as Chapter/scene/choice tables for the common route, all six heroines, 俺たちの戦いは以下略 and the After Stories. Its format, recommended order (以下略→芳乃→小春/芦花→ムラサメ→茉子→レナ) and route prefixes all differ from A, for example its normal-end path and its 単独行動 prefix for the sub-route, so it is not a copy. It supplies the unlock table (all four main heroines 条件なし; 小春/芦花 need one of the four cleared) and a save before the first menu. Source of every jpGuide2 quotation. Its H-scene and After Story choices are not part of the all-ages Switch release and are not used."
+    },
+    {
+      "set": "B",
+      "url": "https://flirtingnavi.net/webdata/Senren/index.html",
+      "title": "いちゃいちゃNavi 千恋＊万花 攻略",
+      "language": "ja",
+      "notes": "Directly inspected. An independent PC choice walkthrough with its own per-heroine paths starting 誤魔化す/都会の方かな/変じゃないよ. It corroborates every story-branch choice text used here (釣り, やっぱダメ, 言葉でお礼を言う, ちょっと心配だ……, 朝武さんを安心させる, 山菜, 単独行動, 頭を撫でてあげる, そういうことなら……, 小春の言葉を信じる, 変なことは言わない方がいいか, 小春の笑顔, 芦花姉の笑顔). It also describes the normal end 「俺たちの戦いは以下略」 as the result when no heroine's branch condition is met, including a first-run attempt at the sub-route. Supplementary corroboration only; not quoted in jpGuide2."
+    },
+    {
+      "set": "B",
+      "url": "https://blog.chaotic-notes.com/articles/guide-senren-banka/",
+      "title": "Chaotic Notes — 千恋＊万花 全ルート詳細攻略ガイド",
+      "language": "ja",
+      "notes": "Directly inspected (2024-08-05, PC). Gives flag and affection tables for every common-route menu and the order of the automatic branches: Lena at 眠れない芳乃, Yoshino/Mako at 最後の一つは？, Murasame then Koharu & Roka at これからについて, otherwise ノーマルEND. The sub-route also requires one epilogue seen. It also lists its own save points (セーブ01 「どうする？」, セーブ02 「廉太郎に任せる？」, セーブ03 「不安げな朝武さんに……」). Used only to check that A's paths reach the stated endings; not quoted in jpGuide2."
+    }
+  ],
+  "source_search": {
+    "checked_at": "2026-12-19T15:35:00+00:00",
+    "secondary_japanese": {
+      "status": "found",
+      "queries": [
+        "千恋＊万花 攻略 選択肢",
+        "千恋万花 攻略 選択肢 ムラサメ 芳乃 茉子 レナ",
+        "千恋＊万花 Switch 攻略 (all engines rate-limited on this attempt)",
+        "\"頭を撫でてあげる\" \"単独行動\" 千恋＊万花",
+        "\"小春の言葉を信じる\" \"朝武さんを安心させる\" 攻略 (engines rate-limited)",
+        "\"俺たちの戦いは以下略\" 千恋万花 (engines rate-limited)",
+        "千恋＊万花 Switch アフターストーリー"
+      ],
+      "sites_checked": [
+        "誠也の部屋 (seiya-saiga.com) and 誠也の部屋：別館 (galge.seiya-saiga.com)",
+        "巫-KANNAGI- (kannagi35.com)",
+        "いちゃいちゃNavi (flirtingnavi.net)",
+        "Chaotic Notes (blog.chaotic-notes.com)",
+        "Steam Community guides (Japanese)",
+        "Hatena blogs (gonntantan, minemh)"
+      ],
+      "candidates": [
+        {
+          "url": "https://galge.seiya-saiga.com/game/galge/switch/senrenbanka_switch.html",
+          "assessment": "Accepted as Set A. A complete chart written for the Switch version; the only written Japanese source found that targets the Switch release."
+        },
+        {
+          "url": "https://seiya-saiga.com/game/yuzu-soft/senrenbanka.html",
+          "assessment": "Same author as A, written for the PC version. Used as a version cross-check only, not as an independent set."
+        },
+        {
+          "url": "https://kannagi35.com/x/senren-banka-walkthrough",
+          "assessment": "Accepted as Set B. An independent, complete choice-by-choice walkthrough of the PC version with its own structure and route prefixes. Its story-branch choice texts match A apart from half-width '?' typography."
+        },
+        {
+          "url": "https://flirtingnavi.net/webdata/Senren/index.html",
+          "assessment": "Independent PC walkthrough with different route paths. Accepted as supplementary B corroboration."
+        },
+        {
+          "url": "https://blog.chaotic-notes.com/articles/guide-senren-banka/",
+          "assessment": "Independent flag and branch analysis (PC). Accepted as supplementary corroboration of branch logic and unlocks."
+        },
+        {
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2786293871",
+          "assessment": "Rejected as derivative. This Japanese Steam guide (2022) copies 巫-KANNAGI-'s table layout and sentences nearly verbatim, e.g. 『朝武芳乃』のシーン鑑賞は特別な仕様になっており…, and the page carries a Steam removal notice."
+        },
+        {
+          "url": "https://gonntantan.hatenablog.com/entry/2021/09/23/172437",
+          "assessment": "Impressions blog post. Not a choice walkthrough."
+        }
+      ]
+    },
+    "english_walkthrough": {
+      "status": "not_found_after_search",
+      "queries": [
+        "Senren Banka walkthrough choices all routes",
+        "Senren*Banka guide Murasame route choices (engines rate-limited)",
+        "Senren Banka Switch walkthrough GameFAQs",
+        "Senren Banka all-ages Steam version after stories removed",
+        "Senren Banka Switch after story included",
+        "GameFAQs game search: Senren Banka"
+      ],
+      "sites_checked": [
+        "Steam Community guides",
+        "GameFAQs",
+        "Fuwanovel forums",
+        "NookGaming",
+        "VNPaths",
+        "gameplay.tips",
+        "ItemLevel",
+        "Yekbot",
+        "TheGamesEdge",
+        "Guidexon",
+        "Cheatbook",
+        "Otaku Lair",
+        "gameguidewebsite.com"
+      ],
+      "candidates": [
+        {
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1997093244",
+          "assessment": "Chuee's English Steam guide (2020-02-14). Not counted as independent. Every route list reproduces A's (誠也の部屋) save-tree prefixes one for one, including choices that do not matter for that route: 'Believe in Koharu' in the Yoshino list, and the normal ending reached through Fishing → Definitely not like A's ◆セーブ03 branch. Its English UI labels are used only as a translation aid in enGuide."
+        },
+        {
+          "url": "https://gameplay.tips/guides/6636-senren-banka.html",
+          "assessment": "Verbatim repost of Chuee's Steam guide."
+        },
+        {
+          "url": "https://www.cheatbook.de/files/senrenbanka.htm",
+          "assessment": "Repost credited 'Written by chuee'."
+        },
+        {
+          "url": "https://vnpaths.com/senren%EF%BC%8Abanka-walkthrough-and-guide",
+          "assessment": "Copy of Chuee's lists."
+        },
+        {
+          "url": "https://itemlevel.net/senren-banka-walkthrough-for-all-endings-achievements",
+          "assessment": "Rewrite of Chuee's lists with achievement notes. Derivative."
+        },
+        {
+          "url": "https://yekbot.com/senren-banka-walkthrough-guide",
+          "assessment": "Copy of Chuee's lists."
+        },
+        {
+          "url": "https://thegamesedge.com/senren-banka-walkthrough-guide-all-routes-endings",
+          "assessment": "Copy of Chuee's lists."
+        },
+        {
+          "url": "https://guidexon.com/senren-banka-walkthrough-all-routes-endings",
+          "assessment": "Copy of Chuee's lists."
+        },
+        {
+          "url": "https://forums.fuwanovel.moe/topic/22816-senren-banka/",
+          "assessment": "Forum walkthrough whose own attribution reads 'This walkthrought from Steam'. Derivative of Chuee; route lists are hidden in spoilers."
+        },
+        {
+          "url": "https://www.otakulair.com/english-visual-novel-walkthroughs/senren-banka-walkthrough-yuzusoft-nekonyan/",
+          "assessment": "States it was made with help from Seiya Saiga (= A), so derivative. Bot-walled from this environment in any case."
+        },
+        {
+          "url": "https://nookgaming.com/senren-banka-walkthrough-guide",
+          "assessment": "Not counted. Its route lists match いちゃいちゃNavi's paths option for option, plus a 巫-KANNAGI--style normal-end path. It also inserts options at menus where they cannot appear: 'If you say so…' after Vegetable gathering or Strike out on my own, and both 'Fishing' and 'Strike out on my own' in the Koharu/Roka list. So it is derivative and unreliable, not an independent walkthrough."
+        },
+        {
+          "url": "https://www.gameguidewebsite.com/post/qianlianwanhua.html",
+          "assessment": "Machine-translated Chinese guide with garbled heroine names ('Chonomi', 'Madoka', 'Tsuyuha'). Derivative; not counted."
+        },
+        {
+          "url": "https://gamefaqs.gamespot.com/pc/187947-senren-banka",
+          "assessment": "The GameFAQs entry (PC/NS) has only Data, Q&A and Board; there are no guides."
+        }
+      ]
+    }
+  },
+  "guide_target_resolution": "Caller-explicit target: the Japanese-language Nintendo Switch release that the user plays in Japanese. VNDB work v19073 (千恋＊万花 / Senren * Banka, Yuzusoft, 2016-07-29) was verified through the Kana API. VNDB lists two Switch releases. (1) r90190 is the 2022-05-27 download release by NekoNyan. VNDB's note says it is 'Based on r52360 without 18+ patch', i.e. the all-ages Steam release. Its external links include the Japanese Nintendo Store item D70010000046432. That store page lists maker NekoNyan, sales country JP, ダウンロード版, IARC 16+, languages 日本語/英語/中国語(簡体字/繁体字) and application ID 01005f80166fa000. The US store page shows the same application ID and release date 2022-05-27. (2) r106942 is the 2024-01-18 Limited Run Games cartridge package, an overseas physical edition. Guide A says the Switch version is download-only in Japan, with the package available only by overseas mail order. The Japanese-language Switch release the user owns is therefore r90190, which is pinned here with guide_target_origin caller_explicit. The PC original (r45245, 18+) is a different release. PC-based walkthroughs are used only for the story-branch menus, which guide A's Switch page shows to be identical on the Switch.",
+  "version_applicability": "Switch r90190 is NekoNyan's port of the all-ages Steam build (VNDB note). Guide A's Switch page says there are no additions in the console port and that its chart was checked on the Steam version. Compared with the PC original (r45245): (a) all H-scenes and their in-scene choices are absent. A's Switch page lists none; B and A's PC page list them only as H-scene choices, so they are omitted from every route. (b) The story-branch choices are identical in wording and order on A's Switch page, A's PC page, B and いちゃいちゃNavi. These are the eight common-route menus (1-1, 2-5, 3-2 ×3, 3-4, 3-6) plus the sub-route menu 見たい笑顔は……. (c) The route list is the same: four main heroines with no unlock condition, Koharu and Roka unlocked after any one main-heroine clear, and the normal end 俺たちの戦いは以下略. (d) After Story: on PC these are bonus scenarios added per heroine after a clear. A's PC page describes them as おまけHシナリオ, and all of their choices in A-PC and B are H-scene choices. A's Switch page has no After Story section. They are not guide sections, and whether the Switch title menu offers any choice-free After Story content is not documented in the inspected written Switch source (known gap). B's PC-only tip that the フローチャート/シーン鑑賞 handle Yoshino's 獣耳 scene variants concerns H-scene replay and does not apply.",
+  "cover_selection": {
+    "aspect": "square",
+    "source": "Nintendo Store (Japan) squareHeroBanner of the exact download product D70010000046432 (千恋＊万花 ダウンロード版, publisher NEKONYAN, application ID 01005f80166fa000)",
+    "verification_url": "https://store-jp.nintendo.com/item/software/D70010000046432",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "reason": "The VNDB release r90190 has no images, and the Japanese Switch release is download-only, so it has no package front. The Japanese store offers two official images for this product: a 1024x1024 square banner (Murasame, with the 千恋＊万花 logo at bottom right) and a 1920x1080 hero banner. The square image is used because the strict priority is portrait > square > landscape, and in the full-bleed centered crop Murasame's face stays recognisable (part of the logo is cut). In the landscape banner both the logo and the face are cut. The 615x1000 VNDB portrait belongs to the separate 2024 Limited Run Games package (r106942) and is deliberately not used.",
+    "cover_url": "https://store-jp.nintendo.com/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw66510828/products/D70010000046432/squareHeroBanner/dbcf1fea4d996319c0f75ed8ebb95c90dc68547df1d810fa747fce438c843e13.jpg"
+  },
+  "english_ui_labels": "The English choice labels quoted in enGuide (e.g. “Tell her the truth”, “Pat her head”) are the official English-release menu strings as printed by Chuee's Steam guide and NookGaming. They are a translation aid only and are not evidence for any route fact.",
+  "disagreements": "Tier dual_verified. Set A (誠也の部屋 Switch版) supplies the executable sequence, the saves and the ending labels for every section. Set B (巫-KANNAGI-, PC) independently prints the same option at the same menu for every choice step, so jpGuide2 holds B's literal everywhere except saves and loads (see step_source_alignment). いちゃいちゃNavi and Chaotic Notes add independent corroboration of the choice texts, the unlock rule and the branch logic. No independent English written walkthrough exists after the documented search: every English page traces back to A (Chuee and its reposts) or to Japanese guides (NookGaming), or is machine-translated. Literal differences: B prints the 2-5 option as 「どうだろ?」 with a half-width '?'. A, いちゃいちゃNavi and Chaotic Notes print 「どうだろ？」, so simpleJp uses the full-width form while jpGuide2 keeps B verbatim. B also uses half-width '?' in its scene titles (e.g. 廉太郎に任せる?); enGuide quotes those titles as B prints them. いちゃいちゃNavi spells the 3-2 scene title 「変じゃありませんか？」 against B's 「変ではありませんか?」; this is a flowchart scene title, not a choice, and is not used in simpleJp. いちゃいちゃNavi places 「見たい笑顔は……」 under CHAPTER3-6, while B (and the Steam JP copy of B) put it at 6-3; enGuide cites B's 6-3. Path differences, none contradictory: A's Yoshino path takes 小春の言葉を信じる at 3-4 so the same save can feed the Koharu/Roka section, while B's Yoshino chart takes ちょっと心配だ……. Both are valid because only Yoshino's two +1 choices (やっぱダメ, 朝武さんを安心させる) decide that route (A: affection 2 locks a route; Chaotic Notes' flag table). A reaches the sub-route through 釣り/やっぱダメ; B and いちゃいちゃNavi reach it through 単独行動. A reaches the normal end from its ◆セーブ03 (ちょっと心配だ…… → 変なことは言わない方がいいか); B uses 誤魔化す/都会の方かな/変じゃないよ/単独行動/言葉でお礼を言う/ちょっと心配だ……/変なことは言わない方がいいか. Every path leaves no heroine at 2, and the sources agree on the result. Order: A gives no explicit order. B recommends 以下略 → 芳乃 → 小春/芦花 (any order) → ムラサメ → 茉子 → レナ, which this guide follows; the normal end is played as a detour at the start of the Yoshino section. Chaotic Notes prefers 芳乃 → 芦花 → 小春 → 茉子 → ムラサメ → レナ (Murasame and Lena may be swapped). This is a preference difference only; no route locks another apart from the one-clear sub-route unlock. Saves: guide saves 2-6 are A's ◆セーブ01-05 (A-only, placeholder in jpGuide2). Guide save 1 is B's 「最初の選択肢まで進め、ルートの分岐用にセーブデータを残す。」 (B-only, placeholder in jpGuide1); it is the earliest documented save and is kept, but no section loads it. The normal-end detour's isLoad step quotes A's 「◆セーブ03から」. A uses that load to go from the Yoshino END to the normal END, while this guide uses it in the reverse order; it is the same branch point. Endings: A and B document no other choice-driven ending (no bad ends) for any route. Every main route ends with the same 3-6 menu; the branch itself is automatic. Version scope: see version_applicability. Known gap: After Story availability on Switch is undocumented in the inspected written sources.",
+  "generated_at": "2026-12-19T15:40:00+00:00",
+  "step_source_alignment": {
+    "yoshino": [
+      {
+        "step": 0,
+        "source": "kannagi",
+        "page": "共通ルート",
+        "coverage": "same route (save before the first menu)"
+      },
+      {
+        "step": 1,
+        "source": "kannagi",
+        "page": "共通ルート",
+        "coverage": "same route"
+      },
+      {
+        "step": 2,
+        "source": "kannagi",
+        "page": "共通ルート",
+        "coverage": "same route"
+      },
+      {
+        "step": 3,
+        "source": "kannagi",
+        "page": "共通ルート",
+        "coverage": "same route"
+      },
+      {
+        "step": 5,
+        "source": "kannagi",
+        "page": "朝武芳乃",
+        "coverage": "same route"
+      },
+      {
+        "step": 7,
+        "source": "kannagi",
+        "page": "朝武芳乃",
+        "coverage": "same route"
+      },
+      {
+        "step": 8,
+        "source": "kannagi",
+        "page": "朝武芳乃",
+        "coverage": "same route"
+      },
+      {
+        "step": 10,
+        "source": "kannagi",
+        "page": "俺たちの戦いは以下略",
+        "coverage": "same ending; alternate route prefix"
+      },
+      {
+        "step": 11,
+        "source": "kannagi",
+        "page": "俺たちの戦いは以下略",
+        "coverage": "same ending; alternate route prefix"
+      },
+      {
+        "step": 13,
+        "source": "kannagi",
+        "page": "共通ルート",
+        "coverage": "same menu; alternate route prefix (B prints it on its Koharu/Roka path; B's Yoshino chart takes ちょっと心配だ…… here)"
+      },
+      {
+        "step": 15,
+        "source": "kannagi",
+        "page": "朝武芳乃",
+        "coverage": "same route"
+      }
+    ],
+    "koharu": [
+      {
+        "step": 1,
+        "source": "kannagi",
+        "page": "共通ルート",
+        "coverage": "same route; alternate prefix (B reaches the sub-route via 単独行動 instead of 釣り/やっぱダメ)"
+      },
+      {
+        "step": 3,
+        "source": "kannagi",
+        "page": "鞍馬小春",
+        "coverage": "same route"
+      }
+    ],
+    "roka": [
+      {
+        "step": 1,
+        "source": "kannagi",
+        "page": "馬庭芦花",
+        "coverage": "same route"
+      }
+    ],
+    "murasame": [
+      {
+        "step": 1,
+        "source": "kannagi",
+        "page": "共通ルート",
+        "coverage": "same route"
+      },
+      {
+        "step": 2,
+        "source": "kannagi",
+        "page": "ムラサメ",
+        "coverage": "same route"
+      },
+      {
+        "step": 3,
+        "source": "kannagi",
+        "page": "ムラサメ",
+        "coverage": "same route"
+      },
+      {
+        "step": 4,
+        "source": "kannagi",
+        "page": "ムラサメ",
+        "coverage": "same route"
+      }
+    ],
+    "mako": [
+      {
+        "step": 1,
+        "source": "kannagi",
+        "page": "常陸茉子",
+        "coverage": "same route"
+      },
+      {
+        "step": 2,
+        "source": "kannagi",
+        "page": "常陸茉子",
+        "coverage": "same route"
+      },
+      {
+        "step": 3,
+        "source": "kannagi",
+        "page": "常陸茉子",
+        "coverage": "same route"
+      },
+      {
+        "step": 4,
+        "source": "kannagi",
+        "page": "常陸茉子",
+        "coverage": "same route"
+      }
+    ],
+    "lena": [
+      {
+        "step": 1,
+        "source": "kannagi",
+        "page": "レナ・リヒテナウアー",
+        "coverage": "same route"
+      },
+      {
+        "step": 2,
+        "source": "kannagi",
+        "page": "レナ・リヒテナウアー",
+        "coverage": "same route"
+      },
+      {
+        "step": 3,
+        "source": "kannagi",
+        "page": "レナ・リヒテナウアー",
+        "coverage": "same route"
+      },
+      {
+        "step": 4,
+        "source": "kannagi",
+        "page": "レナ・リヒテナウアー",
+        "coverage": "same route"
+      }
+    ]
+  },
+  "step_source_alignment_notes": "Zero-based step indices whose jpGuide2 quotes Set B (巫-KANNAGI-, page = the section of that walkthrough). 'same route' means the same heroine/section chart prints that option. 'same ending; alternate route prefix' means B's 俺たちの戦いは以下略 chart prints the option on its own path to the same normal end. 'same menu; alternate route prefix' means B prints the identical option at the same Chapter/scene menu in another section's path, which corroborates the menu text only. jpGuide2 quotes B's table cell verbatim, including its half-width '?'."
+}
