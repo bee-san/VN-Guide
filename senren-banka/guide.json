@@ -45,7 +45,7 @@
       "url": "https://galge.seiya-saiga.com/game/galge/switch/senrenbanka_switch.html",
       "title": "誠也の部屋：別館【千恋＊万花 Switch版 攻略】",
       "language": "ja",
-      "notes": "Directly inspected (fetched 2026-12-19, Shift_JIS). This is the complete choice chart written specifically for the Switch version (page date 22/5/26). It says the Switch version is a port of the Steam version and is download-only in Japan, and that the chart was checked on the Steam version (「Steam版を元に攻略確認済み」). It lists no additions for the console port (「CS版移植時の追加要素：無」). It gives the Koharu/Roka unlock (「メイン4人のうち、誰か1人クリア後から攻略可能」), the branch rule (affection 2 locks a route; main beats sub when both are 2), saves ◆セーブ01-05, and every Switch menu choice for 芳乃/茉子/ムラサメ/レナ/小春/芦花 END plus 俺たちの戦いは以下略END. No H-scene choices appear on this page. Every jpGuide1 quotation comes from it."
+      "notes": "Directly inspected (re-fetched 2026-12-19 and decoded as cp932/Shift_JIS; byte-identical to the first fetch). This is the complete choice chart written specifically for the Switch version. It says the Switch version is a port of the Steam version and is download-only in Japan (「Steam版からの移植で国内ではDL専売です。」). Its header table, as printed, has the header row 最終更新日 | アップデート | CS版移植時の追加要素 and the value row 22/5/26 | 有 | 無: the page date is 22/5/26, the Switch release has had an update (有), and the console port added nothing (無). The chart was verified on the Steam build (「Steam版を元に攻略確認済み。」), so it does not cover the Switch update data. No inspected source reports a story-choice change from that update; this is a residual, non-blocking caveat (see version_applicability). It gives the Koharu/Roka unlock (「メイン4人のうち、誰か1人クリア後から攻略可能」), the branch rule (affection 2 locks a route; main beats sub when both are 2), saves ◆セーブ01-05, and every Switch menu choice for 芳乃/茉子/ムラサメ/レナ/小春/芦花 END plus 俺たちの戦いは以下略END. No H-scene choices appear on this page. Every jpGuide1 quotation comes from it."
     },
     {
       "set": "A",
@@ -81,5 +81,5 @@
     "platform": "Nintendo Switch",
     "url": "https://vndb.org/r90190"
   },
-  "generated_at": "2026-12-19T15:40:00+00:00"
+  "generated_at": "2026-12-19T16:10:00+00:00"
 }

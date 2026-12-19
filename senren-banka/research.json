@@ -117,7 +117,7 @@
       "url": "https://galge.seiya-saiga.com/game/galge/switch/senrenbanka_switch.html",
       "title": "誠也の部屋：別館【千恋＊万花 Switch版 攻略】",
       "language": "ja",
-      "notes": "Directly inspected (fetched 2026-12-19, Shift_JIS). This is the complete choice chart written specifically for the Switch version (page date 22/5/26). It says the Switch version is a port of the Steam version and is download-only in Japan, and that the chart was checked on the Steam version (「Steam版を元に攻略確認済み」). It lists no additions for the console port (「CS版移植時の追加要素：無」). It gives the Koharu/Roka unlock (「メイン4人のうち、誰か1人クリア後から攻略可能」), the branch rule (affection 2 locks a route; main beats sub when both are 2), saves ◆セーブ01-05, and every Switch menu choice for 芳乃/茉子/ムラサメ/レナ/小春/芦花 END plus 俺たちの戦いは以下略END. No H-scene choices appear on this page. Every jpGuide1 quotation comes from it."
+      "notes": "Directly inspected (re-fetched 2026-12-19 and decoded as cp932/Shift_JIS; byte-identical to the first fetch). This is the complete choice chart written specifically for the Switch version. It says the Switch version is a port of the Steam version and is download-only in Japan (「Steam版からの移植で国内ではDL専売です。」). Its header table, as printed, has the header row 最終更新日 | アップデート | CS版移植時の追加要素 and the value row 22/5/26 | 有 | 無: the page date is 22/5/26, the Switch release has had an update (有), and the console port added nothing (無). The chart was verified on the Steam build (「Steam版を元に攻略確認済み。」), so it does not cover the Switch update data. No inspected source reports a story-choice change from that update; this is a residual, non-blocking caveat (see version_applicability). It gives the Koharu/Roka unlock (「メイン4人のうち、誰か1人クリア後から攻略可能」), the branch rule (affection 2 locks a route; main beats sub when both are 2), saves ◆セーブ01-05, and every Switch menu choice for 芳乃/茉子/ムラサメ/レナ/小春/芦花 END plus 俺たちの戦いは以下略END. No H-scene choices appear on this page. Every jpGuide1 quotation comes from it."
     },
     {
       "set": "A",
@@ -149,7 +149,7 @@
     }
   ],
   "source_search": {
-    "checked_at": "2026-12-19T15:35:00+00:00",
+    "checked_at": "2026-12-19T16:08:00+00:00",
     "secondary_japanese": {
       "status": "found",
       "queries": [
@@ -208,7 +208,14 @@
         "Senren Banka Switch walkthrough GameFAQs",
         "Senren Banka all-ages Steam version after stories removed",
         "Senren Banka Switch after story included",
-        "GameFAQs game search: Senren Banka"
+        "GameFAQs game search: Senren Banka",
+        "Senren Banka walkthrough \"Roka-nee's\" \"Koharu's\"",
+        "Senren Banka guia Switch Nintendo Blast rotas",
+        "Senren Banka walkthrough qnnit",
+        "\"Senren Banka\" walkthrough site:gamenow.news.blog",
+        "\"Senren Banka\" magicgameworld walkthrough",
+        "cheatinfo.de Senren Banka",
+        "GameFAQs Switch FAQs page: switch/366196-senren-banka/faqs"
       ],
       "sites_checked": [
         "Steam Community guides",
@@ -223,7 +230,14 @@
         "Guidexon",
         "Cheatbook",
         "Otaku Lair",
-        "gameguidewebsite.com"
+        "gameguidewebsite.com",
+        "GameFAQs (Switch entry 366196)",
+        "Nintendo Blast",
+        "steamah",
+        "qnnit",
+        "gamenow.news.blog",
+        "Magic Game World",
+        "cheatinfo.de"
       ],
       "candidates": [
         {
@@ -232,11 +246,11 @@
         },
         {
           "url": "https://gameplay.tips/guides/6636-senren-banka.html",
-          "assessment": "Verbatim repost of Chuee's Steam guide."
+          "assessment": "Repost of the 2020-02-14 text of Chuee's Steam guide. It prints “Koharu's smile” / “Roka-nee's smile”, where Chuee's current text (updated 2020-02-17) prints “Koharu's” / “Roka-nee's”. Derivative."
         },
         {
           "url": "https://www.cheatbook.de/files/senrenbanka.htm",
-          "assessment": "Repost credited 'Written by chuee'."
+          "assessment": "Repost credited 'Written by chuee' (2020-02-14 text, with the “…smile” labels). Derivative."
         },
         {
           "url": "https://vnpaths.com/senren%EF%BC%8Abanka-walkthrough-and-guide",
@@ -264,11 +278,11 @@
         },
         {
           "url": "https://www.otakulair.com/english-visual-novel-walkthroughs/senren-banka-walkthrough-yuzusoft-nekonyan/",
-          "assessment": "States it was made with help from Seiya Saiga (= A), so derivative. Bot-walled from this environment in any case."
+          "assessment": "Readable in a browser on recheck (direct HTTP fetches are still refused with 403). Not independent: it states 'This walkthrough for Senren * Banka was made with help from the walkthrough located on Seiya Saiga. So all credit to them.', and its save-slot tree mirrors A's PC chart (slots 1-4 sit at A's ◆セーブ01-04). It prints 'Koharu’s' / 'Roka-nee’s'. Derivative."
         },
         {
           "url": "https://nookgaming.com/senren-banka-walkthrough-guide",
-          "assessment": "Not counted. Its route lists match いちゃいちゃNavi's paths option for option, plus a 巫-KANNAGI--style normal-end path. It also inserts options at menus where they cannot appear: 'If you say so…' after Vegetable gathering or Strike out on my own, and both 'Fishing' and 'Strike out on my own' in the Koharu/Roka list. So it is derivative and unreliable, not an independent walkthrough."
+          "assessment": "Not counted. Its route lists match いちゃいちゃNavi's paths option for option, plus a 巫-KANNAGI--style normal-end path. It also inserts options at menus where they cannot appear: 'If you say so…' after Vegetable gathering or Strike out on my own, and both 'Fishing' and 'Strike out on my own' in the Koharu/Roka list. Its labels 'Koharu's Smile' / 'Roka-nee's smile' are paraphrases and are not used. So it is derivative and unreliable, not an independent walkthrough."
         },
         {
           "url": "https://www.gameguidewebsite.com/post/qianlianwanhua.html",
@@ -276,13 +290,41 @@
         },
         {
           "url": "https://gamefaqs.gamespot.com/pc/187947-senren-banka",
-          "assessment": "The GameFAQs entry (PC/NS) has only Data, Q&A and Board; there are no guides."
+          "assessment": "The GameFAQs PC entry 187947 has only Data, Q&A and Board; there are no guides."
+        },
+        {
+          "url": "https://gamefaqs.gamespot.com/switch/366196-senren-banka/faqs",
+          "assessment": "GameFAQs Switch entry (publisher NekoNyan, release May 27, 2022), checked in a browser. The FAQs page lists no guides, only the 'Want to Write Your Own Guide?' prompt."
+        },
+        {
+          "url": "https://www.nintendoblast.com.br/2022/06/senren-banka-guia-de-finais.html",
+          "assessment": "Nintendo Blast 'Dicas e Truques: Senren Banka (Switch): guia de finais' (Portuguese, 2022-06-18). Its per-heroine lists are Chuee's English menu strings in Chuee's order (e.g. Tell her the truth … Believe in Koharu … Koharu's / Roka-nee's). A copy of Chuee, not an independent English walkthrough."
+        },
+        {
+          "url": "https://steamah.com/senren-banka-walkthrough-routes-endings/",
+          "assessment": "Repost signed 'By chuee' (2020-02-14 text, with 'Koharu’s smile' / 'Roka-nee’s smile'). Derivative."
+        },
+        {
+          "url": "https://qnnit.com/senren-banka-walkthrough-guide-for-all-endings/",
+          "assessment": "2020-10-30 repost (byline saadtariq) of Chuee's 2020-02-14 text, with the '…smile' labels. Derivative."
+        },
+        {
+          "url": "https://gamenow.news.blog/2020/02/14/senren-banka-guide-to-all-routes-and-endings/",
+          "assessment": "2020-02-14 repost of Chuee's guide text (same introduction and lists, with the '…smile' labels). Derivative."
+        },
+        {
+          "url": "https://www.magicgameworld.com/senren%EF%BC%8Abanka-all-routes-and-endings/",
+          "assessment": "Read in a browser (direct HTTP fetch refused with 403). Chuee's numbered lists ('7. Believe in Koharu', '9. Koharu’s smile', '9. Roka-nee’s smile'). Derivative."
+        },
+        {
+          "url": "https://cheatinfo.de/files/senrenbanka.htm",
+          "assessment": "Repost credited 'Written by chuee' (2020-02-14 text, with the '…smile' labels). Derivative."
         }
       ]
     }
   },
   "guide_target_resolution": "Caller-explicit target: the Japanese-language Nintendo Switch release that the user plays in Japanese. VNDB work v19073 (千恋＊万花 / Senren * Banka, Yuzusoft, 2016-07-29) was verified through the Kana API. VNDB lists two Switch releases. (1) r90190 is the 2022-05-27 download release by NekoNyan. VNDB's note says it is 'Based on r52360 without 18+ patch', i.e. the all-ages Steam release. Its external links include the Japanese Nintendo Store item D70010000046432. That store page lists maker NekoNyan, sales country JP, ダウンロード版, IARC 16+, languages 日本語/英語/中国語(簡体字/繁体字) and application ID 01005f80166fa000. The US store page shows the same application ID and release date 2022-05-27. (2) r106942 is the 2024-01-18 Limited Run Games cartridge package, an overseas physical edition. Guide A says the Switch version is download-only in Japan, with the package available only by overseas mail order. The Japanese-language Switch release the user owns is therefore r90190, which is pinned here with guide_target_origin caller_explicit. The PC original (r45245, 18+) is a different release. PC-based walkthroughs are used only for the story-branch menus, which guide A's Switch page shows to be identical on the Switch.",
-  "version_applicability": "Switch r90190 is NekoNyan's port of the all-ages Steam build (VNDB note). Guide A's Switch page says there are no additions in the console port and that its chart was checked on the Steam version. Compared with the PC original (r45245): (a) all H-scenes and their in-scene choices are absent. A's Switch page lists none; B and A's PC page list them only as H-scene choices, so they are omitted from every route. (b) The story-branch choices are identical in wording and order on A's Switch page, A's PC page, B and いちゃいちゃNavi. These are the eight common-route menus (1-1, 2-5, 3-2 ×3, 3-4, 3-6) plus the sub-route menu 見たい笑顔は……. (c) The route list is the same: four main heroines with no unlock condition, Koharu and Roka unlocked after any one main-heroine clear, and the normal end 俺たちの戦いは以下略. (d) After Story: on PC these are bonus scenarios added per heroine after a clear. A's PC page describes them as おまけHシナリオ, and all of their choices in A-PC and B are H-scene choices. A's Switch page has no After Story section. They are not guide sections, and whether the Switch title menu offers any choice-free After Story content is not documented in the inspected written Switch source (known gap). B's PC-only tip that the フローチャート/シーン鑑賞 handle Yoshino's 獣耳 scene variants concerns H-scene replay and does not apply.",
+  "version_applicability": "Switch r90190 is NekoNyan's port of the all-ages Steam build (VNDB note; A: 「Steam版からの移植で国内ではDL専売です。」). Guide A's Switch page prints a three-column header table: 最終更新日 | アップデート | CS版移植時の追加要素, with values 22/5/26 | 有 | 無. So A reports that the console port added nothing, but that the Switch release has received an update. A's chart was verified on the Steam build (「Steam版を元に攻略確認済み。」), not on Switch update data, so A does not cover what that update changed. No inspected source (A, B, いちゃいちゃNavi, Chaotic Notes, or any English page) reports any change to story choices from a Switch update. This is a residual, non-blocking version caveat. Compared with the PC original (r45245): (a) all H-scenes and their in-scene choices are absent. A's Switch page lists none; B and A's PC page list them only as H-scene choices, so they are omitted from every route. (b) The story-branch choices are identical in wording and order on A's Switch page, A's PC page, B and いちゃいちゃNavi. These are the eight common-route menus (1-1, 2-5, 3-2 ×4, 3-4, 3-6) plus the sub-route menu 見たい笑顔は……. (c) The route list is the same: four main heroines with no unlock condition, Koharu and Roka unlocked after any one main-heroine clear, and the normal end 俺たちの戦いは以下略. (d) After Story: on PC these are bonus scenarios added per heroine after a clear. A's PC page describes them as おまけHシナリオ, and all of their choices in A-PC and B are H-scene choices. A's Switch page has no After Story section. They are not guide sections, and whether the Switch title menu offers any choice-free After Story content is not documented in the inspected written Switch source (known gap). B's PC-only tip that the フローチャート/シーン鑑賞 handle Yoshino's 獣耳 scene variants concerns H-scene replay and does not apply.",
   "cover_selection": {
     "aspect": "square",
     "source": "Nintendo Store (Japan) squareHeroBanner of the exact download product D70010000046432 (千恋＊万花 ダウンロード版, publisher NEKONYAN, application ID 01005f80166fa000)",
@@ -294,9 +336,9 @@
     "reason": "The VNDB release r90190 has no images, and the Japanese Switch release is download-only, so it has no package front. The Japanese store offers two official images for this product: a 1024x1024 square banner (Murasame, with the 千恋＊万花 logo at bottom right) and a 1920x1080 hero banner. The square image is used because the strict priority is portrait > square > landscape, and in the full-bleed centered crop Murasame's face stays recognisable (part of the logo is cut). In the landscape banner both the logo and the face are cut. The 615x1000 VNDB portrait belongs to the separate 2024 Limited Run Games package (r106942) and is deliberately not used.",
     "cover_url": "https://store-jp.nintendo.com/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw66510828/products/D70010000046432/squareHeroBanner/dbcf1fea4d996319c0f75ed8ebb95c90dc68547df1d810fa747fce438c843e13.jpg"
   },
-  "english_ui_labels": "The English choice labels quoted in enGuide (e.g. “Tell her the truth”, “Pat her head”) are the official English-release menu strings as printed by Chuee's Steam guide and NookGaming. They are a translation aid only and are not evidence for any route fact.",
+  "english_ui_labels": "The English choice labels quoted in enGuide (e.g. “Tell her the truth”, “Pat her head”) are the official English-release menu strings as printed in Chuee's Steam guide (https://steamcommunity.com/sharedfiles/filedetails/?id=1997093244; posted 14 Feb 2020, updated 17 Feb 2020). The two sub-route labels at 「見たい笑顔は……」, “Koharu's” and “Roka-nee's” (koharu step 3, roka step 1), also come from Chuee's current text. The same strings appear in Otaku Lair, Nintendo Blast's Switch article, vnpaths, itemlevel, yekbot, thegamesedge and guidexon. NookGaming prints “Koharu's Smile” / “Roka-nee's smile”, a paraphrase that is not used. The early 2020-02-14 reposts of Chuee (gameplay.tips, steamah, gamenow.news.blog, cheatbook, cheatinfo.de, magicgameworld, qnnit) print “Koharu's smile” / “Roka-nee's smile”. That is consistent with Chuee shortening the labels in the 17 Feb 2020 update; the guide follows Chuee's current text. These labels are a translation aid only and are not evidence for any route fact.",
   "disagreements": "Tier dual_verified. Set A (誠也の部屋 Switch版) supplies the executable sequence, the saves and the ending labels for every section. Set B (巫-KANNAGI-, PC) independently prints the same option at the same menu for every choice step, so jpGuide2 holds B's literal everywhere except saves and loads (see step_source_alignment). いちゃいちゃNavi and Chaotic Notes add independent corroboration of the choice texts, the unlock rule and the branch logic. No independent English written walkthrough exists after the documented search: every English page traces back to A (Chuee and its reposts) or to Japanese guides (NookGaming), or is machine-translated. Literal differences: B prints the 2-5 option as 「どうだろ?」 with a half-width '?'. A, いちゃいちゃNavi and Chaotic Notes print 「どうだろ？」, so simpleJp uses the full-width form while jpGuide2 keeps B verbatim. B also uses half-width '?' in its scene titles (e.g. 廉太郎に任せる?); enGuide quotes those titles as B prints them. いちゃいちゃNavi spells the 3-2 scene title 「変じゃありませんか？」 against B's 「変ではありませんか?」; this is a flowchart scene title, not a choice, and is not used in simpleJp. いちゃいちゃNavi places 「見たい笑顔は……」 under CHAPTER3-6, while B (and the Steam JP copy of B) put it at 6-3; enGuide cites B's 6-3. Path differences, none contradictory: A's Yoshino path takes 小春の言葉を信じる at 3-4 so the same save can feed the Koharu/Roka section, while B's Yoshino chart takes ちょっと心配だ……. Both are valid because only Yoshino's two +1 choices (やっぱダメ, 朝武さんを安心させる) decide that route (A: affection 2 locks a route; Chaotic Notes' flag table). A reaches the sub-route through 釣り/やっぱダメ; B and いちゃいちゃNavi reach it through 単独行動. A reaches the normal end from its ◆セーブ03 (ちょっと心配だ…… → 変なことは言わない方がいいか); B uses 誤魔化す/都会の方かな/変じゃないよ/単独行動/言葉でお礼を言う/ちょっと心配だ……/変なことは言わない方がいいか. Every path leaves no heroine at 2, and the sources agree on the result. Order: A gives no explicit order. B recommends 以下略 → 芳乃 → 小春/芦花 (any order) → ムラサメ → 茉子 → レナ, which this guide follows; the normal end is played as a detour at the start of the Yoshino section. Chaotic Notes prefers 芳乃 → 芦花 → 小春 → 茉子 → ムラサメ → レナ (Murasame and Lena may be swapped). This is a preference difference only; no route locks another apart from the one-clear sub-route unlock. Saves: guide saves 2-6 are A's ◆セーブ01-05 (A-only, placeholder in jpGuide2). Guide save 1 is B's 「最初の選択肢まで進め、ルートの分岐用にセーブデータを残す。」 (B-only, placeholder in jpGuide1); it is the earliest documented save and is kept, but no section loads it. The normal-end detour's isLoad step quotes A's 「◆セーブ03から」. A uses that load to go from the Yoshino END to the normal END, while this guide uses it in the reverse order; it is the same branch point. Endings: A and B document no other choice-driven ending (no bad ends) for any route. Every main route ends with the same 3-6 menu; the branch itself is automatic. Version scope: see version_applicability. Known gap: After Story availability on Switch is undocumented in the inspected written sources.",
-  "generated_at": "2026-12-19T15:40:00+00:00",
+  "generated_at": "2026-12-19T16:10:00+00:00",
   "step_source_alignment": {
     "yoshino": [
       {
