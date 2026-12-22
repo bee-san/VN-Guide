@@ -32,6 +32,8 @@ This synchronizes the landing page and per-game bootstrap/manifest files from th
 
 To register a new title, create `<slug>/catalog.json` with `vndb_id`, `title`, `alttitle`, `cover_url`, `added_at`, and `guide_target` (the latter three as applicable), alongside `guide.json`, `research.json`, and routes; CI generates its HTML and manifest. The directory name is the slug. `has_guide` is derived from all routes having `reviewed: true`; do not set it manually. Existing `games.json` entries remain supported and can be migrated one title at a time.
 
+`famicom-tantei-club-2/` is a hand-written standalone page for a linear command-menu game. It has no `catalog.json` or `guide.json` on purpose, so the generator and apps that read guide data skip it. It is linked by hand from `templates/landing.html`.
+
 The post-merge workflow uses the built-in `GITHUB_TOKEN` to commit generated files and explicitly request a Pages rebuild through GitHub's API (`contents: write` and `pages: write`). Workflow-generated commits do not trigger branch-based Pages builds by themselves. No personal token, repository secret, or Pages publishing-source change is needed; verify the first post-merge rebuild succeeds.
 
 Research, guide authoring, corrections, and reviews are agent work, not generator-script work.

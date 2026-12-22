@@ -1,0 +1,913 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#121212">
+<meta name="description" content="Command-by-command walkthrough of the Japanese Switch version of Famicom Detective Club: The Girl Who Stands Behind, with furigana and English.">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" href="../favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="../icons/icon-180.png">
+<link rel="stylesheet" href="../style.css">
+<title>ファミコン探偵倶楽部 うしろに立つ少女 – VN Guide</title>
+<style>
+  /* style.css locks the page height for the route reader; this page scrolls. */
+  html, body { height: auto; overflow: visible; }
+  body { min-height: 100dvh; line-height: 1.5; }
+  .view-header { position: sticky; top: 0; z-index: 1; }
+  main { max-width: 600px; margin: 0 auto; padding: 16px; }
+  h1 { margin: 0 0 4px; font-size: 22px; line-height: 1.7; }
+  h2 { margin: 28px 0 8px; font-size: 17px; }
+  main p { margin: 0 0 10px; }
+  a { color: var(--accent); }
+  small, .sub, .gloss, .cen { color: #a0a0a0; }
+  rt { font-size: 0.55em; color: #b8b8b8; }
+  details { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; margin: 0 0 10px; }
+  summary { padding: 12px 14px; cursor: pointer; touch-action: manipulation; }
+  .chapter > summary { min-height: 64px; }
+  .ctitle { font-size: 18px; font-weight: 700; line-height: 1.8; }
+  .cen { display: block; font-size: 14px; }
+  .chapter[open] > summary { border-bottom: 1px solid var(--border); }
+  .chapter > :not(summary) { margin-left: 12px; margin-right: 12px; }
+  .vocab { margin-top: 12px; background: var(--bg); }
+  .words { margin: 0; padding: 0 14px 12px; }
+  .words div { display: flex; gap: 12px; padding: 6px 0; border-top: 1px solid var(--border); }
+  .words dt { flex: 0 0 42%; line-height: 1.9; }
+  .words dd { margin: 0; font-size: 14px; align-self: center; }
+  .chapter h3 { margin-top: 22px; margin-bottom: 4px; font-size: 17px; line-height: 1.8; }
+  .chapter h3 small { font-weight: 400; font-size: 13px; }
+  .who { display: block; font-size: 14px; font-weight: 400; color: #c8c8c8; }
+  .who::before { content: "Talking to: "; color: #a0a0a0; }
+  ol { padding: 0 0 0 26px; margin-top: 0; margin-bottom: 12px; }
+  li { padding: 8px 0 8px 4px; border-top: 1px solid var(--border); }
+  li::marker { color: #888; font-size: 13px; }
+  main li p { margin: 0; }
+  .jp { font-size: 17px; line-height: 2.1; }
+  .cmd { color: var(--accent); margin-right: 4px; }
+  .opt { display: inline-block; line-height: 1.9; padding: 0 7px; border: 1px solid var(--border); border-radius: 6px; background: var(--bg); }
+  .opt + .opt::before { content: none; }
+  .spot { border-style: dashed; border-color: #777; }
+  .answer { border-color: #7ed87e; color: #7ed87e; }
+  .n { color: #e6c84f; font-weight: 700; white-space: nowrap; }
+  .gloss { font-size: 13px; }
+  .note { font-size: 14px; line-height: 1.8; padding-left: 8px; border-left: 2px solid #555; }
+  .unv { color: #ff8888; }
+  .end { padding: 8px 0 12px; font-size: 14px; }
+  .key { padding: 0; list-style: none; font-size: 14px; }
+  .key li { border: 0; padding: 3px 0; line-height: 2; }
+  footer { max-width: 600px; margin: 0 auto; padding: 8px 16px 32px; font-size: 13px; color: #a0a0a0; }
+</style>
+</head>
+<body>
+<header class="view-header"><a href="../">‹ VN Guide</a><h3 lang="ja">うしろに立つ少女</h3></header>
+<main>
+<h1 lang="ja">ファミコン<span lang="ja"><ruby>探偵<rt>たんてい</rt></ruby><ruby>倶楽部<rt>くらぶ</rt></ruby></span> うしろ<span lang="ja">に<ruby>立<rt>た</rt></ruby>つ<ruby>少女<rt>しょうじょ</rt></ruby></span></h1>
+<p class="sub">Famicom Detective Club: The Girl Who Stands Behind. Nintendo Switch, Japanese text (2021).</p>
+<p>Every command you need, chapter by chapter. Chapters stay closed until you tap them. The word lists and steps give away that part of the story.</p>
+<p>There is one story, with no routes to choose between.</p>
+<h2>How to read the steps</h2>
+<ul class="key">
+<li><b class="cmd"><span lang="ja"><ruby>聞<rt>き</rt></ruby>く</span></b> A command. On its own, it means there is no topic list: just pick it.</li>
+<li><span class="opt"><span lang="ja"><ruby>洋子<rt>ようこ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="n">×2</span></span> A menu option, and how many times to pick it. Work from left to right.</li>
+<li><span class="opt spot"><span lang="ja"><ruby>色<rt>いろ</rt></ruby>の<ruby>違<rt>ちが</rt></ruby>う<ruby>壁<rt>かべ</rt></ruby></span></span> A spot to point the cursor at. This describes the place and may not be on screen as text.</li>
+<li><span class="opt answer"><span lang="ja"><ruby>浦部<rt>うらべ</rt></ruby></span></span> An answer or reply to choose.</li>
+</ul>
+<p>If a topic isn't in your menu yet, ask about the others, then use <span lang="ja"><ruby>考<rt>かんが</rt></ruby>える</span> and try again. Asking more than you need to is fine.</p>
+<p>To save, pick <span lang="ja"><ruby>調査<rt>ちょうさ</rt></ruby>やめる</span> when it is in the menu. <b>X</b> opens the text log and <b>B</b> hides the text box.</p>
+<details><summary>Commands</summary><dl class="words"><div><dt><span lang="ja"><ruby>移動<rt>いどう</rt></ruby>する</span></dt><dd>Go somewhere <small>(English version: Travel)</small></dd></div><div><dt><span lang="ja"><ruby>聞<rt>き</rt></ruby>く</span></dt><dd>Ask, listen <small>(English version: Talk)</small></dd></div><div><dt><span lang="ja"><ruby>呼<rt>よ</rt></ruby>ぶ</span></dt><dd>Call someone over <small>(English version: Call/Engage)</small></dd></div><div><dt><span lang="ja"><ruby>見<rt>み</rt></ruby>る・<ruby>調<rt>しら</rt></ruby>べる</span></dt><dd>Look at, examine <small>(English version: Look/Examine)</small></dd></div><div><dt><span lang="ja"><ruby>取<rt>と</rt></ruby>る</span></dt><dd>Take, pick up <small>(English version: Take)</small></dd></div><div><dt><span lang="ja"><ruby>見<rt>み</rt></ruby>せる</span></dt><dd>Show <small>(English version: Show)</small></dd></div><div><dt><span lang="ja"><ruby>開<rt>あ</rt></ruby>ける</span></dt><dd>Open <small>(English version: Open)</small></dd></div><div><dt><span lang="ja"><ruby>考<rt>かんが</rt></ruby>える</span></dt><dd>Think <small>(English version: Think)</small></dd></div><div><dt><span lang="ja"><ruby>推理<rt>すいり</rt></ruby>する</span></dt><dd>Go over the case, deduce <small>(English version: Speculate)</small></dd></div><div><dt><span lang="ja"><ruby>調査<rt>ちょうさ</rt></ruby>やめる</span></dt><dd>Stop investigating (this is how you save) <small>(English version: Quit Investigation)</small></dd></div></dl></details>
+<details><summary>Main characters</summary><dl class="words"><div><dt><span lang="ja"><ruby>主人公<rt>しゅじんこう</rt></ruby></span></dt><dd>You, Utsugi's assistant</dd></div><div><dt><span lang="ja"><ruby>空木<rt>うつぎ</rt></ruby> <ruby>俊介<rt>しゅんすけ</rt></ruby></span></dt><dd>Shunsuke Utsugi, private detective and your boss</dd></div><div><dt><span lang="ja"><ruby>橘<rt>たちばな</rt></ruby> あゆみ</span></dt><dd>Ayumi Tachibana, first-year student and Yoko's best friend</dd></div><div><dt><span lang="ja"><ruby>小島<rt>こじま</rt></ruby> <ruby>洋子<rt>ようこ</rt></ruby></span></dt><dd>Yoko Kojima, first-year student, the victim</dd></div><div><dt><span lang="ja"><ruby>小島<rt>こじま</rt></ruby> <ruby>秋江<rt>あきえ</rt></ruby></span></dt><dd>Akie Kojima, Yoko's mother</dd></div><div><dt><span lang="ja"><ruby>日比野<rt>ひびの</rt></ruby> <ruby>達也<rt>たつや</rt></ruby></span></dt><dd>Tatsuya Hibino, English teacher, Yoko's homeroom teacher</dd></div><div><dt><span lang="ja"><ruby>駒田<rt>こまだ</rt></ruby> <ruby>哲治<rt>てつぢ</rt></ruby></span></dt><dd>Tetsuji Komada, art teacher</dd></div><div><dt><span lang="ja"><ruby>葉山<rt>はやま</rt></ruby> <ruby>久子<rt>ひさこ</rt></ruby></span></dt><dd>Hisako Hayama, biology teacher</dd></div><div><dt><span lang="ja"><ruby>浦部<rt>うらべ</rt></ruby> <ruby>忠志<rt>ただし</rt></ruby></span></dt><dd>Tadashi Urabe, principal</dd></div><div><dt><span lang="ja"><ruby>田崎<rt>たざき</rt></ruby> <ruby>敏夫<rt>としお</rt></ruby></span></dt><dd>Toshio Tazaki, school caretaker</dd></div><div><dt><span lang="ja"><ruby>丸山<rt>まるやま</rt></ruby><ruby>警部<rt>けいぶ</rt></ruby></span></dt><dd>Inspector Maruyama, police</dd></div></dl></details>
+<h2>Walkthrough</h2>
+<details class="chapter" id="ch0">
+<summary><span class="ctitle"><span lang="ja">プロローグ</span></span><span class="cen">Prologue</span></summary>
+<details class="vocab"><summary>Words in this chapter</summary><dl class="words"><div><dt><span lang="ja"><ruby>喫茶店<rt>きっさてん</rt></ruby></span></dt><dd>café</dd></div><div><dt><span lang="ja"><ruby>男<rt>おとこ</rt></ruby></span></dt><dd>man</dd></div><div><dt><span lang="ja"><ruby>自分<rt>じぶん</rt></ruby></span></dt><dd>oneself, me</dd></div><div><dt><span lang="ja"><ruby>名前<rt>なまえ</rt></ruby></span></dt><dd>name</dd></div><div><dt><span lang="ja"><ruby>決定<rt>けってい</rt></ruby></span></dt><dd>decision; confirm</dd></div></dl></details>
+<h3><span lang="ja"><ruby>喫茶店<rt>きっさてん</rt></ruby></span> <small>Café</small><span class="who"><span lang="ja"><ruby>男<rt>おとこ</rt></ruby></span> the stranger</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt"><ruby>男<rt>おとこ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>自分<rt>じぶん</rt></ruby>の<ruby>事<rt>こと</rt></ruby> <span class="n">×2</span></span> <span class="opt"><ruby>男<rt>おとこ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span></p><p class="gloss">Ask: the man → yourself ×2 → the man</p><p class="note">AppMedia just picks <span lang="ja"><ruby>男<rt>おとこ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> three times. Either way works.</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>考<rt>かんが</rt></ruby>える</b></p><p class="gloss">Think</p><p class="note">You are asked for your name. There is no right answer: type any name you like. It can also be carried over from <span lang="ja"><ruby>消<rt>き</rt></ruby>えた<ruby>後継者<rt>こうけいしゃ</rt></ruby></span> save data.</p></li>
+</ol>
+</details>
+<details class="chapter" id="ch1">
+<summary><span class="ctitle"><span lang="ja"><ruby>第<rt>だい</rt></ruby>1<ruby>章<rt>しょう</rt></ruby></span> <span lang="ja">ある<ruby>少女<rt>しょうじょ</rt></ruby>の<ruby>死<rt>し</rt></ruby></span></span><span class="cen">One Girl's Death</span></summary>
+<details class="vocab"><summary>Words in this chapter</summary><dl class="words"><div><dt><span lang="ja"><ruby>河原<rt>かわら</rt></ruby></span></dt><dd>dry riverbed, riverbank</dd></div><div><dt><span lang="ja"><ruby>被害者<rt>ひがいしゃ</rt></ruby></span></dt><dd>victim</dd></div><div><dt><span lang="ja"><ruby>死因<rt>しいん</rt></ruby></span></dt><dd>cause of death</dd></div><div><dt><span lang="ja"><ruby>死亡時間<rt>しぼうじかん</rt></ruby></span></dt><dd>time of death</dd></div><div><dt><span lang="ja"><ruby>発見場所<rt>はっけんばしょ</rt></ruby></span></dt><dd>place where (the body) was found</dd></div><div><dt><span lang="ja"><ruby>検死官<rt>けんしかん</rt></ruby></span></dt><dd>coroner</dd></div><div><dt><span lang="ja"><ruby>手帳<rt>てちょう</rt></ruby></span></dt><dd>small notebook; here also a student ID booklet (<span lang="ja"><ruby>生徒手帳<rt>せいとてちょう</rt></ruby></span>)</dd></div><div><dt><span lang="ja"><ruby>担任<rt>たんにん</rt></ruby></span></dt><dd>homeroom teacher</dd></div><div><dt><span lang="ja">アリバイ</span></dt><dd>alibi</dd></div><div><dt><span lang="ja"><ruby>探偵<rt>たんてい</rt></ruby>クラブ</span></dt><dd>detective club</dd></div><div><dt><span lang="ja"><ruby>噂<rt>うわさ</rt></ruby></span></dt><dd>rumour</dd></div><div><dt><span lang="ja"><ruby>行方不明<rt>ゆくえふめい</rt></ruby></span></dt><dd>missing (person)</dd></div></dl></details>
+<h3><span lang="ja"><ruby>河原<rt>かわら</rt></ruby></span> <small>Riverbank</small><span class="who"><span lang="ja"><ruby>警官<rt>けいかん</rt></ruby></span> police officer</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt"><ruby>被害者<rt>ひがいしゃ</rt></ruby></span> <span class="opt"><ruby>死因<rt>しいん</rt></ruby></span> <span class="opt"><ruby>死亡時間<rt>しぼうじかん</rt></ruby></span> <span class="opt"><ruby>気<rt>き</rt></ruby>づいた<ruby>事<rt>こと</rt></ruby></span></p><p class="gloss">Ask: the victim → cause of death → time of death → anything they noticed</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>考<rt>かんが</rt></ruby>える</b></p><p class="gloss">Think</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b></p><p class="gloss">Ask</p><p class="note">The officer has nothing more to say.</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>見<rt>み</rt></ruby>る・<ruby>調<rt>しら</rt></ruby>べる</b> <span class="opt">どこ？</span> <span class="opt spot">ブルーシート</span></p><p class="gloss">Look: blue tarpaulin</p><p class="note">Only AppMedia (and the English guide) list this step. Skip it if <span lang="ja"><ruby>発見場所<rt>はっけんばしょ</rt></ruby></span> is already in the menu.</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>見<rt>み</rt></ruby>る・<ruby>調<rt>しら</rt></ruby>べる</b> <span class="opt"><ruby>発見場所<rt>はっけんばしょ</rt></ruby></span></p><p class="gloss">Look: where it was found</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>見<rt>み</rt></ruby>る・<ruby>調<rt>しら</rt></ruby>べる</b> <span class="opt">どこ？</span> <span class="opt spot">ゴミ（ビニール<ruby>袋<rt>ぶくろ</rt></ruby>）</span></p><p class="gloss">Look: rubbish (plastic bag)</p><p class="note">The plastic bag on the left of the screen.</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>取<rt>と</rt></ruby>る</b> <span class="opt"><ruby>手帳<rt>てちょう</rt></ruby></span></p><p class="gloss">Take: the booklet</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>見<rt>み</rt></ruby>る・<ruby>調<rt>しら</rt></ruby>べる</b> <span class="opt"><ruby>手帳<rt>てちょう</rt></ruby></span></p><p class="gloss">Look: the booklet</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>見<rt>み</rt></ruby>る・<ruby>調<rt>しら</rt></ruby>べる</b> <span class="opt"><ruby>被害者<rt>ひがいしゃ</rt></ruby></span></p><p class="gloss">Look: the victim</p><p class="note">Takes you back to the body.</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>取<rt>と</rt></ruby>る</b> <span class="opt">なに？</span> <span class="opt spot"><ruby>首元<rt>くびもと</rt></ruby></span></p><p class="gloss">Take: her neck</p><p class="note">The hair on her neck. No label appears when the cursor is on it.</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>見<rt>み</rt></ruby>る・<ruby>調<rt>しら</rt></ruby>べる</b> <span class="opt">どこ？</span> <span class="opt spot"><ruby>首元<rt>くびもと</rt></ruby></span></p><p class="gloss">Look: her neck</p><p class="note">The mark on her neck. A girl arrives.</p></li>
+</ol>
+<h3><span lang="ja"><ruby>河原<rt>かわら</rt></ruby></span> <small>Riverbank</small><span class="who"><span lang="ja"><ruby>少女<rt>しょうじょ</rt></ruby></span> the girl</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt"><ruby>名前<rt>なまえ</rt></ruby></span> <span class="opt"><ruby>洋子<rt>ようこ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>気<rt>き</rt></ruby>づいた<ruby>事<rt>こと</rt></ruby></span></p><p class="gloss">Ask: name → Yoko → anything they noticed</p><p class="note">A man arrives.</p></li>
+</ol>
+<h3><span lang="ja"><ruby>河原<rt>かわら</rt></ruby></span> <small>Riverbank</small><span class="who"><span lang="ja"><ruby>日比野<rt>ひびの</rt></ruby></span> Mr Hibino</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt"><ruby>名前<rt>なまえ</rt></ruby></span> <span class="opt"><ruby>洋子<rt>ようこ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span></p><p class="gloss">Ask: name → Yoko</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>考<rt>かんが</rt></ruby>える</b></p><p class="gloss">Think</p><p class="note">Utsugi calls you away.</p></li>
+</ol>
+<h3><span lang="ja"><ruby>空木<rt>うつぎ</rt></ruby><ruby>探偵<rt>たんてい</rt></ruby><ruby>事務所<rt>じむしょ</rt></ruby></span> <small>Utsugi Detective Agency</small><span class="who"><span lang="ja">あゆみ</span> Ayumi</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>呼<rt>よ</rt></ruby>ぶ</b> <span class="opt"><ruby>少女<rt>しょうじょ</rt></ruby></span></p><p class="gloss">Call: the girl</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt"><ruby>名前<rt>なまえ</rt></ruby></span> <span class="opt"><ruby>洋子<rt>ようこ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt">あゆみの<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>気<rt>き</rt></ruby>づいた<ruby>事<rt>こと</rt></ruby></span> <span class="opt">アリバイ</span> <span class="opt"><ruby>洋子<rt>ようこ</rt></ruby>の<ruby>事<rt>こと</rt></ruby> <span class="n">×2</span></span> <span class="opt"><ruby>探偵<rt>たんてい</rt></ruby>クラブ</span> <span class="opt"><ruby>洋子<rt>ようこ</rt></ruby>の<ruby>事<rt>こと</rt></ruby> <span class="n">×2</span></span></p><p class="gloss">Ask: name → Yoko → Ayumi → anything they noticed → alibi → Yoko ×2 → the detective club → Yoko ×2</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt answer">ありがとう。よく<ruby>分<rt>わ</rt></ruby>かりました</span></p><p class="gloss">Ask, then answer: “Thank you. I understand.”</p><p class="note">Pick this reply. It unlocks <span lang="ja"><ruby>手帳<rt>てちょう</rt></ruby>を<ruby>見<rt>み</rt></ruby>る</span> (your case notes) in the ＋ menu.</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>考<rt>かんが</rt></ruby>える</b></p><p class="gloss">Think</p><p class="note">Utsugi speaks to you. If he doesn't, use <span lang="ja"><ruby>呼<rt>よ</rt></ruby>ぶ</span> → <span lang="ja"><ruby>空木<rt>うつぎ</rt></ruby></span>.</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>移動<rt>いどう</rt></ruby>する</b> <span class="opt"><ruby>洋子<rt>ようこ</rt></ruby>の<ruby>家<rt>いえ</rt></ruby></span></p><p class="gloss">Go: Yoko's house</p></li>
+</ol>
+<h3><span lang="ja"><ruby>洋子<rt>ようこ</rt></ruby>の<ruby>家<rt>いえ</rt></ruby></span> <small>Yoko's house</small><span class="who"><span lang="ja"><ruby>洋子<rt>ようこ</rt></ruby>の<ruby>母<rt>はは</rt></ruby></span> Yoko's mother</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt">アリバイ</span> <span class="opt"><ruby>洋子<rt>ようこ</rt></ruby>の<ruby>事<rt>こと</rt></ruby> <span class="n">×3</span></span> <span class="opt"><ruby>気<rt>き</rt></ruby>づいた<ruby>事<rt>こと</rt></ruby> <span class="n">×2</span></span></p><p class="gloss">Ask: alibi → Yoko ×3 → anything they noticed ×2</p><p class="note">Ayumi speaks to you and you go to the school.</p></li>
+</ol>
+<h3><span lang="ja"><ruby>丑美津高校<rt>うしみつこうこう</rt></ruby></span> <small>Ushimitsu High School</small><span class="who"><span lang="ja">あゆみ</span> Ayumi</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b></p><p class="gloss">Ask</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt"><ruby>洋子<rt>ようこ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>噂<rt>うわさ</rt></ruby></span> <span class="opt"><ruby>学校<rt>がっこう</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>気<rt>き</rt></ruby>づいた<ruby>事<rt>こと</rt></ruby></span></p><p class="gloss">Ask: Yoko → the rumour → the school → anything they noticed</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b></p><p class="gloss">Ask</p><p class="note">Ayumi leaves.</p></li>
+</ol>
+<h3><span lang="ja"><ruby>丑美津高校<rt>うしみつこうこう</rt></ruby></span> <small>Ushimitsu High School</small><span class="who"><span lang="ja"><ruby>生徒<rt>せいと</rt></ruby></span> student</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>見<rt>み</rt></ruby>る・<ruby>調<rt>しら</rt></ruby>べる</b> <span class="opt">あたり</span></p><p class="gloss">Look: around you</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>呼<rt>よ</rt></ruby>ぶ</b></p><p class="gloss">Call</p><p class="note">Two students come over.</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b></p><p class="gloss">Ask</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt"><ruby>噂<rt>うわさ</rt></ruby> <span class="n">×2</span></span> <span class="opt">うしろの<ruby>少女<rt>しょうじょ</rt></ruby> <span class="n">×3</span></span> <span class="opt"><ruby>気<rt>き</rt></ruby>づいた<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>学校<rt>がっこう</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>駒田<rt>こまだ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span></p><p class="gloss">Ask: the rumour ×2 → the girl behind ×3 → anything they noticed → the school → Komada</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>移動<rt>いどう</rt></ruby>する</b> <span class="opt"><ruby>美術室<rt>びじゅつしつ</rt></ruby></span></p><p class="gloss">Go: art room</p><p class="note">Available once both students have left.</p></li>
+</ol>
+<h3><span lang="ja"><ruby>美術室<rt>びじゅつしつ</rt></ruby></span> <small>Art room</small><span class="who"><span lang="ja"><ruby>駒田<rt>こまだ</rt></ruby></span> Mr Komada</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt">うしろの<ruby>少女<rt>しょうじょ</rt></ruby> <span class="n">×2–3</span></span> <span class="opt"><ruby>学校<rt>がっこう</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>行方不明<rt>ゆくえふめい</rt></ruby> <span class="n">×2</span></span> <span class="opt"><ruby>気<rt>き</rt></ruby>づいた<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>洋子<rt>ようこ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span></p><p class="gloss">Ask: the girl behind ×2–3 → the school → the missing person ×2 → anything they noticed → Yoko</p><p class="note">The school bell rings.</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>移動<rt>いどう</rt></ruby>する</b> <span class="opt"><ruby>空木<rt>うつぎ</rt></ruby><ruby>探偵<rt>たんてい</rt></ruby><ruby>事務所<rt>じむしょ</rt></ruby></span></p><p class="gloss">Go: Utsugi Detective Agency</p></li>
+</ol>
+<h3><span lang="ja"><ruby>空木<rt>うつぎ</rt></ruby><ruby>探偵<rt>たんてい</rt></ruby><ruby>事務所<rt>じむしょ</rt></ruby></span> <small>Utsugi Detective Agency</small><span class="who"><span lang="ja"><ruby>空木<rt>うつぎ</rt></ruby></span> Mr Utsugi</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>推理<rt>すいり</rt></ruby>する</b></p><p class="gloss">Deduce</p><p class="note">Utsugi leaves the room.</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>考<rt>かんが</rt></ruby>える</b></p><p class="gloss">Think</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>呼<rt>よ</rt></ruby>ぶ</b> <span class="opt"><ruby>空木<rt>うつぎ</rt></ruby></span></p><p class="gloss">Call: Utsugi</p><p class="note">Repeat until he comes back.</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>取<rt>と</rt></ruby>る</b></p><p class="gloss">Take</p><p class="note">You get Yoko's student ID booklet.</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>移動<rt>いどう</rt></ruby>する</b> <span class="opt"><ruby>美術室<rt>びじゅつしつ</rt></ruby></span></p><p class="gloss">Go: art room</p><p class="note">The next day. <span lang="ja"><ruby>学校<rt>がっこう</rt></ruby>の<ruby>前<rt>まえ</rt></ruby></span> also starts chapter 2.</p></li>
+</ol>
+</details>
+<details class="chapter" id="ch2">
+<summary><span class="ctitle"><span lang="ja"><ruby>第<rt>だい</rt></ruby>2<ruby>章<rt>しょう</rt></ruby></span> <span lang="ja"><ruby>謎<rt>なぞ</rt></ruby>の<ruby>言葉<rt>ことば</rt></ruby></span></span><span class="cen">The Puzzling Words</span></summary>
+<details class="vocab"><summary>Words in this chapter</summary><dl class="words"><div><dt><span lang="ja"><ruby>謎<rt>なぞ</rt></ruby></span></dt><dd>mystery, riddle</dd></div><div><dt><span lang="ja"><ruby>言葉<rt>ことば</rt></ruby></span></dt><dd>word, words</dd></div><div><dt><span lang="ja"><ruby>生徒<rt>せいと</rt></ruby></span></dt><dd>student, pupil</dd></div><div><dt><span lang="ja"><ruby>旧校舎<rt>きゅうこうしゃ</rt></ruby></span></dt><dd>old school building</dd></div><div><dt><span lang="ja"><ruby>違<rt>ちが</rt></ruby>う</span></dt><dd>to be different</dd></div><div><dt><span lang="ja"><ruby>壁<rt>かべ</rt></ruby></span></dt><dd>wall</dd></div><div><dt><span lang="ja"><ruby>廊下<rt>ろうか</rt></ruby></span></dt><dd>corridor</dd></div><div><dt><span lang="ja"><ruby>鏡<rt>かがみ</rt></ruby></span></dt><dd>mirror</dd></div><div><dt><span lang="ja"><ruby>職員会議<rt>しょくいんかいぎ</rt></ruby></span></dt><dd>staff meeting</dd></div><div><dt><span lang="ja"><ruby>用務員<rt>ようむいん</rt></ruby></span></dt><dd>school caretaker</dd></div></dl></details>
+<h3><span lang="ja"><ruby>美術室<rt>びじゅつしつ</rt></ruby></span> <small>Art room</small></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>呼<rt>よ</rt></ruby>ぶ</b> <span class="opt"><ruby>駒田<rt>こまだ</rt></ruby></span></p><p class="gloss">Call: Komada</p><p class="note">He isn't here.</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>移動<rt>いどう</rt></ruby>する</b> <span class="opt"><ruby>学校<rt>がっこう</rt></ruby>の<ruby>前<rt>まえ</rt></ruby></span></p><p class="gloss">Go: front of the school</p></li>
+</ol>
+<h3><span lang="ja"><ruby>昇降口前<rt>しょうこうぐちまえ</rt></ruby></span> <small>School entrance</small><span class="who"><span lang="ja"><ruby>生徒<rt>せいと</rt></ruby></span> student</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>呼<rt>よ</rt></ruby>ぶ</b> <span class="opt">あたりの<ruby>生徒<rt>せいと</rt></ruby></span></p><p class="gloss">Call: a student nearby</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt"><ruby>駒田<rt>こまだ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt">うしろの<ruby>少女<rt>しょうじょ</rt></ruby></span></p><p class="gloss">Ask: Komada → the girl behind</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>見<rt>み</rt></ruby>せる</b> <span class="opt"><ruby>洋子<rt>ようこ</rt></ruby>の<ruby>手帳<rt>てちょう</rt></ruby></span></p><p class="gloss">Show: Yoko's ID booklet</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt"><ruby>洋子<rt>ようこ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span></p><p class="gloss">Ask: Yoko</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b></p><p class="gloss">Ask</p><p class="note">The student leaves.</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>移動<rt>いどう</rt></ruby>する</b> <span class="opt"><ruby>旧校舎<rt>きゅうこうしゃ</rt></ruby></span></p><p class="gloss">Go: old school building</p></li>
+</ol>
+<h3><span lang="ja"><ruby>旧校舎<rt>きゅうこうしゃ</rt></ruby></span> <small>Old school building</small><span class="who"><span lang="ja"><ruby>田崎<rt>たざき</rt></ruby></span> Mr Tazaki</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>見<rt>み</rt></ruby>る・<ruby>調<rt>しら</rt></ruby>べる</b> <span class="opt">どこ？</span> <span class="opt spot"><ruby>色<rt>いろ</rt></ruby>の<ruby>違<rt>ちが</rt></ruby>う<ruby>壁<rt>かべ</rt></ruby></span></p><p class="gloss">Look: the wall that is a different colour</p><p class="note">Someone appears. If a student was still at the entrance, you have to check the wall twice.</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>見<rt>み</rt></ruby>せる</b> <span class="opt"><ruby>洋子<rt>ようこ</rt></ruby>の<ruby>手帳<rt>てちょう</rt></ruby></span></p><p class="gloss">Show: Yoko's ID booklet</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt"><ruby>男<rt>おとこ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>洋子<rt>ようこ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span></p><p class="gloss">Ask: the man → Yoko</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>見<rt>み</rt></ruby>せる</b> <span class="opt"><ruby>洋子<rt>ようこ</rt></ruby>の<ruby>手帳<rt>てちょう</rt></ruby></span></p><p class="gloss">Show: Yoko's ID booklet</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b></p><p class="gloss">Ask</p><p class="note">He leaves.</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>考<rt>かんが</rt></ruby>える</b></p><p class="gloss">Think</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>移動<rt>いどう</rt></ruby>する</b> <span class="opt"><ruby>学校<rt>がっこう</rt></ruby>の<ruby>前<rt>まえ</rt></ruby></span></p><p class="gloss">Go: front of the school</p></li>
+</ol>
+<h3><span lang="ja"><ruby>校門<rt>こうもん</rt></ruby></span> <small>School gate</small></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>見<rt>み</rt></ruby>る・<ruby>調<rt>しら</rt></ruby>べる</b> <span class="opt">あたり</span></p><p class="gloss">Look: around you</p><p class="note">You spot Ayumi.</p></li>
+</ol>
+<h3><span lang="ja"><ruby>廊下<rt>ろうか</rt></ruby>の<ruby>鏡前<rt>かがみまえ</rt></ruby></span> <small>In front of the corridor mirror</small><span class="who"><span lang="ja">あゆみ</span> Ayumi</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt"><ruby>洋子<rt>ようこ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt">うしろの<ruby>少女<rt>しょうじょ</rt></ruby></span> <span class="opt"><ruby>田崎<rt>たざき</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span></p><p class="gloss">Ask: Yoko → the girl behind → Tazaki</p><p class="note">AppMedia uses <span lang="ja"><ruby>洋子<rt>ようこ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> → <span lang="ja"><ruby>気<rt>き</rt></ruby>づいた<ruby>事<rt>こと</rt></ruby></span> instead, and says it only works in that order.</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>見<rt>み</rt></ruby>る・<ruby>調<rt>しら</rt></ruby>べる</b> <span class="opt">あたり</span> <span class="opt">あゆみ</span></p><p class="gloss">Look: around you → Ayumi</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>考<rt>かんが</rt></ruby>える</b></p><p class="gloss">Think</p><p class="note">Ayumi remembers something.</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt"><ruby>洋子<rt>ようこ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span></p><p class="gloss">Ask: Yoko</p><p class="note">The bell rings.</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>移動<rt>いどう</rt></ruby>する</b> <span class="opt"><ruby>美術室<rt>びじゅつしつ</rt></ruby></span></p><p class="gloss">Go: art room</p><p class="note">You don't need to show Ayumi the ID booklet. If you do, pick <span lang="ja">「<ruby>見<rt>み</rt></ruby>せない<ruby>方<rt>ほう</rt></ruby>がいい。」</span>. If you gave it to her, go back to the mirror and get it from her: you need it in the art room.</p></li>
+</ol>
+<h3><span lang="ja"><ruby>美術室<rt>びじゅつしつ</rt></ruby></span> <small>Art room</small><span class="who"><span lang="ja"><ruby>駒田<rt>こまだ</rt></ruby></span> Mr Komada</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>見<rt>み</rt></ruby>せる</b> <span class="opt"><ruby>洋子<rt>ようこ</rt></ruby>の<ruby>手帳<rt>てちょう</rt></ruby></span></p><p class="gloss">Show: Yoko's ID booklet</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt"><ruby>田崎<rt>たざき</rt></ruby>の<ruby>事<rt>こと</rt></ruby> <span class="n">×2</span></span> <span class="opt"><ruby>気<rt>き</rt></ruby>づいた<ruby>事<rt>こと</rt></ruby></span> <span class="opt">しのぶの<ruby>事<rt>こと</rt></ruby></span></p><p class="gloss">Ask: Tazaki ×2 → anything they noticed → Shinobu</p><p class="note">If <span lang="ja">しのぶの<ruby>事<rt>こと</rt></ruby></span> doesn't appear, ask <span lang="ja">うしろの<ruby>少女<rt>しょうじょ</rt></ruby></span>.</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>移動<rt>いどう</rt></ruby>する</b> <span class="opt"><ruby>空木<rt>うつぎ</rt></ruby><ruby>探偵<rt>たんてい</rt></ruby><ruby>事務所<rt>じむしょ</rt></ruby></span></p><p class="gloss">Go: Utsugi Detective Agency</p></li>
+</ol>
+<h3><span lang="ja"><ruby>空木<rt>うつぎ</rt></ruby><ruby>探偵<rt>たんてい</rt></ruby><ruby>事務所<rt>じむしょ</rt></ruby></span> <small>Utsugi Detective Agency</small><span class="who"><span lang="ja"><ruby>空木<rt>うつぎ</rt></ruby></span> Mr Utsugi</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>推理<rt>すいり</rt></ruby>する</b></p><p class="gloss">Deduce</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>考<rt>かんが</rt></ruby>える</b></p><p class="gloss">Think</p></li>
+</ol>
+</details>
+<details class="chapter" id="ch3">
+<summary><span class="ctitle"><span lang="ja"><ruby>第<rt>だい</rt></ruby>3<ruby>章<rt>しょう</rt></ruby></span> <span lang="ja"><ruby>金田事件<rt>かねだじけん</rt></ruby></span></span><span class="cen">The Kaneda Case</span></summary>
+<details class="vocab"><summary>Words in this chapter</summary><dl class="words"><div><dt><span lang="ja"><ruby>事件<rt>じけん</rt></ruby></span></dt><dd>case, incident</dd></div><div><dt><span lang="ja"><ruby>警察署<rt>けいさつしょ</rt></ruby></span></dt><dd>police station</dd></div><div><dt><span lang="ja"><ruby>婦警<rt>ふけい</rt></ruby></span></dt><dd>policewoman</dd></div><div><dt><span lang="ja"><ruby>刑事<rt>けいじ</rt></ruby></span></dt><dd>police detective</dd></div><div><dt><span lang="ja"><ruby>時効<rt>じこう</rt></ruby></span></dt><dd>statute of limitations</dd></div><div><dt><span lang="ja">スナック</span></dt><dd>small bar with a hostess</dd></div><div><dt><span lang="ja"><ruby>少女<rt>しょうじょ</rt></ruby>たち</span></dt><dd>the girls</dd></div><div><dt><span lang="ja"><ruby>金田<rt>かねだ</rt></ruby> <ruby>源治郎<rt>げんじろう</rt></ruby></span></dt><dd>Genjiro Kaneda, murdered 15 years ago</dd></div><div><dt><span lang="ja"><ruby>金田<rt>かねだ</rt></ruby> <ruby>五郎<rt>ごろう</rt></ruby></span></dt><dd>Goro Kaneda, his son</dd></div><div><dt><span lang="ja"><ruby>浅川<rt>あさかわ</rt></ruby> しのぶ</span></dt><dd>Shinobu Asakawa</dd></div><div><dt><span lang="ja"><ruby>内田<rt>うちだ</rt></ruby> <ruby>輝彦<rt>てるひこ</rt></ruby></span></dt><dd>Teruhiko Uchida</dd></div></dl></details>
+<h3><span lang="ja"><ruby>警察署<rt>けいさつしょ</rt></ruby></span> <small>Police station</small><span class="who"><span lang="ja"><ruby>婦警<rt>ふけい</rt></ruby></span> policewoman</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b></p><p class="gloss">Ask</p><p class="note">She fetches Inspector Maruyama. Don't keep examining her: doing it several times sets off a special event.</p></li>
+</ol>
+<h3><span lang="ja"><ruby>警察署<rt>けいさつしょ</rt></ruby></span> <small>Police station</small><span class="who"><span lang="ja"><ruby>丸山<rt>まるやま</rt></ruby></span> Inspector Maruyama</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt"><ruby>金田事件<rt>かねだじけん</rt></ruby></span> <span class="opt"><ruby>源治郎<rt>げんじろう</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>死因<rt>しいん</rt></ruby></span> <span class="opt">スナック</span> <span class="opt"><ruby>源治郎<rt>げんじろう</rt></ruby>の<ruby>事<rt>こと</rt></ruby> <span class="n">×3</span></span> <span class="opt"><ruby>五郎<rt>ごろう</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt">スナック</span> <span class="opt"><ruby>少女<rt>しょうじょ</rt></ruby>たち</span> <span class="opt">しのぶの<ruby>事<rt>こと</rt></ruby></span></p><p class="gloss">Ask: the Kaneda case → Genjiro → cause of death → the bar → Genjiro ×3 → Goro → the bar → the girls → Shinobu</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>考<rt>かんが</rt></ruby>える</b> <span class="opt answer"><ruby>金田<rt>かねだ</rt></ruby><ruby>五郎<rt>ごろう</rt></ruby></span> <span class="opt answer"><ruby>金田<rt>かねだ</rt></ruby><ruby>源治郎<rt>げんじろう</rt></ruby></span> <span class="opt answer"><ruby>浅川<rt>あさかわ</rt></ruby>しのぶ</span> <span class="opt answer"><ruby>浅川<rt>あさかわ</rt></ruby>しのぶ</span></p><p class="gloss">Think, then answer: Goro Kaneda → Genjiro Kaneda → Shinobu Asakawa → Shinobu Asakawa</p><p class="note">Fill the four <span lang="ja">【　】</span> in this order. Roughly: she was waiting for <span lang="ja">【　】</span> to come back; the killer stabbed <span lang="ja">【　】</span>; hearing a noise, <span lang="ja">【　】</span> ran to the scene; <span lang="ja">【　】</span> was hurt by the killer, or…</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt">しのぶの<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>五郎<rt>ごろう</rt></ruby>の<ruby>事<rt>こと</rt></ruby> <span class="n">×2</span></span> <span class="opt"><ruby>車<rt>くるま</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>内田<rt>うちだ</rt></ruby>の<ruby>事<rt>こと</rt></ruby> <span class="n">×2</span></span></p><p class="gloss">Ask: Shinobu → Goro ×2 → the car → Uchida ×2</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>考<rt>かんが</rt></ruby>える</b></p><p class="gloss">Think</p><p class="note"><b class=unv>Unverified</b> If you use <span lang="ja"><ruby>聞<rt>き</rt></ruby>く</span> again before <span lang="ja"><ruby>考<rt>かんが</rt></ruby>える</span>, the English version asks if you need to hear it again (“It's alright. I've got it in my notes.”). No Japanese Switch source gives the Japanese text.</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>移動<rt>いどう</rt></ruby>する</b> <span class="opt"><ruby>空木<rt>うつぎ</rt></ruby><ruby>探偵<rt>たんてい</rt></ruby><ruby>事務所<rt>じむしょ</rt></ruby></span></p><p class="gloss">Go: Utsugi Detective Agency</p></li>
+</ol>
+<h3><span lang="ja"><ruby>空木<rt>うつぎ</rt></ruby><ruby>探偵<rt>たんてい</rt></ruby><ruby>事務所<rt>じむしょ</rt></ruby></span> <small>Utsugi Detective Agency</small></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>推理<rt>すいり</rt></ruby>する</b></p><p class="gloss">Deduce</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>考<rt>かんが</rt></ruby>える</b> <span class="n">×2</span></p><p class="gloss">Think ×2</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>移動<rt>いどう</rt></ruby>する</b> <span class="opt"><ruby>学校<rt>がっこう</rt></ruby>の<ruby>前<rt>まえ</rt></ruby></span></p><p class="gloss">Go: front of the school</p><p class="note">The next day.</p></li>
+</ol>
+</details>
+<details class="chapter" id="ch4">
+<summary><span class="ctitle"><span lang="ja"><ruby>第<rt>だい</rt></ruby>4<ruby>章<rt>しょう</rt></ruby></span> <span lang="ja">うしろの<ruby>少女<rt>しょうじょ</rt></ruby></span></span><span class="cen">The Girl Who Stands Behind</span></summary>
+<details class="vocab"><summary>Words in this chapter</summary><dl class="words"><div><dt><span lang="ja"><ruby>緑<rt>みどり</rt></ruby>ジャージの<ruby>男<rt>おとこ</rt></ruby></span></dt><dd>man in the green tracksuit (a teacher)</dd></div><div><dt><span lang="ja"><ruby>油絵<rt>あぶらえ</rt></ruby></span></dt><dd>oil painting</dd></div><div><dt><span lang="ja">カバン</span></dt><dd>bag</dd></div><div><dt><span lang="ja">ノート</span></dt><dd>notebook</dd></div><div><dt><span lang="ja"><ruby>新聞<rt>しんぶん</rt></ruby>の<ruby>切<rt>き</rt></ruby>り<ruby>抜<rt>ぬ</rt></ruby>き</span></dt><dd>newspaper clipping</dd></div><div><dt><span lang="ja"><ruby>用務員室<rt>ようむいんしつ</rt></ruby></span></dt><dd>caretaker's room</dd></div><div><dt><span lang="ja"><ruby>職員室<rt>しょくいんしつ</rt></ruby></span></dt><dd>staff room</dd></div><div><dt><span lang="ja"><ruby>校長<rt>こうちょう</rt></ruby></span></dt><dd>headteacher, principal</dd></div><div><dt><span lang="ja"><ruby>昇降口<rt>しょうこうぐち</rt></ruby></span></dt><dd>entrance with shoe lockers</dd></div><div><dt><span lang="ja"><ruby>容疑者<rt>ようぎしゃ</rt></ruby></span></dt><dd>suspect</dd></div></dl></details>
+<h3><span lang="ja"><ruby>校門<rt>こうもん</rt></ruby></span> <small>School gate</small><span class="who"><span lang="ja"><ruby>緑<rt>みどり</rt></ruby>ジャージの<ruby>男<rt>おとこ</rt></ruby></span> man in the green tracksuit</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>呼<rt>よ</rt></ruby>ぶ</b></p><p class="gloss">Call</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt"><ruby>金田事件<rt>かねだじけん</rt></ruby> <span class="n">×2</span></span></p><p class="gloss">Ask: the Kaneda case ×2</p><p class="note">If the topics don't move on, ask <span lang="ja">うしろの<ruby>少女<rt>しょうじょ</rt></ruby></span> in between.</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>考<rt>かんが</rt></ruby>える</b></p><p class="gloss">Think</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>移動<rt>いどう</rt></ruby>する</b> <span class="opt"><ruby>美術室<rt>びじゅつしつ</rt></ruby></span></p><p class="gloss">Go: art room</p></li>
+</ol>
+<h3><span lang="ja"><ruby>美術室<rt>びじゅつしつ</rt></ruby></span> <small>Art room</small><span class="who"><span lang="ja"><ruby>生徒<rt>せいと</rt></ruby></span> student</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>呼<rt>よ</rt></ruby>ぶ</b> <span class="opt"><ruby>生徒<rt>せいと</rt></ruby></span></p><p class="gloss">Call: a student</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>見<rt>み</rt></ruby>る・<ruby>調<rt>しら</rt></ruby>べる</b> <span class="opt">あたり</span> <span class="opt"><ruby>油絵<rt>あぶらえ</rt></ruby></span></p><p class="gloss">Look: around you → the oil painting</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt"><ruby>駒田<rt>こまだ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>金田事件<rt>かねだじけん</rt></ruby></span></p><p class="gloss">Ask: Komada → the Kaneda case</p><p class="note">If you're stuck, also ask <span lang="ja"><ruby>洋子<rt>ようこ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> and <span lang="ja">うしろの<ruby>少女<rt>しょうじょ</rt></ruby></span>.</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>考<rt>かんが</rt></ruby>える</b></p><p class="gloss">Think</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>移動<rt>いどう</rt></ruby>する</b> <span class="opt"><ruby>洋子<rt>ようこ</rt></ruby>の<ruby>家<rt>いえ</rt></ruby></span></p><p class="gloss">Go: Yoko's house</p></li>
+</ol>
+<h3><span lang="ja"><ruby>洋子<rt>ようこ</rt></ruby>の<ruby>家<rt>いえ</rt></ruby></span> <small>Yoko's house</small><span class="who"><span lang="ja"><ruby>洋子<rt>ようこ</rt></ruby>の<ruby>母<rt>はは</rt></ruby></span> Yoko's mother</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt"><ruby>金田事件<rt>かねだじけん</rt></ruby></span> <span class="opt">うしろの<ruby>少女<rt>しょうじょ</rt></ruby> <span class="n">×2</span></span> <span class="opt"><ruby>気<rt>き</rt></ruby>づいた<ruby>事<rt>こと</rt></ruby></span></p><p class="gloss">Ask: the Kaneda case → the girl behind ×2 → anything they noticed</p><p class="note">She brings Yoko's bag. If she doesn't, ask <span lang="ja"><ruby>金田事件<rt>かねだじけん</rt></ruby></span> again.</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>開<rt>あ</rt></ruby>ける</b> <span class="opt">カバン</span></p><p class="gloss">Open: the bag</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>取<rt>と</rt></ruby>る</b> <span class="opt">ノート</span></p><p class="gloss">Take: the notebook</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>見<rt>み</rt></ruby>る・<ruby>調<rt>しら</rt></ruby>べる</b> <span class="opt">ノート</span></p><p class="gloss">Look: the notebook</p><p class="note">Do <span lang="ja"><ruby>取<rt>と</rt></ruby>る</span> and <span lang="ja"><ruby>見<rt>み</rt></ruby>る・<ruby>調<rt>しら</rt></ruby>べる</span> three times, once for each notebook. The third one has a newspaper clipping in it.</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>考<rt>かんが</rt></ruby>える</b></p><p class="gloss">Think</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>移動<rt>いどう</rt></ruby>する</b> <span class="opt"><ruby>学校<rt>がっこう</rt></ruby>の<ruby>前<rt>まえ</rt></ruby></span></p><p class="gloss">Go: front of the school</p></li>
+</ol>
+<h3><span lang="ja"><ruby>校門<rt>こうもん</rt></ruby></span> <small>School gate</small><span class="who"><span lang="ja"><ruby>緑<rt>みどり</rt></ruby>ジャージの<ruby>男<rt>おとこ</rt></ruby></span> man in the green tracksuit</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt"><ruby>気<rt>き</rt></ruby>づいた<ruby>事<rt>こと</rt></ruby> <span class="n">×3</span></span></p><p class="gloss">Ask: anything they noticed ×3</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>移動<rt>いどう</rt></ruby>する</b> <span class="opt"><ruby>美術室<rt>びじゅつしつ</rt></ruby></span></p><p class="gloss">Go: art room</p></li>
+</ol>
+<h3><span lang="ja"><ruby>美術室<rt>びじゅつしつ</rt></ruby></span> <small>Art room</small><span class="who"><span lang="ja"><ruby>駒田<rt>こまだ</rt></ruby></span> Mr Komada</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt"><ruby>金田事件<rt>かねだじけん</rt></ruby></span> <span class="opt">うしろの<ruby>少女<rt>しょうじょ</rt></ruby></span> <span class="opt">しのぶの<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>洋子<rt>ようこ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt">うしろの<ruby>少女<rt>しょうじょ</rt></ruby></span></p><p class="gloss">Ask: the Kaneda case → the girl behind → Shinobu → Yoko → the girl behind</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>考<rt>かんが</rt></ruby>える</b></p><p class="gloss">Think</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>移動<rt>いどう</rt></ruby>する</b> <span class="opt"><ruby>学校<rt>がっこう</rt></ruby>の<ruby>前<rt>まえ</rt></ruby></span></p><p class="gloss">Go: front of the school</p></li>
+</ol>
+<h3><span lang="ja"><ruby>校門<rt>こうもん</rt></ruby></span> <small>School gate</small><span class="who"><span lang="ja"><ruby>緑<rt>みどり</rt></ruby>ジャージの<ruby>男<rt>おとこ</rt></ruby></span> man in the green tracksuit</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>移動<rt>いどう</rt></ruby>する</b> <span class="opt"><ruby>美術室<rt>びじゅつしつ</rt></ruby></span></p><p class="gloss">Go: art room</p><p class="note">First he tells you about Ms Hayama. This happens by itself.</p></li>
+</ol>
+<h3><span lang="ja"><ruby>美術室<rt>びじゅつしつ</rt></ruby></span> <small>Art room</small><span class="who"><span lang="ja"><ruby>駒田<rt>こまだ</rt></ruby></span> Mr Komada</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt"><ruby>葉山<rt>はやま</rt></ruby>の<ruby>事<rt>こと</rt></ruby> <span class="n">×2</span></span></p><p class="gloss">Ask: Hayama ×2</p></li>
+</ol>
+<h3><span lang="ja"><ruby>美術室<rt>びじゅつしつ</rt></ruby></span> <small>Art room</small><span class="who"><span lang="ja"><ruby>葉山<rt>はやま</rt></ruby></span> Ms Hayama</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt">うしろの<ruby>少女<rt>しょうじょ</rt></ruby></span> <span class="opt"><ruby>金田事件<rt>かねだじけん</rt></ruby></span> <span class="opt"><ruby>五郎<rt>ごろう</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>内田<rt>うちだ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>源治郎<rt>げんじろう</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt">しのぶの<ruby>事<rt>こと</rt></ruby> <span class="n">×2</span></span> <span class="opt"><ruby>気<rt>き</rt></ruby>づいた<ruby>事<rt>こと</rt></ruby></span></p><p class="gloss">Ask: the girl behind → the Kaneda case → Goro → Uchida → Genjiro → Shinobu ×2 → anything they noticed</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>見<rt>み</rt></ruby>る・<ruby>調<rt>しら</rt></ruby>べる</b> <span class="opt"><ruby>駒田<rt>こまだ</rt></ruby></span></p><p class="gloss">Look: Komada</p><p class="note">She won't talk while he is there.</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>呼<rt>よ</rt></ruby>ぶ</b> <span class="opt"><ruby>駒田<rt>こまだ</rt></ruby></span></p><p class="gloss">Call: Komada</p><p class="note">Komada comes over.</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b></p><p class="gloss">Ask</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>移動<rt>いどう</rt></ruby>する</b> <span class="opt"><ruby>学校<rt>がっこう</rt></ruby>の<ruby>前<rt>まえ</rt></ruby></span></p><p class="gloss">Go: front of the school</p></li>
+</ol>
+<h3><span lang="ja"><ruby>校門<rt>こうもん</rt></ruby></span> <small>School gate</small></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>考<rt>かんが</rt></ruby>える</b></p><p class="gloss">Think</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>移動<rt>いどう</rt></ruby>する</b> <span class="opt"><ruby>美術室<rt>びじゅつしつ</rt></ruby></span></p><p class="gloss">Go: art room</p></li>
+</ol>
+<h3><span lang="ja"><ruby>美術室<rt>びじゅつしつ</rt></ruby></span> <small>Art room</small><span class="who"><span lang="ja"><ruby>葉山<rt>はやま</rt></ruby></span> Ms Hayama</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>考<rt>かんが</rt></ruby>える</b></p><p class="gloss">Think</p><p class="note">Repeat until Ms Hayama comes back.</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b></p><p class="gloss">Ask</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>移動<rt>いどう</rt></ruby>する</b></p><p class="gloss">Go</p><p class="note">No place to pick. As you leave she speaks to you.</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt">うしろの<ruby>少女<rt>しょうじょ</rt></ruby> <span class="n">×2</span></span> <span class="opt">しのぶの<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>洋子<rt>ようこ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>気<rt>き</rt></ruby>づいた<ruby>事<rt>こと</rt></ruby></span></p><p class="gloss">Ask: the girl behind ×2 → Shinobu → Yoko → anything they noticed</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>移動<rt>いどう</rt></ruby>する</b> <span class="opt"><ruby>用務員室<rt>ようむいんしつ</rt></ruby></span></p><p class="gloss">Go: caretaker's room</p></li>
+</ol>
+<h3><span lang="ja"><ruby>用務員室<rt>ようむいんしつ</rt></ruby></span> <small>Caretaker's room</small><span class="who"><span lang="ja"><ruby>田崎<rt>たざき</rt></ruby></span> Mr Tazaki</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt"><ruby>洋子<rt>ようこ</rt></ruby>の<ruby>事<rt>こと</rt></ruby> <span class="n">×2</span></span> <span class="opt"><ruby>金田事件<rt>かねだじけん</rt></ruby></span> <span class="opt"><ruby>気<rt>き</rt></ruby>づいた<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>洋子<rt>ようこ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span></p><p class="gloss">Ask: Yoko ×2 → the Kaneda case → anything they noticed → Yoko</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>見<rt>み</rt></ruby>せる</b> <span class="opt"><ruby>洋子<rt>ようこ</rt></ruby>の<ruby>手帳<rt>てちょう</rt></ruby></span></p><p class="gloss">Show: Yoko's ID booklet</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>考<rt>かんが</rt></ruby>える</b></p><p class="gloss">Think</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt">アリバイ</span></p><p class="gloss">Ask: alibi</p><p class="note">Ayumi arrives.</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b></p><p class="gloss">Ask</p></li>
+</ol>
+<h3><span lang="ja"><ruby>昇降口前<rt>しょうこうぐちまえ</rt></ruby></span> <small>School entrance</small><span class="who"><span lang="ja">あゆみ</span> Ayumi</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt"><ruby>田崎<rt>たざき</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>気<rt>き</rt></ruby>づいた<ruby>事<rt>こと</rt></ruby> <span class="n">×2</span></span></p><p class="gloss">Ask: Tazaki → anything they noticed ×2</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b></p><p class="gloss">Ask</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>考<rt>かんが</rt></ruby>える</b></p><p class="gloss">Think</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>移動<rt>いどう</rt></ruby>する</b> <span class="opt"><ruby>職員室<rt>しょくいんしつ</rt></ruby></span></p><p class="gloss">Go: staff room</p></li>
+</ol>
+<h3><span lang="ja"><ruby>職員室<rt>しょくいんしつ</rt></ruby></span> <small>Staff room</small><span class="who"><span lang="ja"><ruby>日比野<rt>ひびの</rt></ruby></span> Mr Hibino</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt"><ruby>洋子<rt>ようこ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt">うしろの<ruby>少女<rt>しょうじょ</rt></ruby></span> <span class="opt"><ruby>田崎<rt>たざき</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>金田事件<rt>かねだじけん</rt></ruby></span> <span class="opt"><ruby>気<rt>き</rt></ruby>づいた<ruby>事<rt>こと</rt></ruby></span></p><p class="gloss">Ask: Yoko → the girl behind → Tazaki → the Kaneda case → anything they noticed</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>見<rt>み</rt></ruby>る・<ruby>調<rt>しら</rt></ruby>べる</b> <span class="opt"><ruby>日比野<rt>ひびの</rt></ruby></span></p><p class="gloss">Look: Hibino</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>考<rt>かんが</rt></ruby>える</b></p><p class="gloss">Think</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt"><ruby>気<rt>き</rt></ruby>づいた<ruby>事<rt>こと</rt></ruby></span></p><p class="gloss">Ask: anything they noticed</p><p class="note">The principal comes in.</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b></p><p class="gloss">Ask</p><p class="note">The principal leaves.</p></li>
+</ol>
+<h3><span lang="ja"><ruby>職員室<rt>しょくいんしつ</rt></ruby></span> <small>Staff room</small><span class="who"><span lang="ja">あゆみ</span> Ayumi</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>呼<rt>よ</rt></ruby>ぶ</b> <span class="opt">あゆみ</span></p><p class="gloss">Call: Ayumi</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt"><ruby>浦部<rt>うらべ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>金田事件<rt>かねだじけん</rt></ruby></span></p><p class="gloss">Ask: Urabe → the Kaneda case</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b></p><p class="gloss">Ask</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>考<rt>かんが</rt></ruby>える</b></p><p class="gloss">Think</p><p class="note">Ayumi leaves.</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>移動<rt>いどう</rt></ruby>する</b> <span class="opt"><ruby>空木<rt>うつぎ</rt></ruby><ruby>探偵<rt>たんてい</rt></ruby><ruby>事務所<rt>じむしょ</rt></ruby></span></p><p class="gloss">Go: Utsugi Detective Agency</p></li>
+</ol>
+<h3><span lang="ja"><ruby>空木<rt>うつぎ</rt></ruby><ruby>探偵<rt>たんてい</rt></ruby><ruby>事務所<rt>じむしょ</rt></ruby></span> <small>Utsugi Detective Agency</small><span class="who"><span lang="ja"><ruby>空木<rt>うつぎ</rt></ruby></span> Mr Utsugi</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>推理<rt>すいり</rt></ruby>する</b></p><p class="gloss">Deduce</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>考<rt>かんが</rt></ruby>える</b></p><p class="gloss">Think</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>移動<rt>いどう</rt></ruby>する</b></p><p class="gloss">Go</p><p class="note">The next day.</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>取<rt>と</rt></ruby>る</b> <span class="opt"><ruby>電話<rt>でんわ</rt></ruby></span></p><p class="gloss">Take: the phone</p></li>
+<li><p class="jp" lang="ja"><span class="opt answer"><ruby>田崎<rt>たざき</rt></ruby><ruby>敏夫<rt>としお</rt></ruby></span></p><p class="gloss">Answer: Toshio Tazaki</p><p class="note">You are asked for the other suspect. Fill the <span lang="ja">【　】</span> with this name.</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>考<rt>かんが</rt></ruby>える</b></p><p class="gloss">Think</p><p class="note"><span lang="ja"><ruby>推理<rt>すいり</rt></ruby>する</span> also works.</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>移動<rt>いどう</rt></ruby>する</b> <span class="opt"><ruby>学校<rt>がっこう</rt></ruby>の<ruby>前<rt>まえ</rt></ruby></span></p><p class="gloss">Go: front of the school</p></li>
+</ol>
+</details>
+<details class="chapter" id="ch5">
+<summary><span class="ctitle"><span lang="ja"><ruby>第<rt>だい</rt></ruby>5<ruby>章<rt>しょう</rt></ruby></span> <span lang="ja"><ruby>奇妙<rt>きみょう</rt></ruby>なアリバイ</span></span><span class="cen">The Bizarre Alibi</span></summary>
+<details class="vocab"><summary>Words in this chapter</summary><dl class="words"><div><dt><span lang="ja"><ruby>奇妙<rt>きみょう</rt></ruby></span></dt><dd>strange, odd</dd></div><div><dt><span lang="ja"><ruby>部屋<rt>へや</rt></ruby>の<ruby>奥<rt>おく</rt></ruby></span></dt><dd>the back of the room</dd></div><div><dt><span lang="ja"><ruby>他<rt>ほか</rt></ruby>の<ruby>教師<rt>きょうし</rt></ruby></span></dt><dd>another teacher</dd></div><div><dt><span lang="ja"><ruby>人影<rt>ひとかげ</rt></ruby></span></dt><dd>someone's shadow, a figure</dd></div><div><dt><span lang="ja"><ruby>生物<rt>せいぶつ</rt></ruby></span></dt><dd>biology (Ms Hayama's subject)</dd></div><div><dt><span lang="ja">チャイム</span></dt><dd>school bell</dd></div><div><dt><span lang="ja">おじいさん</span></dt><dd>old man</dd></div></dl></details>
+<h3><span lang="ja"><ruby>丑美津高校<rt>うしみつこうこう</rt></ruby></span> <small>Ushimitsu High School</small></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>移動<rt>いどう</rt></ruby>する</b></p><p class="gloss">Go</p><p class="note">You go to the caretaker's room.</p></li>
+</ol>
+<h3><span lang="ja"><ruby>用務員室<rt>ようむいんしつ</rt></ruby></span> <small>Caretaker's room</small><span class="who"><span lang="ja"><ruby>田崎<rt>たざき</rt></ruby></span> Mr Tazaki</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt"><ruby>壁<rt>かべ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>源治郎<rt>げんじろう</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>浦部<rt>うらべ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span></p><p class="gloss">Ask: the wall → Genjiro → Urabe</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>移動<rt>いどう</rt></ruby>する</b> <span class="opt"><ruby>学校<rt>がっこう</rt></ruby>の<ruby>前<rt>まえ</rt></ruby></span></p><p class="gloss">Go: front of the school</p></li>
+</ol>
+<h3><span lang="ja"><ruby>丑美津高校<rt>うしみつこうこう</rt></ruby></span> <small>Ushimitsu High School</small><span class="who"><span lang="ja">おじいさん</span> old man</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>見<rt>み</rt></ruby>る・<ruby>調<rt>しら</rt></ruby>べる</b> <span class="opt">あたり</span></p><p class="gloss">Look: around you</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>呼<rt>よ</rt></ruby>ぶ</b> <span class="opt">おじいさん</span></p><p class="gloss">Call: the old man</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt"><ruby>田崎<rt>たざき</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>浦部<rt>うらべ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>金田事件<rt>かねだじけん</rt></ruby></span> <span class="opt"><ruby>気<rt>き</rt></ruby>づいた<ruby>事<rt>こと</rt></ruby></span></p><p class="gloss">Ask: Tazaki → Urabe → the Kaneda case → anything they noticed</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>見<rt>み</rt></ruby>せる</b> <span class="opt"><ruby>洋子<rt>ようこ</rt></ruby>の<ruby>手帳<rt>てちょう</rt></ruby></span></p><p class="gloss">Show: Yoko's ID booklet</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt answer">はい</span></p><p class="gloss">Ask, then answer: yes</p><p class="note">Either answer works.</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>移動<rt>いどう</rt></ruby>する</b> <span class="opt"><ruby>旧校舎<rt>きゅうこうしゃ</rt></ruby></span></p><p class="gloss">Go: old school building</p></li>
+</ol>
+<h3><span lang="ja"><ruby>旧校舎<rt>きゅうこうしゃ</rt></ruby></span> <small>Old school building</small></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>見<rt>み</rt></ruby>る・<ruby>調<rt>しら</rt></ruby>べる</b> <span class="opt">どこ？</span> <span class="opt spot"><ruby>色<rt>いろ</rt></ruby>の<ruby>違<rt>ちが</rt></ruby>う<ruby>壁<rt>かべ</rt></ruby></span></p><p class="gloss">Look: the wall that is a different colour</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>考<rt>かんが</rt></ruby>える</b></p><p class="gloss">Think</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>移動<rt>いどう</rt></ruby>する</b> <span class="opt"><ruby>用務員室<rt>ようむいんしつ</rt></ruby></span></p><p class="gloss">Go: caretaker's room</p></li>
+</ol>
+<h3><span lang="ja"><ruby>用務員室<rt>ようむいんしつ</rt></ruby></span> <small>Caretaker's room</small></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>見<rt>み</rt></ruby>る・<ruby>調<rt>しら</rt></ruby>べる</b> <span class="opt"><ruby>部屋<rt>へや</rt></ruby>の<ruby>奥<rt>おく</rt></ruby></span></p><p class="gloss">Look: back of the room</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>見<rt>み</rt></ruby>る・<ruby>調<rt>しら</rt></ruby>べる</b> <span class="opt">どこ？</span> <span class="opt spot">カバン</span></p><p class="gloss">Look: the bag</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>開<rt>あ</rt></ruby>ける</b> <span class="opt">カバン</span></p><p class="gloss">Open: the bag</p><p class="note"><span lang="ja"><ruby>取<rt>と</rt></ruby>る</span> → <span lang="ja">カバン</span> also works.</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>移動<rt>いどう</rt></ruby>する</b> <span class="opt"><ruby>旧校舎<rt>きゅうこうしゃ</rt></ruby></span></p><p class="gloss">Go: old school building</p></li>
+</ol>
+<h3><span lang="ja"><ruby>旧校舎<rt>きゅうこうしゃ</rt></ruby></span> <small>Old school building</small></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>移動<rt>いどう</rt></ruby>する</b> <span class="opt"><ruby>職員室<rt>しょくいんしつ</rt></ruby></span></p><p class="gloss">Go: staff room</p><p class="note">The bell rings.</p></li>
+</ol>
+<h3><span lang="ja"><ruby>職員室<rt>しょくいんしつ</rt></ruby></span> <small>Staff room</small><span class="who"><span lang="ja"><ruby>他<rt>ほか</rt></ruby>の<ruby>教師<rt>きょうし</rt></ruby></span> another teacher</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>呼<rt>よ</rt></ruby>ぶ</b> <span class="opt"><ruby>他<rt>ほか</rt></ruby>の<ruby>教師<rt>きょうし</rt></ruby></span></p><p class="gloss">Call: another teacher</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt"><ruby>田崎<rt>たざき</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>浦部<rt>うらべ</rt></ruby>の<ruby>事<rt>こと</rt></ruby> <span class="n">×2</span></span></p><p class="gloss">Ask: Tazaki → Urabe ×2</p><p class="note">Ask both. You can't call Ms Hayama later without them.</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>移動<rt>いどう</rt></ruby>する</b> <span class="opt"><ruby>旧校舎<rt>きゅうこうしゃ</rt></ruby></span></p><p class="gloss">Go: old school building</p></li>
+</ol>
+<h3><span lang="ja"><ruby>旧校舎<rt>きゅうこうしゃ</rt></ruby></span> <small>Old school building</small></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>考<rt>かんが</rt></ruby>える</b></p><p class="gloss">Think</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>移動<rt>いどう</rt></ruby>する</b> <span class="opt"><ruby>職員室<rt>しょくいんしつ</rt></ruby></span></p><p class="gloss">Go: staff room</p></li>
+</ol>
+<h3><span lang="ja"><ruby>職員室<rt>しょくいんしつ</rt></ruby></span> <small>Staff room</small><span class="who"><span lang="ja"><ruby>葉山<rt>はやま</rt></ruby></span> Ms Hayama</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt"><ruby>葉山<rt>はやま</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span></p><p class="gloss">Ask: Hayama</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>呼<rt>よ</rt></ruby>ぶ</b> <span class="opt"><ruby>葉山<rt>はやま</rt></ruby></span></p><p class="gloss">Call: Hayama</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt"><ruby>洋子<rt>ようこ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt">うしろの<ruby>少女<rt>しょうじょ</rt></ruby></span> <span class="opt"><ruby>田崎<rt>たざき</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>浦部<rt>うらべ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span></p><p class="gloss">Ask: Yoko → the girl behind → Tazaki → Urabe</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b></p><p class="gloss">Ask</p><p class="note">She stops talking.</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>見<rt>み</rt></ruby>る・<ruby>調<rt>しら</rt></ruby>べる</b> <span class="opt"><ruby>葉山<rt>はやま</rt></ruby></span></p><p class="gloss">Look: Hayama</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>呼<rt>よ</rt></ruby>ぶ</b> <span class="opt"><ruby>他<rt>ほか</rt></ruby>の<ruby>教師<rt>きょうし</rt></ruby></span></p><p class="gloss">Call: another teacher</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b></p><p class="gloss">Ask</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>考<rt>かんが</rt></ruby>える</b></p><p class="gloss">Think</p><p class="note">You work out why she can't talk here.</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>移動<rt>いどう</rt></ruby>する</b> <span class="opt"><ruby>旧校舎<rt>きゅうこうしゃ</rt></ruby></span></p><p class="gloss">Go: old school building</p></li>
+</ol>
+<h3><span lang="ja"><ruby>旧校舎<rt>きゅうこうしゃ</rt></ruby></span> <small>Old school building</small><span class="who"><span lang="ja"><ruby>葉山<rt>はやま</rt></ruby></span> Ms Hayama</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>見<rt>み</rt></ruby>る・<ruby>調<rt>しら</rt></ruby>べる</b> <span class="opt">あたり</span></p><p class="gloss">Look: around you</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>呼<rt>よ</rt></ruby>ぶ</b> <span class="opt"><ruby>葉山<rt>はやま</rt></ruby></span></p><p class="gloss">Call: Hayama</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt"><ruby>壁<rt>かべ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>田崎<rt>たざき</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt">うしろの<ruby>少女<rt>しょうじょ</rt></ruby></span></p><p class="gloss">Ask: the wall → Tazaki → the girl behind</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>見<rt>み</rt></ruby>る・<ruby>調<rt>しら</rt></ruby>べる</b> <span class="opt">どこ？</span> <span class="opt spot">？（<ruby>人影<rt>ひとかげ</rt></ruby>）</span></p><p class="gloss">Look: “？” (a figure)</p><p class="note">The figure next to the wall.</p></li>
+</ol>
+<h3><span lang="ja"><ruby>昇降口前<rt>しょうこうぐちまえ</rt></ruby></span> <small>School entrance</small></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b></p><p class="gloss">Ask</p></li>
+</ol>
+<h3><span lang="ja"><ruby>空木<rt>うつぎ</rt></ruby><ruby>探偵<rt>たんてい</rt></ruby><ruby>事務所<rt>じむしょ</rt></ruby></span> <small>Utsugi Detective Agency</small><span class="who"><span lang="ja">あゆみ</span> Ayumi</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>見<rt>み</rt></ruby>る・<ruby>調<rt>しら</rt></ruby>べる</b> <span class="opt">あゆみ</span></p><p class="gloss">Look: Ayumi</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b></p><p class="gloss">Ask</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>考<rt>かんが</rt></ruby>える</b></p><p class="gloss">Think</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>取<rt>と</rt></ruby>る</b> <span class="opt">コーヒー</span></p><p class="gloss">Take: the coffee</p></li>
+</ol>
+</details>
+<details class="chapter" id="ch6">
+<summary><span class="ctitle"><span lang="ja"><ruby>第<rt>だい</rt></ruby>6<ruby>章<rt>しょう</rt></ruby></span> <span lang="ja"><ruby>恩人<rt>おんじん</rt></ruby></span></span><span class="cen">The Protector</span></summary>
+<details class="vocab"><summary>Words in this chapter</summary><dl class="words"><div><dt><span lang="ja"><ruby>恩人<rt>おんじん</rt></ruby></span></dt><dd>person you owe a great deal to</dd></div><div><dt><span lang="ja"><ruby>書<rt>か</rt></ruby>き<ruby>置<rt>お</rt></ruby>き</span></dt><dd>note left behind</dd></div><div><dt><span lang="ja"><ruby>街<rt>まち</rt></ruby></span></dt><dd>town</dd></div><div><dt><span lang="ja"><ruby>繁華街<rt>はんかがい</rt></ruby></span></dt><dd>busy shopping and nightlife area</dd></div><div><dt><span lang="ja"><ruby>酔<rt>よ</rt></ruby>っ<ruby>払<rt>ぱら</rt></ruby>い</span></dt><dd>drunk (person)</dd></div><div><dt><span lang="ja"><ruby>呼<rt>よ</rt></ruby>び<ruby>込<rt>こ</rt></ruby>み</span></dt><dd>tout calling customers in</dd></div><div><dt><span lang="ja"><ruby>小包<rt>こづつみ</rt></ruby></span></dt><dd>parcel</dd></div><div><dt><span lang="ja"><ruby>丸福村<rt>まるふくむら</rt></ruby></span></dt><dd>Marufuku village</dd></div><div><dt><span lang="ja"><ruby>実家<rt>じっか</rt></ruby></span></dt><dd>parents' home</dd></div><div><dt><span lang="ja"><ruby>崖<rt>がけ</rt></ruby></span></dt><dd>cliff</dd></div><div><dt><span lang="ja"><ruby>説得<rt>せっとく</rt></ruby></span></dt><dd>persuasion</dd></div></dl></details>
+<h3><span lang="ja"><ruby>空木<rt>うつぎ</rt></ruby><ruby>探偵<rt>たんてい</rt></ruby><ruby>事務所<rt>じむしょ</rt></ruby></span> <small>Utsugi Detective Agency</small></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>考<rt>かんが</rt></ruby>える</b></p><p class="gloss">Think</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>見<rt>み</rt></ruby>る・<ruby>調<rt>しら</rt></ruby>べる</b> <span class="opt">あたり</span></p><p class="gloss">Look: around you</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>見<rt>み</rt></ruby>る・<ruby>調<rt>しら</rt></ruby>べる</b> <span class="opt">どこ？</span> <span class="opt spot">？（<ruby>書<rt>か</rt></ruby>き<ruby>置<rt>お</rt></ruby>き）</span></p><p class="gloss">Look: “？” (a note)</p><p class="note">On the desk.</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>移動<rt>いどう</rt></ruby>する</b> <span class="opt"><ruby>田崎<rt>たざき</rt></ruby>の<ruby>部屋<rt>へや</rt></ruby></span></p><p class="gloss">Go: Tazaki's place</p></li>
+</ol>
+<h3><span lang="ja"><ruby>田崎<rt>たざき</rt></ruby>のアパート</span> <small>Tazaki's apartment</small></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>呼<rt>よ</rt></ruby>ぶ</b> <span class="opt"><ruby>近所<rt>きんじょ</rt></ruby>の<ruby>人<rt>ひと</rt></ruby></span></p><p class="gloss">Call: a neighbour</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>考<rt>かんが</rt></ruby>える</b></p><p class="gloss">Think</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>移動<rt>いどう</rt></ruby>する</b> <span class="opt"><ruby>街<rt>まち</rt></ruby>を<ruby>捜<rt>さが</rt></ruby>す</span></p><p class="gloss">Go: search the town</p></li>
+</ol>
+<h3><span lang="ja"><ruby>繁華街<rt>はんかがい</rt></ruby></span> <small>Town centre</small><span class="who"><span lang="ja"><ruby>酔<rt>よ</rt></ruby>っ<ruby>払<rt>ぱら</rt></ruby>い</span> the drunk</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>見<rt>み</rt></ruby>る・<ruby>調<rt>しら</rt></ruby>べる</b> <span class="opt">あたり</span></p><p class="gloss">Look: around you</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>呼<rt>よ</rt></ruby>ぶ</b> <span class="opt">あたりの<ruby>人<rt>ひと</rt></ruby></span></p><p class="gloss">Call: someone nearby</p><p class="note">A drunk picks on you.</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt">あゆみの<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>気<rt>き</rt></ruby>づいた<ruby>事<rt>こと</rt></ruby></span></p><p class="gloss">Ask: Ayumi → anything they noticed</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>呼<rt>よ</rt></ruby>ぶ</b> <span class="opt">あゆみ</span></p><p class="gloss">Call: Ayumi</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>見<rt>み</rt></ruby>る・<ruby>調<rt>しら</rt></ruby>べる</b> <span class="opt">あたり</span></p><p class="gloss">Look: around you</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>考<rt>かんが</rt></ruby>える</b> <span class="n">×2</span></p><p class="gloss">Think ×2</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>呼<rt>よ</rt></ruby>ぶ</b> <span class="opt"><ruby>呼<rt>よ</rt></ruby>び<ruby>込<rt>こ</rt></ruby>み</span></p><p class="gloss">Call: the tout</p><p class="note">He gets rid of the drunk. If he doesn't come, try <span lang="ja"><ruby>移動<rt>いどう</rt></ruby>する</span> first, then call him.</p></li>
+</ol>
+<h3><span lang="ja"><ruby>繁華街<rt>はんかがい</rt></ruby></span> <small>Town centre</small><span class="who"><span lang="ja"><ruby>呼<rt>よ</rt></ruby>び<ruby>込<rt>こ</rt></ruby>み</span> the tout</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt">あゆみの<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>気<rt>き</rt></ruby>づいた<ruby>事<rt>こと</rt></ruby></span> <span class="opt">あゆみの<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>気<rt>き</rt></ruby>づいた<ruby>事<rt>こと</rt></ruby></span></p><p class="gloss">Ask: Ayumi → anything they noticed → Ayumi → anything they noticed</p><p class="note">He leaves.</p></li>
+</ol>
+<h3><span lang="ja"><ruby>繁華街<rt>はんかがい</rt></ruby></span> <small>Town centre</small><span class="who"><span lang="ja"><ruby>洋子<rt>ようこ</rt></ruby>の<ruby>母<rt>はは</rt></ruby></span> Yoko's mother</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>見<rt>み</rt></ruby>る・<ruby>調<rt>しら</rt></ruby>べる</b> <span class="opt">あたり</span></p><p class="gloss">Look: around you</p><p class="note">Yoko's mother is here. Repeat if you don't see her yet.</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b></p><p class="gloss">Ask</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt">あゆみの<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>気<rt>き</rt></ruby>づいた<ruby>事<rt>こと</rt></ruby></span></p><p class="gloss">Ask: Ayumi → anything they noticed</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>見<rt>み</rt></ruby>せる</b> <span class="opt"><ruby>書<rt>か</rt></ruby>き<ruby>置<rt>お</rt></ruby>き</span></p><p class="gloss">Show: the note</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt"><ruby>田崎<rt>たざき</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>気<rt>き</rt></ruby>づいた<ruby>事<rt>こと</rt></ruby></span> <span class="opt">あゆみの<ruby>事<rt>こと</rt></ruby></span></p><p class="gloss">Ask: Tazaki → anything they noticed → Ayumi</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>考<rt>かんが</rt></ruby>える</b></p><p class="gloss">Think</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>移動<rt>いどう</rt></ruby>する</b> <span class="opt"><ruby>田崎<rt>たざき</rt></ruby>のアパート</span></p><p class="gloss">Go: Tazaki's apartment</p></li>
+</ol>
+<h3><span lang="ja"><ruby>田崎<rt>たざき</rt></ruby>のアパート</span> <small>Tazaki's apartment</small><span class="who"><span lang="ja"><ruby>近所<rt>きんじょ</rt></ruby>の<ruby>人<rt>ひと</rt></ruby></span> the neighbour</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>見<rt>み</rt></ruby>る・<ruby>調<rt>しら</rt></ruby>べる</b> <span class="opt">どこ？</span> <span class="opt spot"><ruby>明<rt>あ</rt></ruby>かりが<ruby>点<rt>つ</rt></ruby>いている<ruby>窓<rt>まど</rt></ruby></span></p><p class="gloss">Look: the lit window</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>呼<rt>よ</rt></ruby>ぶ</b> <span class="opt"><ruby>近所<rt>きんじょ</rt></ruby>の<ruby>人<rt>ひと</rt></ruby></span></p><p class="gloss">Call: a neighbour</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>見<rt>み</rt></ruby>せる</b> <span class="opt">あゆみの<ruby>写真<rt>しゃしん</rt></ruby></span></p><p class="gloss">Show: Ayumi's photo</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt">あゆみの<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>小包<rt>こづつみ</rt></ruby></span></p><p class="gloss">Ask: Ayumi → the parcel</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>見<rt>み</rt></ruby>る・<ruby>調<rt>しら</rt></ruby>べる</b> <span class="opt"><ruby>小包<rt>こづつみ</rt></ruby></span></p><p class="gloss">Look: the parcel</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt"><ruby>丸福村<rt>まるふくむら</rt></ruby></span> <span class="opt">ふみの<ruby>事<rt>こと</rt></ruby></span></p><p class="gloss">Ask: Marufuku village → Fumi</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b></p><p class="gloss">Ask</p><p class="note">You travel to <span lang="ja"><ruby>丸福村<rt>まるふくむら</rt></ruby></span>.</p></li>
+</ol>
+<h3><span lang="ja"><ruby>田崎<rt>たざき</rt></ruby>の<ruby>実家<rt>じっか</rt></ruby></span> <small>Tazaki's family home</small><span class="who"><span lang="ja"><ruby>田崎<rt>たざき</rt></ruby>の<ruby>母<rt>はは</rt></ruby></span> Tazaki's mother, Fumi</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt">あゆみの<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>田崎<rt>たざき</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span></p><p class="gloss">Ask: Ayumi → Tazaki</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>見<rt>み</rt></ruby>せる</b> <span class="opt"><ruby>書<rt>か</rt></ruby>き<ruby>置<rt>お</rt></ruby>き</span> <span class="opt answer"><ruby>見<rt>み</rt></ruby>せた<ruby>方<rt>ほう</rt></ruby>が<ruby>良<rt>よ</rt></ruby>さそうだ。</span></p><p class="gloss">Show: the note → “I'd better show her.”</p><p class="note">If you pick <span lang="ja">「<ruby>見<rt>み</rt></ruby>せない<ruby>方<rt>ほう</rt></ruby>がいいかもしれない……」</span> instead, use <span lang="ja"><ruby>移動<rt>いどう</rt></ruby>する</span> → <span lang="ja"><ruby>他<rt>ほか</rt></ruby>を<ruby>捜<rt>さが</rt></ruby>す</span>, then carry on.</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt"><ruby>田崎<rt>たざき</rt></ruby>の<ruby>事<rt>こと</rt></ruby> <span class="n">×2</span></span></p><p class="gloss">Ask: Tazaki ×2</p></li>
+</ol>
+<h3><span lang="ja"><ruby>崖<rt>がけ</rt></ruby></span> <small>Cliff</small><span class="who"><span lang="ja"><ruby>田崎<rt>たざき</rt></ruby></span> Mr Tazaki</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>説得<rt>せっとく</rt></ruby>する</b> <span class="n">×2</span></p><p class="gloss">Persuade ×2</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>飛<rt>と</rt></ruby>びかかる</b></p><p class="gloss">Jump at him</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>調査<rt>ちょうさ</rt></ruby>やめる</b></p><p class="gloss">Stop investigating</p><p class="note">The one place where this command moves the story on and isn't for saving.</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b></p><p class="gloss">Ask</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt"><ruby>金田事件<rt>かねだじけん</rt></ruby></span> <span class="opt"><ruby>壁<rt>かべ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>浦部<rt>うらべ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>田崎<rt>たざき</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>洋子<rt>ようこ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>浦部<rt>うらべ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span></p><p class="gloss">Ask: the Kaneda case → the wall → Urabe → Tazaki → Yoko → Urabe</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b></p><p class="gloss">Ask</p></li>
+</ol>
+<h3><span lang="ja"><ruby>空木<rt>うつぎ</rt></ruby><ruby>探偵<rt>たんてい</rt></ruby><ruby>事務所<rt>じむしょ</rt></ruby></span> <small>Utsugi Detective Agency</small><span class="who"><span lang="ja">あゆみ</span> Ayumi</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>見<rt>み</rt></ruby>せる</b> <span class="opt"><ruby>書<rt>か</rt></ruby>き<ruby>置<rt>お</rt></ruby>き</span></p><p class="gloss">Show: the note</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>考<rt>かんが</rt></ruby>える</b></p><p class="gloss">Think</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>見<rt>み</rt></ruby>せる</b> <span class="opt">いい<ruby>所<rt>ところ</rt></ruby></span></p><p class="gloss">Show: your good side</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>推理<rt>すいり</rt></ruby>する</b></p><p class="gloss">Deduce</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>移動<rt>いどう</rt></ruby>する</b> <span class="opt"><ruby>学校<rt>がっこう</rt></ruby>の<ruby>前<rt>まえ</rt></ruby></span></p><p class="gloss">Go: front of the school</p></li>
+</ol>
+</details>
+<details class="chapter" id="ch7">
+<summary><span class="ctitle"><span lang="ja"><ruby>第<rt>だい</rt></ruby>7<ruby>章<rt>しょう</rt></ruby></span> <span lang="ja"><ruby>不自然<rt>ふしぜん</rt></ruby>な<ruby>関係<rt>かんけい</rt></ruby></span></span><span class="cen">No Blood Ties</span></summary>
+<details class="vocab"><summary>Words in this chapter</summary><dl class="words"><div><dt><span lang="ja"><ruby>不自然<rt>ふしぜん</rt></ruby></span></dt><dd>unnatural</dd></div><div><dt><span lang="ja"><ruby>関係<rt>かんけい</rt></ruby></span></dt><dd>relationship</dd></div><div><dt><span lang="ja"><ruby>校長室<rt>こうちょうしつ</rt></ruby></span></dt><dd>principal's office</dd></div><div><dt><span lang="ja"><ruby>時計<rt>とけい</rt></ruby></span></dt><dd>clock</dd></div><div><dt><span lang="ja">ブラインド</span></dt><dd>window blind</dd></div><div><dt><span lang="ja"><ruby>眉間<rt>みけん</rt></ruby></span></dt><dd>between the eyebrows</dd></div><div><dt><span lang="ja"><ruby>根性<rt>こんじょう</rt></ruby></span></dt><dd>guts, grit</dd></div><div><dt><span lang="ja">おネエさん</span></dt><dd>young woman; here a bar hostess</dd></div><div><dt><span lang="ja"><ruby>留守番電話<rt>るすばんでんわ</rt></ruby></span></dt><dd>answering machine</dd></div><div><dt><span lang="ja"><ruby>河合<rt>かわい</rt></ruby> ひとみ</span></dt><dd>Hitomi Kawai, a boy at the school; often called <span lang="ja">ひとみちゃん</span></dd></div><div><dt><span lang="ja"><ruby>水野<rt>みずの</rt></ruby></span></dt><dd>Mizuno, the club manager</dd></div></dl></details>
+<h3><span lang="ja"><ruby>昇降口前<rt>しょうこうぐちまえ</rt></ruby></span> <small>School entrance</small><span class="who"><span lang="ja"><ruby>生徒<rt>せいと</rt></ruby></span> student</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>呼<rt>よ</rt></ruby>ぶ</b> <span class="opt">あたりの<ruby>生徒<rt>せいと</rt></ruby></span></p><p class="gloss">Call: a student nearby</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>見<rt>み</rt></ruby>せる</b> <span class="opt"><ruby>洋子<rt>ようこ</rt></ruby>の<ruby>手帳<rt>てちょう</rt></ruby></span></p><p class="gloss">Show: Yoko's ID booklet</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt"><ruby>洋子<rt>ようこ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span></p><p class="gloss">Ask: Yoko</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>呼<rt>よ</rt></ruby>ぶ</b> <span class="opt">あゆみ</span></p><p class="gloss">Call: Ayumi</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>呼<rt>よ</rt></ruby>ぶ</b> <span class="opt">あたりの<ruby>生徒<rt>せいと</rt></ruby></span></p><p class="gloss">Call: a student nearby</p><p class="note">Ayumi stops you.</p></li>
+</ol>
+<h3><span lang="ja"><ruby>昇降口前<rt>しょうこうぐちまえ</rt></ruby></span> <small>School entrance</small><span class="who"><span lang="ja">あゆみ</span> Ayumi</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt">ひとみの<ruby>事<rt>こと</rt></ruby> <span class="n">×2</span></span> <span class="opt">あゆみの<ruby>事<rt>こと</rt></ruby></span></p><p class="gloss">Ask: Hitomi ×2 → Ayumi</p><p class="note">The bell rings.</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>考<rt>かんが</rt></ruby>える</b></p><p class="gloss">Think</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>移動<rt>いどう</rt></ruby>する</b></p><p class="gloss">Go</p><p class="note">You go to the caretaker's room.</p></li>
+</ol>
+<h3><span lang="ja"><ruby>用務員室<rt>ようむいんしつ</rt></ruby></span> <small>Caretaker's room</small><span class="who"><span lang="ja"><ruby>田崎<rt>たざき</rt></ruby></span> Mr Tazaki</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt">あゆみの<ruby>事<rt>こと</rt></ruby></span> <span class="opt">うしろの<ruby>少女<rt>しょうじょ</rt></ruby></span> <span class="opt"><ruby>浦部<rt>うらべ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>金田事件<rt>かねだじけん</rt></ruby></span> <span class="opt"><ruby>気<rt>き</rt></ruby>づいた<ruby>事<rt>こと</rt></ruby></span></p><p class="gloss">Ask: Ayumi → the girl behind → Urabe → the Kaneda case → anything they noticed</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b></p><p class="gloss">Ask</p></li>
+</ol>
+<h3><span lang="ja"><ruby>校門<rt>こうもん</rt></ruby></span> <small>School gate</small></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>移動<rt>いどう</rt></ruby>する</b></p><p class="gloss">Go</p><p class="note">Ms Hayama turns up and you go to the principal's office.</p></li>
+</ol>
+<h3><span lang="ja"><ruby>校長室<rt>こうちょうしつ</rt></ruby></span> <small>Principal's office</small><span class="who"><span lang="ja"><ruby>浦部<rt>うらべ</rt></ruby></span> Principal Urabe</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt"><ruby>洋子<rt>ようこ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt">あゆみの<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>浦部<rt>うらべ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>田崎<rt>たざき</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>金田事件<rt>かねだじけん</rt></ruby> <span class="n">×2</span></span> <span class="opt">しのぶの<ruby>事<rt>こと</rt></ruby></span></p><p class="gloss">Ask: Yoko → Ayumi → Urabe → Tazaki → the Kaneda case ×2 → Shinobu</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b></p><p class="gloss">Ask</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>見<rt>み</rt></ruby>る・<ruby>調<rt>しら</rt></ruby>べる</b> <span class="opt"><ruby>浦部<rt>うらべ</rt></ruby></span></p><p class="gloss">Look: Urabe</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>考<rt>かんが</rt></ruby>える</b></p><p class="gloss">Think</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>見<rt>み</rt></ruby>る・<ruby>調<rt>しら</rt></ruby>べる</b> <span class="opt"><ruby>浦部<rt>うらべ</rt></ruby></span></p><p class="gloss">Look: Urabe</p><p class="note">The phone rings.</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>移動<rt>いどう</rt></ruby>する</b> <span class="opt"><ruby>職員室<rt>しょくいんしつ</rt></ruby></span></p><p class="gloss">Go: staff room</p></li>
+</ol>
+<h3><span lang="ja"><ruby>職員室<rt>しょくいんしつ</rt></ruby></span> <small>Staff room</small><span class="who"><span lang="ja"><ruby>他<rt>ほか</rt></ruby>の<ruby>教師<rt>きょうし</rt></ruby></span> another teacher</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt">ひとみの<ruby>事<rt>こと</rt></ruby></span></p><p class="gloss">Ask: Hitomi</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>見<rt>み</rt></ruby>せる</b> <span class="opt">あゆみの<ruby>写真<rt>しゃしん</rt></ruby></span></p><p class="gloss">Show: Ayumi's photo</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt"><ruby>気<rt>き</rt></ruby>づいた<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>男<rt>おとこ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span></p><p class="gloss">Ask: anything they noticed → the man</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>呼<rt>よ</rt></ruby>ぶ</b> <span class="opt"><ruby>日比野<rt>ひびの</rt></ruby></span></p><p class="gloss">Call: Hibino</p><p class="note">You go on talking to the other teacher.</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt"><ruby>日比野<rt>ひびの</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>浦部<rt>うらべ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span></p><p class="gloss">Ask: Hibino → Urabe</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>見<rt>み</rt></ruby>る・<ruby>調<rt>しら</rt></ruby>べる</b> <span class="opt">どこ？</span> <span class="opt spot"><ruby>時計<rt>とけい</rt></ruby></span></p><p class="gloss">Look: the clock</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>移動<rt>いどう</rt></ruby>する</b> <span class="opt"><ruby>校長室<rt>こうちょうしつ</rt></ruby></span></p><p class="gloss">Go: principal's office</p></li>
+</ol>
+<h3><span lang="ja"><ruby>校長室<rt>こうちょうしつ</rt></ruby></span> <small>Principal's office</small></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>考<rt>かんが</rt></ruby>える</b></p><p class="gloss">Think</p><p class="note">Hibino arrives and you go to the staff room. If he doesn't, use <span lang="ja"><ruby>呼<rt>よ</rt></ruby>ぶ</span>.</p></li>
+</ol>
+<h3><span lang="ja"><ruby>職員室<rt>しょくいんしつ</rt></ruby></span> <small>Staff room</small><span class="who"><span lang="ja"><ruby>日比野<rt>ひびの</rt></ruby></span> Mr Hibino</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt"><ruby>浦部<rt>うらべ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>金田事件<rt>かねだじけん</rt></ruby></span></p><p class="gloss">Ask: Urabe → the Kaneda case</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>呼<rt>よ</rt></ruby>ぶ</b> <span class="opt"><ruby>他<rt>ほか</rt></ruby>の<ruby>教師<rt>きょうし</rt></ruby></span></p><p class="gloss">Call: another teacher</p><p class="note">Hibino moves away.</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>考<rt>かんが</rt></ruby>える</b></p><p class="gloss">Think</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>移動<rt>いどう</rt></ruby>する</b> <span class="opt"><ruby>校長室<rt>こうちょうしつ</rt></ruby></span></p><p class="gloss">Go: principal's office</p></li>
+</ol>
+<h3><span lang="ja"><ruby>校長室<rt>こうちょうしつ</rt></ruby></span> <small>Principal's office</small></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>見<rt>み</rt></ruby>る・<ruby>調<rt>しら</rt></ruby>べる</b> <span class="opt">あたり</span></p><p class="gloss">Look: around you</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>開<rt>あ</rt></ruby>ける</b> <span class="opt">ブラインド</span></p><p class="gloss">Open: the blind</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>見<rt>み</rt></ruby>る・<ruby>調<rt>しら</rt></ruby>べる</b> <span class="opt"><ruby>外<rt>そと</rt></ruby></span></p><p class="gloss">Look: outside</p></li>
+</ol>
+<h3><span lang="ja"><ruby>校門<rt>こうもん</rt></ruby></span> <small>School gate</small><span class="who"><span lang="ja"><ruby>変<rt>へん</rt></ruby>な<ruby>生徒<rt>せいと</rt></ruby></span> the strange student</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>見<rt>み</rt></ruby>る・<ruby>調<rt>しら</rt></ruby>べる</b> <span class="opt">あたり</span></p><p class="gloss">Look: around you</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt"><ruby>男<rt>おとこ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>名前<rt>なまえ</rt></ruby></span></p><p class="gloss">Ask: the man → name</p><p class="note">You move to the old school building.</p></li>
+</ol>
+<h3><span lang="ja"><ruby>旧校舎<rt>きゅうこうしゃ</rt></ruby></span> <small>Old school building</small><span class="who"><span lang="ja"><ruby>変<rt>へん</rt></ruby>な<ruby>生徒<rt>せいと</rt></ruby></span> the strange student</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt"><ruby>男<rt>おとこ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>名前<rt>なまえ</rt></ruby></span></p><p class="gloss">Ask: the man → name</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>見<rt>み</rt></ruby>せる</b> <span class="opt">あゆみの<ruby>写真<rt>しゃしん</rt></ruby></span></p><p class="gloss">Show: Ayumi's photo</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>考<rt>かんが</rt></ruby>える</b></p><p class="gloss">Think</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>見<rt>み</rt></ruby>る・<ruby>調<rt>しら</rt></ruby>べる</b> <span class="opt">どこ？</span> <span class="opt spot"><ruby>眉間<rt>みけん</rt></ruby></span></p><p class="gloss">Look: between his eyebrows</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>移動<rt>いどう</rt></ruby>する</b></p><p class="gloss">Go</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>見<rt>み</rt></ruby>せる</b> <span class="opt"><ruby>根性<rt>こんじょう</rt></ruby></span></p><p class="gloss">Show: guts</p><p class="note">If <span lang="ja"><ruby>根性<rt>こんじょう</rt></ruby></span> isn't there yet, try the other topics, then <span lang="ja"><ruby>移動<rt>いどう</rt></ruby>する</span> and <span lang="ja"><ruby>考<rt>かんが</rt></ruby>える</span> again. Ayumi arrives.</p></li>
+</ol>
+<h3><span lang="ja"><ruby>旧校舎<rt>きゅうこうしゃ</rt></ruby></span> <small>Old school building</small><span class="who"><span lang="ja">あゆみ</span> Ayumi</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt">あゆみの<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>金田事件<rt>かねだじけん</rt></ruby> <span class="n">×2</span></span></p><p class="gloss">Ask: Ayumi → the Kaneda case ×2</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>考<rt>かんが</rt></ruby>える</b></p><p class="gloss">Think</p></li>
+</ol>
+<h3><span lang="ja"><ruby>旧校舎<rt>きゅうこうしゃ</rt></ruby></span> <small>Old school building</small><span class="who"><span lang="ja">ひとみ</span> Hitomi</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt"><ruby>名前<rt>なまえ</rt></ruby></span> <span class="opt"><ruby>男<rt>おとこ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span></p><p class="gloss">Ask: name → the man</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>考<rt>かんが</rt></ruby>える</b></p><p class="gloss">Think</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt"><ruby>男<rt>おとこ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>洋子<rt>ようこ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>金田事件<rt>かねだじけん</rt></ruby></span> <span class="opt"><ruby>浦部<rt>うらべ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>洋子<rt>ようこ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span></p><p class="gloss">Ask: the man → Yoko → the Kaneda case → Urabe → Yoko</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="n">×3</span></p><p class="gloss">Ask ×3</p><p class="note">Hitomi turns away, then leaves. If not, use <span lang="ja"><ruby>見<rt>み</rt></ruby>せる</span> → <span lang="ja"><ruby>洋子<rt>ようこ</rt></ruby>の<ruby>手帳<rt>てちょう</rt></ruby></span> first.</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>見<rt>み</rt></ruby>る・<ruby>調<rt>しら</rt></ruby>べる</b> <span class="opt">あゆみ</span></p><p class="gloss">Look: Ayumi</p></li>
+</ol>
+<h3><span lang="ja"><ruby>校門<rt>こうもん</rt></ruby></span> <small>School gate</small></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>考<rt>かんが</rt></ruby>える</b></p><p class="gloss">Think</p><p class="note">You can talk to the students here first. It's optional.</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>移動<rt>いどう</rt></ruby>する</b></p><p class="gloss">Go</p><p class="note">You go to the town centre.</p></li>
+</ol>
+<h3><span lang="ja"><ruby>繁華街<rt>はんかがい</rt></ruby></span> <small>Town centre</small><span class="who"><span lang="ja"><ruby>呼<rt>よ</rt></ruby>び<ruby>込<rt>こ</rt></ruby>み</span> the tout</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>呼<rt>よ</rt></ruby>ぶ</b> <span class="opt"><ruby>呼<rt>よ</rt></ruby>び<ruby>込<rt>こ</rt></ruby>み</span></p><p class="gloss">Call: the tout</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt"><ruby>浦部<rt>うらべ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>金田事件<rt>かねだじけん</rt></ruby></span> <span class="opt"><ruby>気<rt>き</rt></ruby>づいた<ruby>事<rt>こと</rt></ruby> <span class="n">×2</span></span></p><p class="gloss">Ask: Urabe → the Kaneda case → anything they noticed ×2</p></li>
+</ol>
+<h3><span lang="ja"><ruby>繁華街<rt>はんかがい</rt></ruby></span> <small>Town centre</small><span class="who"><span lang="ja">おネエさん</span> the hostess</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>呼<rt>よ</rt></ruby>ぶ</b> <span class="opt">あたりの<ruby>人<rt>ひと</rt></ruby></span></p><p class="gloss">Call: someone nearby</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt"><ruby>浦部<rt>うらべ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>金田事件<rt>かねだじけん</rt></ruby></span> <span class="opt"><ruby>気<rt>き</rt></ruby>づいた<ruby>事<rt>こと</rt></ruby></span></p><p class="gloss">Ask: Urabe → the Kaneda case → anything they noticed</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>呼<rt>よ</rt></ruby>ぶ</b> <span class="opt"><ruby>呼<rt>よ</rt></ruby>び<ruby>込<rt>こ</rt></ruby>み</span></p><p class="gloss">Call: the tout</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>移動<rt>いどう</rt></ruby>する</b> <span class="opt"><ruby>中<rt>なか</rt></ruby>に<ruby>入<rt>はい</rt></ruby>る</span></p><p class="gloss">Go: go inside</p></li>
+</ol>
+<h3><span lang="ja">キャバレー</span> <small>Cabaret club</small><span class="who"><span lang="ja"><ruby>水野<rt>みずの</rt></ruby></span> Mr Mizuno</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt"><ruby>金田事件<rt>かねだじけん</rt></ruby></span> <span class="opt"><ruby>気<rt>き</rt></ruby>づいた<ruby>事<rt>こと</rt></ruby> <span class="n">×2</span></span> <span class="opt">しのぶの<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>五郎<rt>ごろう</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>内田<rt>うちだ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>源治郎<rt>げんじろう</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>五郎<rt>ごろう</rt></ruby>の<ruby>事<rt>こと</rt></ruby> <span class="n">×2</span></span> <span class="opt"><ruby>噂<rt>うわさ</rt></ruby></span> <span class="opt"><ruby>五郎<rt>ごろう</rt></ruby>の<ruby>事<rt>こと</rt></ruby> <span class="n">×3</span></span></p><p class="gloss">Ask: the Kaneda case → anything they noticed ×2 → Shinobu → Goro → Uchida → Genjiro → Goro ×2 → the rumour → Goro ×3</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>見<rt>み</rt></ruby>せる</b> <span class="opt"><ruby>洋子<rt>ようこ</rt></ruby>の<ruby>手帳<rt>てちょう</rt></ruby></span></p><p class="gloss">Show: Yoko's ID booklet</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b></p><p class="gloss">Ask</p><p class="note">You leave the club. If not, ask <span lang="ja">しのぶの<ruby>事<rt>こと</rt></ruby></span>.</p></li>
+</ol>
+<h3><span lang="ja"><ruby>繁華街<rt>はんかがい</rt></ruby></span> <small>Town centre</small></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>見<rt>み</rt></ruby>る・<ruby>調<rt>しら</rt></ruby>べる</b> <span class="opt">あたり</span></p><p class="gloss">Look: around you</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>移動<rt>いどう</rt></ruby>する</b> <span class="opt"><ruby>空木<rt>うつぎ</rt></ruby><ruby>探偵<rt>たんてい</rt></ruby><ruby>事務所<rt>じむしょ</rt></ruby></span></p><p class="gloss">Go: Utsugi Detective Agency</p></li>
+</ol>
+<h3><span lang="ja"><ruby>空木<rt>うつぎ</rt></ruby><ruby>探偵<rt>たんてい</rt></ruby><ruby>事務所<rt>じむしょ</rt></ruby></span> <small>Utsugi Detective Agency</small></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>取<rt>と</rt></ruby>る</b> <span class="opt"><ruby>電話<rt>でんわ</rt></ruby></span></p><p class="gloss">Take: the phone</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt"><ruby>留守番電話<rt>るすばんでんわ</rt></ruby></span></p><p class="gloss">Ask: answering machine</p><p class="note">A message from Utsugi.</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>推理<rt>すいり</rt></ruby>する</b></p><p class="gloss">Deduce</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>移動<rt>いどう</rt></ruby>する</b> <span class="opt"><ruby>旧校舎<rt>きゅうこうしゃ</rt></ruby></span></p><p class="gloss">Go: old school building</p><p class="note">The next day.</p></li>
+</ol>
+</details>
+<details class="chapter" id="ch8">
+<summary><span class="ctitle"><span lang="ja"><ruby>第<rt>だい</rt></ruby>8<ruby>章<rt>しょう</rt></ruby></span> <span lang="ja"><ruby>洋子<rt>ようこ</rt></ruby>としのぶ</span></span><span class="cen">Yoko and Shinobu</span></summary>
+<details class="vocab"><summary>Words in this chapter</summary><dl class="words"><div><dt><span lang="ja"><ruby>肖像画<rt>しょうぞうが</rt></ruby></span></dt><dd>portrait</dd></div><div><dt><span lang="ja">タバコ</span></dt><dd>cigarette</dd></div><div><dt><span lang="ja"><ruby>顔<rt>かお</rt></ruby></span></dt><dd>face</dd></div><div><dt><span lang="ja"><ruby>美術<rt>びじゅつ</rt></ruby></span></dt><dd>art (school subject)</dd></div><div><dt><span lang="ja"><ruby>桂木<rt>かつらぎ</rt></ruby> <ruby>良子<rt>りょうこ</rt></ruby></span></dt><dd>Ryoko Katsuragi, a graduate of the school</dd></div></dl></details>
+<h3><span lang="ja"><ruby>旧校舎<rt>きゅうこうしゃ</rt></ruby></span> <small>Old school building</small><span class="who"><span lang="ja">あゆみ</span> Ayumi</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt">ひとみの<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>気<rt>き</rt></ruby>づいた<ruby>事<rt>こと</rt></ruby> <span class="n">×2</span></span></p><p class="gloss">Ask: Hitomi → anything they noticed ×2</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>移動<rt>いどう</rt></ruby>する</b> <span class="opt"><ruby>学校<rt>がっこう</rt></ruby>の<ruby>前<rt>まえ</rt></ruby></span></p><p class="gloss">Go: front of the school</p><p class="note">Examining Ayumi over and over before you leave sets off a special event. Save first if you want to see it.</p></li>
+</ol>
+<h3><span lang="ja"><ruby>校門<rt>こうもん</rt></ruby></span> <small>School gate</small><span class="who"><span lang="ja"><ruby>生徒<rt>せいと</rt></ruby>たち</span> students</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>見<rt>み</rt></ruby>る・<ruby>調<rt>しら</rt></ruby>べる</b> <span class="opt">あたり</span></p><p class="gloss">Look: around you</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>呼<rt>よ</rt></ruby>ぶ</b> <span class="opt"><ruby>生徒<rt>せいと</rt></ruby>たち</span></p><p class="gloss">Call: the students</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b></p><p class="gloss">Ask</p></li>
+</ol>
+<h3><span lang="ja"><ruby>校門<rt>こうもん</rt></ruby></span> <small>School gate</small><span class="who"><span lang="ja">あゆみ</span> Ayumi</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>呼<rt>よ</rt></ruby>ぶ</b> <span class="opt">あゆみ</span></p><p class="gloss">Call: Ayumi</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt"><ruby>学校<rt>がっこう</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt">うしろの<ruby>少女<rt>しょうじょ</rt></ruby></span> <span class="opt">ひとみの<ruby>事<rt>こと</rt></ruby></span></p><p class="gloss">Ask: the school → the girl behind → Hitomi</p><p class="note">Two sources use <span lang="ja"><ruby>気<rt>き</rt></ruby>づいた<ruby>事<rt>こと</rt></ruby></span> as the third topic.</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b></p><p class="gloss">Ask</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>考<rt>かんが</rt></ruby>える</b></p><p class="gloss">Think</p><p class="note">Ayumi leaves.</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>移動<rt>いどう</rt></ruby>する</b> <span class="opt"><ruby>職員室<rt>しょくいんしつ</rt></ruby></span></p><p class="gloss">Go: staff room</p></li>
+</ol>
+<h3><span lang="ja"><ruby>職員室<rt>しょくいんしつ</rt></ruby></span> <small>Staff room</small><span class="who"><span lang="ja"><ruby>他<rt>ほか</rt></ruby>の<ruby>教師<rt>きょうし</rt></ruby></span> another teacher</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>呼<rt>よ</rt></ruby>ぶ</b> <span class="opt"><ruby>他<rt>ほか</rt></ruby>の<ruby>教師<rt>きょうし</rt></ruby></span></p><p class="gloss">Call: another teacher</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt">うしろの<ruby>少女<rt>しょうじょ</rt></ruby></span> <span class="opt"><ruby>浦部<rt>うらべ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt">ひとみの<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>金田事件<rt>かねだじけん</rt></ruby> <span class="n">×2</span></span> <span class="opt"><ruby>日比野<rt>ひびの</rt></ruby>の<ruby>事<rt>こと</rt></ruby> <span class="n">×2</span></span> <span class="opt"><ruby>気<rt>き</rt></ruby>づいた<ruby>事<rt>こと</rt></ruby></span></p><p class="gloss">Ask: the girl behind → Urabe → Hitomi → the Kaneda case ×2 → Hibino ×2 → anything they noticed</p><p class="note">Hibino comes in. If he doesn't, ask <span lang="ja"><ruby>日比野<rt>ひびの</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> again.</p></li>
+</ol>
+<h3><span lang="ja"><ruby>職員室<rt>しょくいんしつ</rt></ruby></span> <small>Staff room</small><span class="who"><span lang="ja"><ruby>日比野<rt>ひびの</rt></ruby></span> Mr Hibino</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt"><ruby>洋子<rt>ようこ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>浦部<rt>うらべ</rt></ruby>の<ruby>事<rt>こと</rt></ruby> <span class="n">×2</span></span> <span class="opt"><ruby>金田事件<rt>かねだじけん</rt></ruby></span> <span class="opt">うしろの<ruby>少女<rt>しょうじょ</rt></ruby></span></p><p class="gloss">Ask: Yoko → Urabe ×2 → the Kaneda case → the girl behind</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b></p><p class="gloss">Ask</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>移動<rt>いどう</rt></ruby>する</b> <span class="opt"><ruby>旧校舎<rt>きゅうこうしゃ</rt></ruby></span></p><p class="gloss">Go: old school building</p></li>
+</ol>
+<h3><span lang="ja"><ruby>旧校舎<rt>きゅうこうしゃ</rt></ruby></span> <small>Old school building</small><span class="who"><span lang="ja">ひとみ</span> Hitomi</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt"><ruby>男<rt>おとこ</rt></ruby>の<ruby>事<rt>こと</rt></ruby> <span class="n">×2</span></span> <span class="opt"><ruby>洋子<rt>ようこ</rt></ruby>の<ruby>事<rt>こと</rt></ruby> <span class="n">×2</span></span></p><p class="gloss">Ask: the man ×2 → Yoko ×2</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>取<rt>と</rt></ruby>る</b> <span class="opt">タバコ</span></p><p class="gloss">Take: the cigarette</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>見<rt>み</rt></ruby>る・<ruby>調<rt>しら</rt></ruby>べる</b> <span class="opt">どこ？</span> <span class="opt spot">ひとみの<ruby>顔<rt>かお</rt></ruby></span></p><p class="gloss">Look: Hitomi's face</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt"><ruby>洋子<rt>ようこ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span></p><p class="gloss">Ask: Yoko</p><p class="note">Hitomi leaves.</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>考<rt>かんが</rt></ruby>える</b> <span class="opt answer"><ruby>美術室<rt>びじゅつしつ</rt></ruby>へ<ruby>行<rt>い</rt></ruby>くか……</span></p><p class="gloss">Think, then answer: “Shall I go to the art room…”</p></li>
+</ol>
+<h3><span lang="ja"><ruby>美術室<rt>びじゅつしつ</rt></ruby></span> <small>Art room</small><span class="who"><span lang="ja"><ruby>駒田<rt>こまだ</rt></ruby></span> Mr Komada</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt"><ruby>男<rt>おとこ</rt></ruby>の<ruby>事<rt>こと</rt></ruby> <span class="n">×2</span></span> <span class="opt">うしろの<ruby>少女<rt>しょうじょ</rt></ruby></span> <span class="opt"><ruby>金田事件<rt>かねだじけん</rt></ruby></span> <span class="opt"><ruby>日比野<rt>ひびの</rt></ruby>の<ruby>事<rt>こと</rt></ruby> <span class="n">×2</span></span> <span class="opt"><ruby>金田事件<rt>かねだじけん</rt></ruby></span> <span class="opt"><ruby>車<rt>くるま</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>気<rt>き</rt></ruby>づいた<ruby>事<rt>こと</rt></ruby> <span class="n">×2</span></span> <span class="opt"><ruby>車<rt>くるま</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span></p><p class="gloss">Ask: the man ×2 → the girl behind → the Kaneda case → Hibino ×2 → the Kaneda case → the car → anything they noticed ×2 → the car</p><p class="note">Komada leaves.</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>見<rt>み</rt></ruby>る・<ruby>調<rt>しら</rt></ruby>べる</b> <span class="opt">どこ？</span> <span class="opt spot"><ruby>肖像画<rt>しょうぞうが</rt></ruby></span></p><p class="gloss">Look: the portrait</p><p class="note">On the wall, above the window.</p></li>
+</ol>
+<h3><span lang="ja"><ruby>良子<rt>りょうこ</rt></ruby>の<ruby>家<rt>いえ</rt></ruby></span> <small>Ryoko's house</small><span class="who"><span lang="ja"><ruby>良子<rt>りょうこ</rt></ruby></span> Ryoko</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt">しのぶの<ruby>事<rt>こと</rt></ruby> <span class="n">×3</span></span> <span class="opt"><ruby>気<rt>き</rt></ruby>づいた<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>五郎<rt>ごろう</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt">うしろの<ruby>少女<rt>しょうじょ</rt></ruby></span> <span class="opt"><ruby>洋子<rt>ようこ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span></p><p class="gloss">Ask: Shinobu ×3 → anything they noticed → Goro → the girl behind → Yoko</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>見<rt>み</rt></ruby>せる</b> <span class="opt"><ruby>洋子<rt>ようこ</rt></ruby>の<ruby>手帳<rt>てちょう</rt></ruby></span></p><p class="gloss">Show: Yoko's ID booklet</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt"><ruby>洋子<rt>ようこ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span></p><p class="gloss">Ask: Yoko</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>見<rt>み</rt></ruby>せる</b> <span class="opt"><ruby>洋子<rt>ようこ</rt></ruby>の<ruby>手帳<rt>てちょう</rt></ruby></span></p><p class="gloss">Show: Yoko's ID booklet</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt"><ruby>洋子<rt>ようこ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span></p><p class="gloss">Ask: Yoko</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b></p><p class="gloss">Ask</p><p class="note">She asks if you have any more questions.</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>考<rt>かんが</rt></ruby>える</b></p><p class="gloss">Think</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="n">×2</span></p><p class="gloss">Ask ×2</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt"><ruby>内田<rt>うちだ</rt></ruby>の<ruby>事<rt>こと</rt></ruby> <span class="n">×2</span></span></p><p class="gloss">Ask: Uchida ×2</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b></p><p class="gloss">Ask</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>移動<rt>いどう</rt></ruby>する</b> <span class="opt"><ruby>空木<rt>うつぎ</rt></ruby><ruby>探偵<rt>たんてい</rt></ruby><ruby>事務所<rt>じむしょ</rt></ruby></span></p><p class="gloss">Go: Utsugi Detective Agency</p></li>
+</ol>
+<h3><span lang="ja"><ruby>空木<rt>うつぎ</rt></ruby><ruby>探偵<rt>たんてい</rt></ruby><ruby>事務所<rt>じむしょ</rt></ruby></span> <small>Utsugi Detective Agency</small></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>推理<rt>すいり</rt></ruby>する</b></p><p class="gloss">Deduce</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>考<rt>かんが</rt></ruby>える</b></p><p class="gloss">Think</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>移動<rt>いどう</rt></ruby>する</b> <span class="opt"><ruby>学校<rt>がっこう</rt></ruby>の<ruby>前<rt>まえ</rt></ruby></span></p><p class="gloss">Go: front of the school</p><p class="note">The next day.</p></li>
+</ol>
+</details>
+<details class="chapter" id="ch9">
+<summary><span class="ctitle"><span lang="ja"><ruby>第<rt>だい</rt></ruby>9<ruby>章<rt>しょう</rt></ruby></span> <span lang="ja">イニシャル</span></span><span class="cen">The Initials</span></summary>
+<details class="vocab"><summary>Words in this chapter</summary><dl class="words"><div><dt><span lang="ja">イニシャル</span></dt><dd>initials</dd></div><div><dt><span lang="ja"><ruby>事故<rt>じこ</rt></ruby></span></dt><dd>accident</dd></div><div><dt><span lang="ja">ゴミ<ruby>箱<rt>ばこ</rt></ruby></span></dt><dd>rubbish bin</dd></div><div><dt><span lang="ja">マッチ</span></dt><dd>matches; matchbook</dd></div><div><dt><span lang="ja"><ruby>客<rt>きゃく</rt></ruby></span></dt><dd>customer</dd></div><div><dt><span lang="ja">カツラ</span></dt><dd>wig</dd></div><div><dt><span lang="ja"><ruby>万年筆<rt>まんねんひつ</rt></ruby></span></dt><dd>fountain pen</dd></div><div><dt><span lang="ja">やじ<ruby>馬<rt>うま</rt></ruby></span></dt><dd>onlookers, rubberneckers</dd></div><div><dt><span lang="ja"><ruby>扉<rt>とびら</rt></ruby></span></dt><dd>door</dd></div><div><dt><span lang="ja">サンボラ</span></dt><dd>Sambora, a bar</dd></div></dl></details>
+<h3><span lang="ja"><ruby>校門<rt>こうもん</rt></ruby></span> <small>School gate</small></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>移動<rt>いどう</rt></ruby>する</b> <span class="opt"><ruby>美術室<rt>びじゅつしつ</rt></ruby></span></p><p class="gloss">Go: art room</p><p class="note">You can <span lang="ja"><ruby>呼<rt>よ</rt></ruby>ぶ</span> a student and talk first. It's optional.</p></li>
+</ol>
+<h3><span lang="ja"><ruby>美術室<rt>びじゅつしつ</rt></ruby></span> <small>Art room</small><span class="who"><span lang="ja">あゆみ</span> Ayumi</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt"><ruby>洋子<rt>ようこ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt">しのぶの<ruby>事<rt>こと</rt></ruby></span></p><p class="gloss">Ask: Yoko → Shinobu</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>見<rt>み</rt></ruby>る・<ruby>調<rt>しら</rt></ruby>べる</b> <span class="opt">どこ？</span> <span class="opt spot"><ruby>肖像画<rt>しょうぞうが</rt></ruby></span></p><p class="gloss">Look: the portrait</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt">しのぶの<ruby>事<rt>こと</rt></ruby> <span class="n">×2</span></span></p><p class="gloss">Ask: Shinobu ×2</p><p class="note">If you're stuck, <span lang="ja"><ruby>見<rt>み</rt></ruby>る・<ruby>調<rt>しら</rt></ruby>べる</span> → <span lang="ja">あゆみ</span> and ask <span lang="ja">あゆみの<ruby>事<rt>こと</rt></ruby></span>.</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>考<rt>かんが</rt></ruby>える</b></p><p class="gloss">Think</p><p class="note">Komada comes in.</p></li>
+</ol>
+<h3><span lang="ja"><ruby>美術室<rt>びじゅつしつ</rt></ruby></span> <small>Art room</small><span class="who"><span lang="ja"><ruby>駒田<rt>こまだ</rt></ruby></span> Mr Komada</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt"><ruby>洋子<rt>ようこ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt">しのぶの<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>内田<rt>うちだ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt">あゆみの<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>内田<rt>うちだ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>気<rt>き</rt></ruby>づいた<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>浦部<rt>うらべ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span></p><p class="gloss">Ask: Yoko → Shinobu → Uchida → Ayumi → Uchida → anything they noticed → Urabe</p><p class="note">Ayumi leaves partway through.</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>移動<rt>いどう</rt></ruby>する</b> <span class="opt"><ruby>学校<rt>がっこう</rt></ruby>の<ruby>前<rt>まえ</rt></ruby></span></p><p class="gloss">Go: front of the school</p></li>
+</ol>
+<h3><span lang="ja"><ruby>丑美津高校<rt>うしみつこうこう</rt></ruby></span> <small>Ushimitsu High School</small><span class="who"><span lang="ja"><ruby>生徒<rt>せいと</rt></ruby></span> student</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>呼<rt>よ</rt></ruby>ぶ</b> <span class="opt"><ruby>生徒<rt>せいと</rt></ruby></span></p><p class="gloss">Call: a student</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt"><ruby>気<rt>き</rt></ruby>づいた<ruby>事<rt>こと</rt></ruby></span> <span class="opt">あゆみの<ruby>事<rt>こと</rt></ruby></span> <span class="opt">ひとみの<ruby>事<rt>こと</rt></ruby></span></p><p class="gloss">Ask: anything they noticed → Ayumi → Hitomi</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>移動<rt>いどう</rt></ruby>する</b> <span class="opt"><ruby>美術室<rt>びじゅつしつ</rt></ruby></span></p><p class="gloss">Go: art room</p></li>
+</ol>
+<h3><span lang="ja"><ruby>美術室<rt>びじゅつしつ</rt></ruby></span> <small>Art room</small><span class="who"><span lang="ja"><ruby>駒田<rt>こまだ</rt></ruby></span> Mr Komada</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b></p><p class="gloss">Ask</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>移動<rt>いどう</rt></ruby>する</b> <span class="opt"><ruby>職員室<rt>しょくいんしつ</rt></ruby></span></p><p class="gloss">Go: staff room</p></li>
+</ol>
+<h3><span lang="ja"><ruby>職員室<rt>しょくいんしつ</rt></ruby></span> <small>Staff room</small><span class="who"><span lang="ja"><ruby>他<rt>ほか</rt></ruby>の<ruby>教師<rt>きょうし</rt></ruby></span> another teacher</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>呼<rt>よ</rt></ruby>ぶ</b> <span class="opt"><ruby>日比野<rt>ひびの</rt></ruby></span></p><p class="gloss">Call: Hibino</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>呼<rt>よ</rt></ruby>ぶ</b> <span class="opt"><ruby>葉山<rt>はやま</rt></ruby></span></p><p class="gloss">Call: Hayama</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt"><ruby>日比野<rt>ひびの</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>葉山<rt>はやま</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>浦部<rt>うらべ</rt></ruby>の<ruby>事<rt>こと</rt></ruby> <span class="n">×2</span></span></p><p class="gloss">Ask: Hibino → Hayama → Urabe ×2</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt"><ruby>気<rt>き</rt></ruby>づいた<ruby>事<rt>こと</rt></ruby></span> <span class="opt answer">それは、<ruby>浦部校長<rt>うらべこうちょう</rt></ruby>の<ruby>事<rt>こと</rt></ruby>でしょう？</span></p><p class="gloss">Ask: anything they noticed → “You mean Principal Urabe, don't you?”</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt">うしろの<ruby>少女<rt>しょうじょ</rt></ruby> <span class="n">×2</span></span></p><p class="gloss">Ask: the girl behind ×2</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>移動<rt>いどう</rt></ruby>する</b> <span class="opt"><ruby>美術室<rt>びじゅつしつ</rt></ruby></span></p><p class="gloss">Go: art room</p><p class="note">The teacher may stop you with one more thing.</p></li>
+</ol>
+<h3><span lang="ja"><ruby>美術室<rt>びじゅつしつ</rt></ruby></span> <small>Art room</small><span class="who"><span lang="ja"><ruby>駒田<rt>こまだ</rt></ruby></span> Mr Komada</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt"><ruby>浦部<rt>うらべ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>気<rt>き</rt></ruby>づいた<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>浦部<rt>うらべ</rt></ruby>の<ruby>事<rt>こと</rt></ruby> <span class="n">×4</span></span> <span class="opt"><ruby>気<rt>き</rt></ruby>づいた<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>車<rt>くるま</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>気<rt>き</rt></ruby>づいた<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>男<rt>おとこ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span></p><p class="gloss">Ask: Urabe → anything they noticed → Urabe ×4 → anything they noticed → the car → anything they noticed → the man</p><p class="note">Komada leaves.</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>移動<rt>いどう</rt></ruby>する</b> <span class="opt"><ruby>学校<rt>がっこう</rt></ruby>の<ruby>前<rt>まえ</rt></ruby></span></p><p class="gloss">Go: front of the school</p></li>
+</ol>
+<h3><span lang="ja"><ruby>丑美津高校<rt>うしみつこうこう</rt></ruby></span> <small>Ushimitsu High School</small><span class="who"><span lang="ja"><ruby>葉山<rt>はやま</rt></ruby></span> Ms Hayama</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt"><ruby>事故<rt>じこ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>気<rt>き</rt></ruby>づいた<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>事故<rt>じこ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>日比野<rt>ひびの</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt">うしろの<ruby>少女<rt>しょうじょ</rt></ruby></span> <span class="opt"><ruby>気<rt>き</rt></ruby>づいた<ruby>事<rt>こと</rt></ruby> <span class="n">×2</span></span></p><p class="gloss">Ask: the accident → anything they noticed → the accident → Hibino → the girl behind → anything they noticed ×2</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>移動<rt>いどう</rt></ruby>する</b> <span class="opt"><ruby>旧校舎<rt>きゅうこうしゃ</rt></ruby></span></p><p class="gloss">Go: old school building</p></li>
+</ol>
+<h3><span lang="ja"><ruby>旧校舎<rt>きゅうこうしゃ</rt></ruby></span> <small>Old school building</small></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>見<rt>み</rt></ruby>る・<ruby>調<rt>しら</rt></ruby>べる</b> <span class="opt">どこ？</span> <span class="opt spot">ゴミ<ruby>箱<rt>ばこ</rt></ruby></span></p><p class="gloss">Look: the bin</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>見<rt>み</rt></ruby>る・<ruby>調<rt>しら</rt></ruby>べる</b> <span class="opt">ゴミ<ruby>箱<rt>ばこ</rt></ruby></span></p><p class="gloss">Look: the bin</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>取<rt>と</rt></ruby>る</b> <span class="opt">マッチ</span></p><p class="gloss">Take: the matches</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>見<rt>み</rt></ruby>る・<ruby>調<rt>しら</rt></ruby>べる</b> <span class="opt">マッチ</span></p><p class="gloss">Look: the matches</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>考<rt>かんが</rt></ruby>える</b></p><p class="gloss">Think</p></li>
+</ol>
+<h3><span lang="ja"><ruby>旧校舎<rt>きゅうこうしゃ</rt></ruby></span> <small>Old school building</small><span class="who"><span lang="ja">ひとみ</span> Hitomi</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>呼<rt>よ</rt></ruby>ぶ</b> <span class="opt">ひとみ</span></p><p class="gloss">Call: Hitomi</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt"><ruby>男<rt>おとこ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>洋子<rt>ようこ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt">あゆみの<ruby>事<rt>こと</rt></ruby></span></p><p class="gloss">Ask: the man → Yoko → Ayumi</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>見<rt>み</rt></ruby>せる</b> <span class="opt">マッチ</span></p><p class="gloss">Show: the matches</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>移動<rt>いどう</rt></ruby>する</b> <span class="opt">サンボラ</span> <span class="opt answer">ひとみちゃんも<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>来<rt>き</rt></ruby>てよ。</span></p><p class="gloss">Go: Sambora → “Come with me, Hitomi.”</p><p class="note">If you pick <span lang="ja">「<ruby>一人<rt>ひとり</rt></ruby>で<ruby>行<rt>い</rt></ruby>ってくるよ。」</span>, you have to come back here and <span lang="ja"><ruby>呼<rt>よ</rt></ruby>ぶ</span> → <span lang="ja">ひとみ</span>.</p></li>
+</ol>
+<h3><span lang="ja">サンボラ</span> <small>Sambora (bar)</small><span class="who"><span lang="ja">マスター</span> the bar owner</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt"><ruby>洋子<rt>ようこ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt">しのぶの<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>五郎<rt>ごろう</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>内田<rt>うちだ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>浦部<rt>うらべ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>気<rt>き</rt></ruby>づいた<ruby>事<rt>こと</rt></ruby> <span class="n">×2</span></span></p><p class="gloss">Ask: Yoko → Shinobu → Goro → Uchida → Urabe → anything they noticed ×2</p><p class="note">Ask about everyone.</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>呼<rt>よ</rt></ruby>ぶ</b> <span class="opt">ひとみ</span></p><p class="gloss">Call: Hitomi</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>取<rt>と</rt></ruby>る</b> <span class="opt">なに？</span> <span class="opt spot">ひとみの<ruby>顔<rt>かお</rt></ruby> <span class="n">×3</span></span></p><p class="gloss">Take: Hitomi's face ×3</p><p class="note">On the wig or the glasses.</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt"><ruby>五郎<rt>ごろう</rt></ruby>の<ruby>事<rt>こと</rt></ruby> <span class="n">×3</span></span> <span class="opt"><ruby>気<rt>き</rt></ruby>づいた<ruby>事<rt>こと</rt></ruby></span></p><p class="gloss">Ask: Goro ×3 → anything they noticed</p></li>
+</ol>
+<h3><span lang="ja">サンボラ</span> <small>Sambora (bar)</small><span class="who"><span lang="ja"><ruby>客<rt>きゃく</rt></ruby></span> a customer</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>呼<rt>よ</rt></ruby>ぶ</b> <span class="opt"><ruby>客<rt>きゃく</rt></ruby></span></p><p class="gloss">Call: a customer</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt"><ruby>五郎<rt>ごろう</rt></ruby>の<ruby>事<rt>こと</rt></ruby> <span class="n">×4</span></span></p><p class="gloss">Ask: Goro ×4</p><p class="note">The answers come from the customer, then the owner.</p></li>
+</ol>
+<h3><span lang="ja"><ruby>五郎<rt>ごろう</rt></ruby>のマンション</span> <small>Goro's apartment building</small></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>見<rt>み</rt></ruby>る・<ruby>調<rt>しら</rt></ruby>べる</b> <span class="opt">あたり</span></p><p class="gloss">Look: around you</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b></p><p class="gloss">Ask</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>見<rt>み</rt></ruby>る・<ruby>調<rt>しら</rt></ruby>べる</b> <span class="opt">どこ？</span> <span class="opt spot"><ruby>五郎<rt>ごろう</rt></ruby>の<ruby>部屋<rt>へや</rt></ruby></span></p><p class="gloss">Look: Goro's flat</p><p class="note">Third floor.</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>移動<rt>いどう</rt></ruby>する</b></p><p class="gloss">Go</p></li>
+</ol>
+<h3><span lang="ja"><ruby>五郎<rt>ごろう</rt></ruby>の<ruby>部屋<rt>へや</rt></ruby></span> <small>Goro's flat</small><span class="who"><span lang="ja"><ruby>丸山<rt>まるやま</rt></ruby></span> Inspector Maruyama</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>見<rt>み</rt></ruby>る・<ruby>調<rt>しら</rt></ruby>べる</b> <span class="opt">どこ？</span> <span class="opt spot"><ruby>男<rt>おとこ</rt></ruby> <span class="n">×3</span></span></p><p class="gloss">Look: the man ×3</p><p class="note">Utsugi and Maruyama arrive.</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="n">×2</span></p><p class="gloss">Ask ×2</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>見<rt>み</rt></ruby>る・<ruby>調<rt>しら</rt></ruby>べる</b> <span class="opt"><ruby>万年筆<rt>まんねんひつ</rt></ruby> <span class="n">×3</span></span></p><p class="gloss">Look: the fountain pen ×3</p><p class="note">The third look shows the initials. If <span lang="ja"><ruby>万年筆<rt>まんねんひつ</rt></ruby></span> isn't in this menu, ask <span lang="ja"><ruby>聞<rt>き</rt></ruby>く</span> → <span lang="ja"><ruby>万年筆<rt>まんねんひつ</rt></ruby></span> first.</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt"><ruby>万年筆<rt>まんねんひつ</rt></ruby></span></p><p class="gloss">Ask: the fountain pen</p></li>
+</ol>
+<h3><span lang="ja"><ruby>五郎<rt>ごろう</rt></ruby>のマンション</span> <small>Goro's apartment building</small><span class="who"><span lang="ja">やじ<ruby>馬<rt>うま</rt></ruby></span> onlookers</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b></p><p class="gloss">Ask</p><p class="note">Repeat until the crowd has gone. There are about nine people.</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>考<rt>かんが</rt></ruby>える</b></p><p class="gloss">Think</p></li>
+</ol>
+<h3><span lang="ja"><ruby>空木<rt>うつぎ</rt></ruby><ruby>探偵<rt>たんてい</rt></ruby><ruby>事務所<rt>じむしょ</rt></ruby></span> <small>Utsugi Detective Agency</small><span class="who"><span lang="ja"><ruby>空木<rt>うつぎ</rt></ruby></span> Mr Utsugi</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>推理<rt>すいり</rt></ruby>する</b></p><p class="gloss">Deduce</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>考<rt>かんが</rt></ruby>える</b> <span class="opt answer"><ruby>浦部<rt>うらべ</rt></ruby><ruby>忠志<rt>ただし</rt></ruby></span> <span class="opt answer"><ruby>内田<rt>うちだ</rt></ruby><ruby>輝彦<rt>てるひこ</rt></ruby></span></p><p class="gloss">Think, then answer: Tadashi Urabe → Teruhiko Uchida</p><p class="note">Whose initials are they? Fill the two <span lang="ja">【　】</span> in this order.</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>考<rt>かんが</rt></ruby>える</b></p><p class="gloss">Think</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>移動<rt>いどう</rt></ruby>する</b> <span class="opt"><ruby>学校<rt>がっこう</rt></ruby>の<ruby>前<rt>まえ</rt></ruby></span></p><p class="gloss">Go: front of the school</p><p class="note">The next day.</p></li>
+</ol>
+<h3><span lang="ja"><ruby>校門<rt>こうもん</rt></ruby></span> <small>School gate</small><span class="who"><span lang="ja"><ruby>駒田<rt>こまだ</rt></ruby></span> Mr Komada</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>考<rt>かんが</rt></ruby>える</b></p><p class="gloss">Think</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b></p><p class="gloss">Ask</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>移動<rt>いどう</rt></ruby>する</b> <span class="opt"><ruby>美術室<rt>びじゅつしつ</rt></ruby></span></p><p class="gloss">Go: art room</p></li>
+</ol>
+<h3><span lang="ja"><ruby>美術室<rt>びじゅつしつ</rt></ruby></span> <small>Art room</small><span class="who"><span lang="ja"><ruby>駒田<rt>こまだ</rt></ruby></span> Mr Komada</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt"><ruby>五郎<rt>ごろう</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>浦部<rt>うらべ</rt></ruby>の<ruby>事<rt>こと</rt></ruby> <span class="n">×2</span></span> <span class="opt"><ruby>気<rt>き</rt></ruby>づいた<ruby>事<rt>こと</rt></ruby> <span class="n">×2</span></span></p><p class="gloss">Ask: Goro → Urabe ×2 → anything they noticed ×2</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>開<rt>あ</rt></ruby>ける</b> <span class="opt"><ruby>扉<rt>とびら</rt></ruby></span></p><p class="gloss">Open: the door</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>移動<rt>いどう</rt></ruby>する</b> <span class="opt"><ruby>空木<rt>うつぎ</rt></ruby><ruby>探偵<rt>たんてい</rt></ruby><ruby>事務所<rt>じむしょ</rt></ruby></span></p><p class="gloss">Go: Utsugi Detective Agency</p></li>
+</ol>
+<h3><span lang="ja"><ruby>空木<rt>うつぎ</rt></ruby><ruby>探偵<rt>たんてい</rt></ruby><ruby>事務所<rt>じむしょ</rt></ruby></span> <small>Utsugi Detective Agency</small></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>取<rt>と</rt></ruby>る</b> <span class="opt"><ruby>電話<rt>でんわ</rt></ruby></span></p><p class="gloss">Take: the phone</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt"><ruby>留守番電話<rt>るすばんでんわ</rt></ruby> <span class="n">×2</span></span></p><p class="gloss">Ask: answering machine ×2</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>移動<rt>いどう</rt></ruby>する</b> <span class="opt"><ruby>桂木<rt>かつらぎ</rt></ruby>の<ruby>家<rt>いえ</rt></ruby></span></p><p class="gloss">Go: Katsuragi's house</p></li>
+</ol>
+</details>
+<details class="chapter" id="ch10">
+<summary><span class="ctitle"><span lang="ja"><ruby>第<rt>だい</rt></ruby>10<ruby>章<rt>しょう</rt></ruby></span> <span lang="ja"><ruby>幼<rt>おさな</rt></ruby>なじみ</span></span><span class="cen">A Childhood Friend</span></summary>
+<details class="vocab"><summary>Words in this chapter</summary><dl class="words"><div><dt><span lang="ja"><ruby>幼<rt>おさな</rt></ruby>なじみ</span></dt><dd>childhood friend</dd></div><div><dt><span lang="ja"><ruby>番号<rt>ばんごう</rt></ruby></span></dt><dd>number</dd></div><div><dt><span lang="ja">テレビ</span></dt><dd>TV</dd></div><div><dt><span lang="ja">アルバム</span></dt><dd>album; here a graduation yearbook</dd></div><div><dt><span lang="ja"><ruby>中段<rt>ちゅうだん</rt></ruby></span></dt><dd>middle row</dd></div><div><dt><span lang="ja"><ruby>石橋<rt>いしばし</rt></ruby> さやか</span></dt><dd>Sayaka Ishibashi, Ryoko's friend</dd></div></dl></details>
+<h3><span lang="ja"><ruby>良子<rt>りょうこ</rt></ruby>の<ruby>家<rt>いえ</rt></ruby></span> <small>Ryoko's house</small><span class="who"><span lang="ja"><ruby>良子<rt>りょうこ</rt></ruby></span> Ryoko</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt"><ruby>五郎<rt>ごろう</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>内田<rt>うちだ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>浦部<rt>うらべ</rt></ruby>の<ruby>事<rt>こと</rt></ruby> <span class="n">×2</span></span> <span class="opt"><ruby>気<rt>き</rt></ruby>づいた<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>浦部<rt>うらべ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>車<rt>くるま</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span></p><p class="gloss">Ask: Goro → Uchida → Urabe ×2 → anything they noticed → Urabe → the car</p><p class="note">Keep asking until every topic is used up.</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>見<rt>み</rt></ruby>る・<ruby>調<rt>しら</rt></ruby>べる</b> <span class="opt">あたり</span></p><p class="gloss">Look: around you</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>取<rt>と</rt></ruby>る</b> <span class="opt"><ruby>電話<rt>でんわ</rt></ruby></span> <span class="opt answer">007-1234</span></p><p class="gloss">Take: the phone → 007-1234</p><p class="note">Dial this number. It is printed on the matchbook.</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>見<rt>み</rt></ruby>せる</b> <span class="opt">マッチ</span></p><p class="gloss">Show: the matches</p><p class="note">Do this before you leave. If you use <span lang="ja"><ruby>移動<rt>いどう</rt></ruby>する</span> → <span lang="ja">サンボラ</span> first, you get sent back here to say where you're going.</p></li>
+</ol>
+<h3><span lang="ja">サンボラ</span> <small>Sambora (bar)</small><span class="who"><span lang="ja"><ruby>客<rt>きゃく</rt></ruby></span> a customer</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>見<rt>み</rt></ruby>る・<ruby>調<rt>しら</rt></ruby>べる</b> <span class="opt">あたり</span> <span class="opt">テレビ</span></p><p class="gloss">Look: around you → the TV</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>呼<rt>よ</rt></ruby>ぶ</b> <span class="opt"><ruby>客<rt>きゃく</rt></ruby></span></p><p class="gloss">Call: a customer</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt"><ruby>五郎<rt>ごろう</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span></p><p class="gloss">Ask: Goro</p></li>
+</ol>
+<h3><span lang="ja">サンボラ</span> <small>Sambora (bar)</small><span class="who"><span lang="ja">マスター</span> the bar owner</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>呼<rt>よ</rt></ruby>ぶ</b> <span class="opt">マスター</span></p><p class="gloss">Call: the bar owner</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt"><ruby>五郎<rt>ごろう</rt></ruby>の<ruby>事<rt>こと</rt></ruby> <span class="n">×2</span></span> <span class="opt"><ruby>気<rt>き</rt></ruby>づいた<ruby>事<rt>こと</rt></ruby> <span class="n">×2</span></span></p><p class="gloss">Ask: Goro ×2 → anything they noticed ×2</p><p class="note">The phone rings and you go back to Ryoko's house.</p></li>
+</ol>
+<h3><span lang="ja"><ruby>良子<rt>りょうこ</rt></ruby>の<ruby>家<rt>いえ</rt></ruby></span> <small>Ryoko's house</small><span class="who"><span lang="ja">さやか</span> Sayaka</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>見<rt>み</rt></ruby>る・<ruby>調<rt>しら</rt></ruby>べる</b> <span class="opt">あたり</span> <span class="opt">テレビ</span></p><p class="gloss">Look: around you → the TV</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>考<rt>かんが</rt></ruby>える</b> <span class="n">×2</span></p><p class="gloss">Think ×2</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>見<rt>み</rt></ruby>る・<ruby>調<rt>しら</rt></ruby>べる</b> <span class="opt">テレビ</span></p><p class="gloss">Look: the TV</p><p class="note">Sayaka arrives.</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt">しのぶの<ruby>事<rt>こと</rt></ruby> <span class="n">×2</span></span> <span class="opt"><ruby>内田<rt>うちだ</rt></ruby>の<ruby>事<rt>こと</rt></ruby> <span class="n">×3</span></span> <span class="opt">しのぶの<ruby>事<rt>こと</rt></ruby> <span class="n">×2</span></span> <span class="opt"><ruby>洋子<rt>ようこ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span></p><p class="gloss">Ask: Shinobu ×2 → Uchida ×3 → Shinobu ×2 → Yoko</p><p class="note">The sources differ on the counts. Keep asking <span lang="ja">しのぶの<ruby>事<rt>こと</rt></ruby></span> and <span lang="ja"><ruby>内田<rt>うちだ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> until nothing new comes up, then <span lang="ja"><ruby>洋子<rt>ようこ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span>.</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>考<rt>かんが</rt></ruby>える</b></p><p class="gloss">Think</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b></p><p class="gloss">Ask</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>見<rt>み</rt></ruby>る・<ruby>調<rt>しら</rt></ruby>べる</b> <span class="opt">テレビ</span></p><p class="gloss">Look: the TV</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>呼<rt>よ</rt></ruby>ぶ</b> <span class="opt"><ruby>良子<rt>りょうこ</rt></ruby></span></p><p class="gloss">Call: Ryoko</p><p class="note">Both of them come back.</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>見<rt>み</rt></ruby>る・<ruby>調<rt>しら</rt></ruby>べる</b> <span class="opt">アルバム</span></p><p class="gloss">Look: the yearbook</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>見<rt>み</rt></ruby>る・<ruby>調<rt>しら</rt></ruby>べる</b> <span class="opt">どこ？</span> <span class="opt spot"><ruby>生徒<rt>せいと</rt></ruby></span></p><p class="gloss">Look: the student</p><p class="note">Middle row, fourth from the left.</p></li>
+</ol>
+<h3><span lang="ja"><ruby>校長室<rt>こうちょうしつ</rt></ruby></span> <small>Principal's office</small><span class="who"><span lang="ja"><ruby>日比野<rt>ひびの</rt></ruby></span> Mr Hibino</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt"><ruby>日比野<rt>ひびの</rt></ruby>の<ruby>事<rt>こと</rt></ruby> <span class="n">×2</span></span> <span class="opt"><ruby>内田<rt>うちだ</rt></ruby>の<ruby>事<rt>こと</rt></ruby> <span class="n">×2</span></span> <span class="opt"><ruby>金田事件<rt>かねだじけん</rt></ruby></span> <span class="opt"><ruby>内田<rt>うちだ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>浦部<rt>うらべ</rt></ruby>の<ruby>事<rt>こと</rt></ruby> <span class="n">×2</span></span> <span class="opt">しのぶの<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>五郎<rt>ごろう</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span></p><p class="gloss">Ask: Hibino ×2 → Uchida ×2 → the Kaneda case → Uchida → Urabe ×2 → Shinobu → Goro</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>考<rt>かんが</rt></ruby>える</b></p><p class="gloss">Think</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt">アリバイ</span> <span class="opt"><ruby>五郎<rt>ごろう</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span></p><p class="gloss">Ask: alibi → Goro</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b></p><p class="gloss">Ask</p><p class="note">Hibino leaves.</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>考<rt>かんが</rt></ruby>える</b></p><p class="gloss">Think</p></li>
+</ol>
+</details>
+<details class="chapter" id="ch11">
+<summary><span class="ctitle"><span lang="ja"><ruby>第<rt>だい</rt></ruby>11<ruby>章<rt>しょう</rt></ruby></span> <span lang="ja"><ruby>狂気<rt>きょうき</rt></ruby></span></span><span class="cen">Madness</span></summary>
+<details class="vocab"><summary>Words in this chapter</summary><dl class="words"><div><dt><span lang="ja"><ruby>狂気<rt>きょうき</rt></ruby></span></dt><dd>madness</dd></div><div><dt><span lang="ja"><ruby>持<rt>も</rt></ruby>ち<ruby>主<rt>ぬし</rt></ruby></span></dt><dd>owner</dd></div><div><dt><span lang="ja"><ruby>封筒<rt>ふうとう</rt></ruby></span></dt><dd>envelope</dd></div><div><dt><span lang="ja"><ruby>相性<rt>あいしょう</rt></ruby></span></dt><dd>compatibility</dd></div><div><dt><span lang="ja"><ruby>性格判断<rt>せいかくはんだん</rt></ruby></span></dt><dd>personality reading</dd></div></dl></details>
+<h3><span lang="ja"><ruby>校門<rt>こうもん</rt></ruby></span> <small>School gate</small></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>移動<rt>いどう</rt></ruby>する</b> <span class="opt"><ruby>美術室<rt>びじゅつしつ</rt></ruby></span></p><p class="gloss">Go: art room</p></li>
+</ol>
+<h3><span lang="ja"><ruby>美術室<rt>びじゅつしつ</rt></ruby></span> <small>Art room</small><span class="who"><span lang="ja"><ruby>駒田<rt>こまだ</rt></ruby></span> Mr Komada</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt"><ruby>浦部<rt>うらべ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>車<rt>くるま</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span></p><p class="gloss">Ask: Urabe → the car</p><p class="note">Komada leaves.</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>移動<rt>いどう</rt></ruby>する</b> <span class="opt"><ruby>職員室<rt>しょくいんしつ</rt></ruby></span></p><p class="gloss">Go: staff room</p></li>
+</ol>
+<h3><span lang="ja"><ruby>職員室<rt>しょくいんしつ</rt></ruby></span> <small>Staff room</small><span class="who"><span lang="ja"><ruby>他<rt>ほか</rt></ruby>の<ruby>教師<rt>きょうし</rt></ruby></span> another teacher</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt"><ruby>葉山<rt>はやま</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span></p><p class="gloss">Ask: Hayama</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>考<rt>かんが</rt></ruby>える</b></p><p class="gloss">Think</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt"><ruby>葉山<rt>はやま</rt></ruby>の<ruby>事<rt>こと</rt></ruby> <span class="n">×2</span></span></p><p class="gloss">Ask: Hayama ×2</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>移動<rt>いどう</rt></ruby>する</b> <span class="opt"><ruby>学校<rt>がっこう</rt></ruby>の<ruby>前<rt>まえ</rt></ruby></span></p><p class="gloss">Go: front of the school</p></li>
+</ol>
+<h3><span lang="ja"><ruby>校門<rt>こうもん</rt></ruby></span> <small>School gate</small><span class="who"><span lang="ja">あゆみ</span> Ayumi</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>考<rt>かんが</rt></ruby>える</b></p><p class="gloss">Think</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>移動<rt>いどう</rt></ruby>する</b> <span class="opt"><ruby>旧校舎<rt>きゅうこうしゃ</rt></ruby></span></p><p class="gloss">Go: old school building</p></li>
+</ol>
+<h3><span lang="ja"><ruby>旧校舎<rt>きゅうこうしゃ</rt></ruby></span> <small>Old school building</small><span class="who"><span lang="ja"><ruby>葉山<rt>はやま</rt></ruby></span> Ms Hayama</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>見<rt>み</rt></ruby>る・<ruby>調<rt>しら</rt></ruby>べる</b> <span class="opt">あたり</span></p><p class="gloss">Look: around you</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>移動<rt>いどう</rt></ruby>する</b></p><p class="gloss">Go</p><p class="note">Pick any place. Ms Hayama arrives.</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt"><ruby>浦部<rt>うらべ</rt></ruby>の<ruby>事<rt>こと</rt></ruby> <span class="n">×2</span></span> <span class="opt"><ruby>気<rt>き</rt></ruby>づいた<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>車<rt>くるま</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span></p><p class="gloss">Ask: Urabe ×2 → anything they noticed → the car</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b></p><p class="gloss">Ask</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>見<rt>み</rt></ruby>る・<ruby>調<rt>しら</rt></ruby>べる</b> <span class="opt">どこ？</span> <span class="opt spot"><ruby>色<rt>いろ</rt></ruby>の<ruby>違<rt>ちが</rt></ruby>う<ruby>壁<rt>かべ</rt></ruby></span></p><p class="gloss">Look: the wall that is a different colour</p><p class="note">You go to the caretaker's room.</p></li>
+</ol>
+<h3><span lang="ja"><ruby>用務員室<rt>ようむいんしつ</rt></ruby></span> <small>Caretaker's room</small><span class="who"><span lang="ja"><ruby>田崎<rt>たざき</rt></ruby></span> Mr Tazaki</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt"><ruby>壁<rt>かべ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>車<rt>くるま</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>気<rt>き</rt></ruby>づいた<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>壁<rt>かべ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>気<rt>き</rt></ruby>づいた<ruby>事<rt>こと</rt></ruby> <span class="n">×3</span></span> <span class="opt"><ruby>壁<rt>かべ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span></p><p class="gloss">Ask: the wall → the car → anything they noticed → the wall → anything they noticed ×3 → the wall</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>考<rt>かんが</rt></ruby>える</b></p><p class="gloss">Think</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>移動<rt>いどう</rt></ruby>する</b></p><p class="gloss">Go</p></li>
+</ol>
+<h3><span lang="ja"><ruby>空木<rt>うつぎ</rt></ruby><ruby>探偵<rt>たんてい</rt></ruby><ruby>事務所<rt>じむしょ</rt></ruby></span> <small>Utsugi Detective Agency</small><span class="who"><span lang="ja"><ruby>空木<rt>うつぎ</rt></ruby></span> Mr Utsugi</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><span class="opt answer"><ruby>浦部<rt>うらべ</rt></ruby><ruby>忠志<rt>ただし</rt></ruby></span></p><p class="gloss">Answer: Tadashi Urabe</p><p class="note">You are asked who owns the fountain pen. Fill the <span lang="ja">【　】</span> with this name.</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>推理<rt>すいり</rt></ruby>する</b> <span class="n">×2</span></p><p class="gloss">Deduce ×2</p><p class="note">Utsugi leaves.</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>考<rt>かんが</rt></ruby>える</b></p><p class="gloss">Think</p><p class="note">The phone rings. If it doesn't, keep using <span lang="ja"><ruby>推理<rt>すいり</rt></ruby>する</span> and <span lang="ja"><ruby>考<rt>かんが</rt></ruby>える</span>.</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>取<rt>と</rt></ruby>る</b> <span class="opt"><ruby>電話<rt>でんわ</rt></ruby></span></p><p class="gloss">Take: the phone</p></li>
+</ol>
+<h3><span lang="ja"><ruby>校門<rt>こうもん</rt></ruby></span> <small>School gate</small><span class="who"><span lang="ja">あゆみ</span> Ayumi</span></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>聞<rt>き</rt></ruby>く</b> <span class="opt"><ruby>浦部<rt>うらべ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> <span class="opt"><ruby>気<rt>き</rt></ruby>づいた<ruby>事<rt>こと</rt></ruby></span></p><p class="gloss">Ask: Urabe → anything they noticed</p><p class="note">If you don't move on, ask <span lang="ja"><ruby>浦部<rt>うらべ</rt></ruby>の<ruby>事<rt>こと</rt></ruby></span> again.</p></li>
+</ol>
+<h3><span lang="ja"><ruby>校長室<rt>こうちょうしつ</rt></ruby><ruby>前<rt>まえ</rt></ruby></span> <small>Outside the principal's office</small></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>開<rt>あ</rt></ruby>ける</b> <span class="opt"><ruby>扉<rt>とびら</rt></ruby></span></p><p class="gloss">Open: the door</p></li>
+</ol>
+<h3><span lang="ja"><ruby>校長室<rt>こうちょうしつ</rt></ruby></span> <small>Principal's office</small></h3>
+<ol>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>見<rt>み</rt></ruby>る・<ruby>調<rt>しら</rt></ruby>べる</b> <span class="opt">どこ？</span> <span class="opt spot"><ruby>封筒<rt>ふうとう</rt></ruby></span></p><p class="gloss">Look: the envelope</p><p class="note">On the desk.</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>取<rt>と</rt></ruby>る</b> <span class="opt"><ruby>封筒<rt>ふうとう</rt></ruby></span></p><p class="gloss">Take: the envelope</p></li>
+<li><p class="jp" lang="ja"><b class="cmd"><ruby>開<rt>あ</rt></ruby>ける</b> <span class="opt"><ruby>封筒<rt>ふうとう</rt></ruby></span></p><p class="gloss">Open: the envelope</p><p class="note">From here the story runs to the end by itself.</p></li>
+</ol>
+<p class="end">At the very end the game shows a personality reading (<span lang="ja"><ruby>性格判断<rt>せいかくはんだん</rt></ruby></span>) and a compatibility check (<span lang="ja"><ruby>相性<rt>あいしょう</rt></ruby></span>), based on how you played. Following a guide affects the result. None of the walkthroughs lists a second story ending.</p>
+</details>
+</main>
+<footer>
+<p>Command text comes from Japanese walkthroughs of the Switch version: <a href="https://appmedia.jp/fc_dc/6399583">AppMedia</a>, <a href="https://game-kouryaku.info/famicontantei/usironi.html">game-kouryaku.info</a> and <a href="https://hyperts.net/famitan/memo2">hyperT's blog</a>. The page was written from those guides, not from a playthrough, so a repeat count may be off by one. <a href="https://github.com/bee-san/VN-Guide/blob/main/famicom-tantei-club-2/sources.md">Sources and differences between them</a>.</p>
+</footer>
+</body>
+</html>
