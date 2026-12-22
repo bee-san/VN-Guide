@@ -197,6 +197,9 @@
   .search-input:focus { border-color: var(--accent); }
   .search-input::placeholder { color: var(--text-muted); }
 
+  .other-guides { margin: 0 0 14px; font-size: 14px; line-height: 1.6; color: var(--text-muted); }
+  .other-guides a { color: var(--accent); }
+
   footer {
     text-align: center;
     padding: 24px 16px;
@@ -225,6 +228,8 @@
   <input id="search" class="search-input" type="search" placeholder="ゲームを検索…" oninput="render()" autocomplete="off">
 </header>
 <main>
+  <!-- Hand-written pages that are not in the generated game list. -->
+  <p class="other-guides">ほかの攻略：<a href="./famicom-tantei-club-2/">ファミコン探偵倶楽部 うしろに立つ少女</a></p>
   <div class="game-list" id="game-list"></div>
 </main>
 <footer>
